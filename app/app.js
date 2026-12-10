@@ -1,0 +1,642 @@
+// ============================================================
+// app.js — las pantallas y los botones de Night
+// ------------------------------------------------------------
+// Cómo funciona, en tres ideas:
+//   1. Lo que llega de la base de datos se guarda en memoria, en el objeto E.
+//   2. Cada vez que algo cambia, se vuelven a "dibujar" las pantallas (render).
+//   3. Cada botón llama a Datos (para guardar) o a Claude (para hablar).
+// ============================================================
+
+/* ---------- 1. Herramientas chicas ---------- */
+
+const $ = id => document.getElementById(id);
+
+// Crea un elemento HTML. El texto entra siempre como TEXTO, nunca como
+// código: así nadie puede meter HTML raro en la página (seguridad).
+function el(tag, props, ...hijos) {
+  const e = document.createElement(tag);
+  if (props) Object.assign(e, props);
+  for (const h of hijos) if (h != null && h !== false) e.append(h);
+  return e;
+}
+
+const dos = n => String(n).padStart(2, '0');
+// La fecha de tu computadora en formato AAAA-MM-DD (ej: 2026-12-11).
+function fechaISO(d = new Date()) { return d.getFullYear() + '-' + dos(d.getMonth() + 1) + '-' + dos(d.getDate()); }
+function aFecha(iso) { const [a, m, d] = iso.split('-').map(Number); return new Date(a, m - 1, d); }
+function sumarDias(iso, n) { const d = aFecha(iso); d.setDate(d.getDate() + n); return fechaISO(d); }
+function fechaLarga(iso) { return aFecha(iso).toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' }); }
+function diaCorto(iso) { return aFecha(iso).toLocaleDateString('es-AR', { weekday: 'short', day: 'numeric' }); }
+const hoy = () => fechaISO();
+
+// Pequeñas funciones de "estadística": sumar una columna y sacar promedios.
+const suma = (filas, campo) => filas.reduce((total, f) => total + (Number(f[campo]) || 0), 0);
+const promedio = xs => xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+function minutosTexto(m) {
+  if (m < 60) return m + ' min';
+  const h = Math.floor(m / 60), r = m % 60;
+  return h + ' h' + (r ? ' ' + r + ' min' : '');
+}
+
+// Un mensaje flotante abajo de la pantalla, con un botón opcional (ej: Deshacer).
+let toastTimer;
+function avisar(texto, accion, alAccionar) {
+  const t = $('toast');
+  t.replaceChildren(el('span', { textContent: texto }));
+  if (accion) t.append(el('button', { type: 'button', className: 'toast-btn', textContent: accion, onclick: () => { t.hidden = true; alAccionar(); } }));
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, accion ? 6000 : 3500);
+}
+function mostrarAviso(texto) { $('aviso').textContent = texto; $('aviso').hidden = false; }
+function ocultarAviso() { $('aviso').hidden = true; }
+
+/* ---------- 2. El estado: lo que Night sabe ahora ---------- */
+
+const E = { capturas: [], estudio: [], prioridades: [], cierres: [], estado: {} };
+const TEMAS = ['Lógica', 'Conjuntos', 'Excel', 'SQL', 'Modelado', 'Estadística', 'Matemática', 'Ingreso', 'Python', 'Otro'];
+
+// Equivale a: SELECT * FROM tabla WHERE fecha = ...
+const filasDe = (tabla, fecha) => E[tabla].filter(f => f.fecha === fecha);
+const porCreado = (a, b) => (a.creado || 0) - (b.creado || 0);
+const porOrden = (a, b) => (a.orden ?? 9) - (b.orden ?? 9) || porCreado(a, b);
+
+/* ---------- 3. Grupos de botones (elegir una opción) ---------- */
+
+function grupo(id, opciones, alElegir) {
+  const cont = $(id);
+  cont.replaceChildren(...opciones.map(o => {
+    const valor = String(o.valor ?? o), b = el('button', { type: 'button', textContent: String(o.texto ?? o) });
+    b.setAttribute('role', 'radio');
+    b.setAttribute('aria-checked', 'false');
+    b.dataset.valor = valor;
+    b.onclick = () => { elegir(id, valor); if (alElegir) alElegir(valor); };
+    return b;
+  }));
+}
+function elegir(id, valor) { for (const b of $(id).children) b.setAttribute('aria-checked', String(valor != null && b.dataset.valor === String(valor))); }
+function elegido(id) { const b = [...$(id).children].find(x => x.getAttribute('aria-checked') === 'true'); return b ? b.dataset.valor : null; }
+
+/* ---------- 4. Guardar, cambiar y borrar (con mensajes claros) ---------- */
+
+async function agregarFila(tabla, fila) {
+  try { return await Datos.agregar(tabla, fila); }
+  catch (e) {
+    avisar(e && e.code === 'quota_exceeded' ? 'Se llenó el espacio de Night. Avisale a Claude y lo resolvemos.' : 'No se pudo guardar. Revisá tu conexión.');
+    return null;
+  }
+}
+async function cambiar(tabla, id, cambios) {
+  try { await Datos.actualizar(tabla, id, cambios); } catch { avisar('No se pudo guardar. Revisá tu conexión.'); }
+}
+async function quitar(tabla, id) {
+  const fila = E[tabla].find(f => f.id === id);
+  if (!fila) return;
+  try { await Datos.borrar(tabla, id); } catch { avisar('No se pudo borrar. Probá de nuevo.'); return; }
+  const { id: _id, ...resto } = fila;
+  avisar('Borrado.', 'Deshacer', () => Datos.guardar(tabla, id, resto).catch(() => avisar('No se pudo recuperar.')));
+}
+
+/* ---------- 5. Piezas de lista ---------- */
+
+function botonBorrar(alBorrar) {
+  const b = el('button', { type: 'button', className: 'x', textContent: '×', onclick: alBorrar });
+  b.setAttribute('aria-label', 'Borrar');
+  return b;
+}
+function itemTarea(texto, hecha, alAlternar, alBorrar, etiqueta) {
+  const chk = el('button', { type: 'button', className: 'check', onclick: alAlternar }, el('span', { className: 'caja' }));
+  chk.setAttribute('role', 'checkbox');
+  chk.setAttribute('aria-checked', String(!!hecha));
+  chk.setAttribute('aria-label', 'Marcar como hecha');
+  return el('li', { className: hecha ? 'hecha' : '' }, chk, el('span', { className: 'txt', textContent: texto }), etiqueta, botonBorrar(alBorrar));
+}
+function itemCaptura(c, mostrarFecha) {
+  const etiqueta = el('span', { className: 'tipo t-' + c.tipo, textContent: mostrarFecha ? diaCorto(c.fecha) : c.tipo });
+  if (c.tipo === 'tarea') return itemTarea(c.texto, c.hecha, () => cambiar('capturas', c.id, { hecha: !c.hecha }), () => quitar('capturas', c.id), etiqueta);
+  return el('li', null, el('span', { className: 'txt', textContent: c.texto }), etiqueta, botonBorrar(() => quitar('capturas', c.id)));
+}
+function numero(valor, etiqueta) { return el('div', { className: 'num' }, el('b', { textContent: valor }), el('span', { textContent: etiqueta })); }
+const vacio = texto => el('li', { className: 'vacio', textContent: texto });
+
+/* ---------- 6. La luna: tu progreso del día ---------- */
+
+// 40 % prioridades cumplidas + 40 % estudio (90 minutos = completo) + 20 % cierre.
+function progresoDelDia() {
+  const h = hoy();
+  const prios = filasDe('prioridades', h);
+  const pPrio = prios.length ? prios.filter(p => p.hecha).length / prios.length : 0;
+  const pEstudio = Math.min(suma(filasDe('estudio', h), 'minutos') / 90, 1);
+  const pCierre = E.cierres.some(c => c.fecha === h) ? 1 : 0;
+  return 0.4 * pPrio + 0.4 * pEstudio + 0.2 * pCierre;
+}
+// Dibuja la parte iluminada con dos arcos: el borde de la luna y la "sombra".
+function dibujarLuna(f) {
+  const r = 20, cx = 24, cy = 24;
+  let d = '';
+  if (f > 0.005) {
+    const rx = (r * Math.abs(1 - 2 * f)).toFixed(2), barrido = f > 0.5 ? 1 : 0;
+    d = `M${cx} ${cy - r}A${r} ${r} 0 0 1 ${cx} ${cy + r}A${rx} ${r} 0 0 ${barrido} ${cx} ${cy - r}Z`;
+  }
+  $('luna-luz').setAttribute('d', d);
+  $('luna').setAttribute('aria-label', 'Tu luna de hoy: ' + Math.round(f * 100) + ' % del día cumplido');
+}
+
+/* ---------- 7. Pantalla HOY ---------- */
+
+function renderHoy() {
+  const h = hoy();
+  const prios = filasDe('prioridades', h).sort(porOrden);
+  const ses = filasDe('estudio', h);
+  const cierre = E.cierres.find(c => c.fecha === h);
+
+  $('llamado-cierre').hidden = !!cierre || new Date().getHours() < 19;
+  $('hoy-numeros').replaceChildren(
+    numero(minutosTexto(suma(ses, 'minutos')), 'de estudio hoy'),
+    numero(prios.filter(p => p.hecha).length + ' de ' + prios.length, 'prioridades'),
+    numero(cierre ? 'Hecho' : 'Pendiente', 'cierre del día'));
+
+  $('prioridades').replaceChildren(...(prios.length
+    ? prios.map(p => itemTarea(p.texto, p.hecha, () => cambiar('prioridades', p.id, { hecha: !p.hecha }), () => quitar('prioridades', p.id)))
+    : [vacio('Todavía no hay prioridades para hoy. Se eligen en el cierre de la noche, o agregalas acá.')]));
+
+  $('capturas').replaceChildren(...filasDe('capturas', h).sort(porCreado).reverse().map(c => itemCaptura(c, false)));
+  const pendientes = E.capturas.filter(c => c.tipo === 'tarea' && !c.hecha && c.fecha < h).sort(porCreado);
+  $('pendientes-titulo').hidden = !pendientes.length;
+  $('pendientes').replaceChildren(...pendientes.map(c => itemCaptura(c, true)));
+  renderFoco();
+}
+
+function renderFoco() {
+  const h = hoy();
+  // Si todavía no empezó el plan, mostramos el primer día.
+  const fecha = h < PLAN_SEMANAS[0].desde ? PLAN_SEMANAS[0].desde : h;
+  const sem = semanaDe(fecha), dia = PLAN_DIAS[fecha];
+  if (fecha !== h) $('foco-semana').textContent = 'Tu plan empieza el ' + fechaLarga(fecha);
+  else $('foco-semana').textContent = sem ? 'Semana ' + sem.n + ' de ' + PLAN_SEMANAS.length + ' · ' + sem.foco : 'Terminaste el plan de preparación';
+
+  if (dia) {
+    $('foco-tema').textContent = (fecha !== h ? 'Primer día: ' : 'Hoy: ') + dia.tema;
+    $('foco-hacer').textContent = dia.hacer;
+    $('foco-extra').textContent = dia.extra || '';
+  } else if (sem) {
+    $('foco-tema').textContent = 'Esta semana: ' + sem.foco;
+    $('foco-hacer').textContent = 'Elegí uno de los temas de la semana y dedicale tu bloque de estudio de hoy.';
+    $('foco-extra').textContent = '';
+  } else {
+    $('foco-tema').textContent = 'Llegaste a marzo';
+    $('foco-hacer').textContent = 'Es momento de armar el plan para tu primer cuatrimestre. Pedíselo a Claude con tu plan de estudios a mano.';
+    $('foco-extra').textContent = '';
+  }
+  $('foco-prompt').textContent = promptEstudio(dia ? dia.tema : (sem ? sem.foco : 'cómo organizar mi primer cuatrimestre'), dia && dia.pista);
+}
+
+/* ---------- 8. Pantalla ESTUDIAR ---------- */
+
+let relojIntervalo = null;
+
+function renderEstudiar() {
+  const ses = filasDe('estudio', hoy()).sort(porCreado).reverse();
+  $('sesiones').replaceChildren(...(ses.length
+    ? ses.map(s => el('li', null,
+        el('span', { className: 'txt' },
+          el('b', { textContent: s.tema }),
+          ' · ' + minutosTexto(s.minutos) + (s.concentracion ? ' · concentración ' + s.concentracion + '/5' : ''),
+          s.nota ? el('span', { className: 'nota bloque', textContent: s.nota }) : null),
+        botonBorrar(() => quitar('estudio', s.id))))
+    : [vacio('Todavía no registraste estudio hoy.')]));
+  renderCrono();
+}
+
+function renderCrono() {
+  const c = E.estado.crono, activo = !!(c && c.inicio);
+  $('crono-card').classList.toggle('activo', activo);
+  $('crono-btn').textContent = activo ? 'Terminar' : 'Empezar';
+  $('crono-info').textContent = activo
+    ? 'Estudiando ' + c.tema + '. Podés cerrar Night: el cronómetro sigue contando.'
+    : 'Tocá Empezar cuando arranques. Al terminar, completás cómo te fue.';
+  clearInterval(relojIntervalo);
+  const tic = () => {
+    const s = activo ? Math.max(0, Math.floor((Date.now() - c.inicio) / 1000)) : 0;
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+    $('reloj').textContent = (h ? h + ':' + dos(m) : dos(m)) + ':' + dos(s % 60);
+  };
+  tic();
+  if (activo) relojIntervalo = setInterval(tic, 1000);
+}
+
+function temaElegido() {
+  const t = elegido('sesion-tema');
+  return t === 'Otro' ? ($('sesion-otro').value.trim() || null) : t;
+}
+
+async function alternarCrono() {
+  const c = E.estado.crono;
+  if (c && c.inicio) {
+    const min = Math.max(1, Math.round((Date.now() - c.inicio) / 60000));
+    try { await Datos.guardarEstado({ ...E.estado, crono: null }); } catch { avisar('No se pudo detener. Probá de nuevo.'); return; }
+    const conocido = TEMAS.includes(c.tema);
+    elegir('sesion-tema', conocido ? c.tema : 'Otro');
+    $('sesion-otro').hidden = conocido;
+    if (!conocido) $('sesion-otro').value = c.tema;
+    $('sesion-min').value = min;
+    elegir('sesion-min-chips', min);
+    avisar('Listo: ' + minutosTexto(min) + '. Completá cómo te fue y guardá.');
+    $('sesion-conc').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } else {
+    const tema = temaElegido();
+    if (!tema) { avisar('Primero elegí un tema.'); return; }
+    try { await Datos.guardarEstado({ ...E.estado, crono: { inicio: Date.now(), tema } }); }
+    catch { avisar('No se pudo iniciar. Revisá tu conexión.'); }
+  }
+}
+
+async function guardarSesion(ev) {
+  ev.preventDefault();
+  const tema = temaElegido(), minutos = Math.round(Number($('sesion-min').value));
+  if (!tema) { avisar('Elegí un tema.'); return; }
+  if (!(minutos >= 1 && minutos <= 600)) { avisar('Poné cuántos minutos estudiaste (entre 1 y 600).'); return; }
+  $('sesion-guardar').disabled = true;
+  const ok = await agregarFila('estudio', {
+    fecha: hoy(), tema, minutos,
+    concentracion: Number(elegido('sesion-conc')) || null,
+    nota: $('sesion-nota').value.trim(),
+    creado: Date.now(),
+  });
+  $('sesion-guardar').disabled = false;
+  if (ok) {
+    $('sesion-min').value = ''; $('sesion-nota').value = '';
+    elegir('sesion-conc', null); elegir('sesion-min-chips', null);
+    avisar('Sesión guardada.');
+  }
+}
+
+/* ---------- 9. Pantalla CIERRE ---------- */
+
+// La charla vive en memoria mientras hacés el cierre; se guarda al final.
+const charla = { turnos: [], ctl: null, resumen: '', rehacer: false };
+
+function renderCierre() {
+  const h = hoy(), c = E.cierres.find(x => x.fecha === h);
+  const hecho = !!c && !charla.rehacer;
+  $('cierre-hecho').hidden = !hecho;
+  $('cierre-flujo').hidden = hecho;
+  if (hecho) {
+    $('hecho-resumen').textContent = c.resumen || 'Cierre guardado. Que descanses.';
+    const prios = filasDe('prioridades', sumarDias(h, 1)).sort(porOrden);
+    $('hecho-prios').replaceChildren(...(prios.length ? prios.map(p => el('li', { textContent: p.texto })) : [el('li', { textContent: 'Sin prioridades cargadas.' })]));
+  }
+  const ses = filasDe('estudio', h), prios = filasDe('prioridades', h);
+  $('cierre-numeros').replaceChildren(
+    numero(minutosTexto(suma(ses, 'minutos')), ses.length === 1 ? '1 sesión' : ses.length + ' sesiones'),
+    numero(prios.filter(p => p.hecha).length + ' de ' + prios.length, 'prioridades'),
+    numero(String(filasDe('capturas', h).length), 'capturas'));
+  if (!charla.ctl) renderCharla(); // no tocar la charla mientras Claude escribe
+}
+
+function renderCharla() {
+  $('chat').replaceChildren(...charla.turnos.map(t => el('div', { className: 'msg ' + (t.role === 'user' ? 'yo' : 'night'), textContent: t.content })));
+}
+
+function renderModoIA() {
+  const hay = !!IA.sample;
+  $('chat-enviar').hidden = !hay;
+  $('proponer').hidden = !hay;
+  $('chat-ayuda').textContent = hay
+    ? 'Escribí o dictá cómo te fue. Night te responde y pueden charlar un rato.'
+    : 'Escribí cómo te fue. Se guarda junto con tu cierre.';
+}
+
+function errorIA(e, idEstado) {
+  $(idEstado).textContent = mensajeErrorIA(e);
+  if (ERRORES_PERMANENTES.includes(e && e.code)) { IA.sample = null; renderModoIA(); }
+}
+
+// Todo lo que Night le cuenta a Claude sobre tu día.
+function contextoDelDia() {
+  const h = hoy(), manana = sumarDias(h, 1);
+  const corto = (t, max) => String(t || '').replace(/\s+/g, ' ').slice(0, max || 200);
+  const ses = filasDe('estudio', h), prios = filasDe('prioridades', h), caps = filasDe('capturas', h);
+  const pendientes = E.capturas.filter(c => c.tipo === 'tarea' && !c.hecha);
+  const sem = semanaDe(h), dia = PLAN_DIAS[h], diaManana = PLAN_DIAS[manana], semManana = semanaDe(manana);
+  const energia = elegido('c-energia'), animo = elegido('c-animo'), sueno = $('c-sueno').value;
+  const anteriores = E.cierres.filter(c => c.fecha < h).sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 5);
+
+  const L = ['DATOS DE HOY (' + fechaLarga(h) + ')'];
+  if (sem) L.push('Plan: semana ' + sem.n + '. Foco: ' + sem.foco);
+  if (dia) L.push('Tarea de estudio planificada para hoy: ' + dia.tema);
+  L.push('Estudio de hoy: ' + (ses.length
+    ? suma(ses, 'minutos') + ' minutos en ' + ses.length + (ses.length === 1 ? ' sesión. ' : ' sesiones. ') + ses.map(s => s.tema + ' ' + s.minutos + ' min' +
+        (s.concentracion ? ', concentración ' + s.concentracion + '/5' : '') + (s.nota ? ', anotó: "' + corto(s.nota) + '"' : '')).join('; ')
+    : 'no registró estudio'));
+  L.push('Prioridades de hoy: ' + (prios.length ? prios.map(p => (p.hecha ? '[cumplida] ' : '[no cumplida] ') + corto(p.texto)).join('; ') : 'no tenía prioridades cargadas'));
+  if (caps.length) L.push('Capturas de hoy: ' + caps.map(c => '(' + c.tipo + ') ' + corto(c.texto, 120)).join('; '));
+  if (pendientes.length) L.push('Tareas pendientes: ' + pendientes.slice(0, 10).map(c => corto(c.texto, 100)).join('; '));
+  L.push('Cómo está: energía ' + (energia ? energia + '/5' : 'sin dato') + ', ánimo ' + (animo ? animo + '/5' : 'sin dato') + (sueno !== '' ? ', durmió ' + sueno + ' h' : ''));
+  if (diaManana) L.push('Tarea de estudio planificada para mañana: ' + diaManana.tema);
+  else if (semManana) L.push('Foco de estudio para mañana: ' + semManana.foco);
+  if (anteriores.length) {
+    L.push('', 'DÍAS ANTERIORES');
+    for (const c of anteriores) {
+      L.push('- ' + fechaLarga(c.fecha) + ': ' + suma(filasDe('estudio', c.fecha), 'minutos') + ' min de estudio, energía ' +
+        (c.energia ?? 'sin dato') + '/5, ánimo ' + (c.animo ?? 'sin dato') + '/5' + (c.resumen ? '. ' + corto(c.resumen) : ''));
+    }
+  }
+  return L.join('\n');
+}
+
+async function enviarCharla(ev) {
+  ev.preventDefault();
+  const texto = $('chat-texto').value.trim();
+  if (!texto || !IA.sample || charla.ctl) return;
+  charla.turnos.push({ role: 'user', content: texto });
+  $('chat-texto').value = '';
+  renderCharla();
+  const burbuja = el('div', { className: 'msg night pensando', textContent: 'Pensando…' });
+  $('chat').append(burbuja);
+  charla.ctl = new AbortController();
+  $('chat-enviar').disabled = true; $('chat-parar').hidden = false;
+  $('chat-estado').textContent = 'Puede tardar unos segundos.';
+  try {
+    const respuesta = await responderCoach(contextoDelDia(), charla.turnos, {
+      signal: charla.ctl.signal,
+      onText: ({ text }) => { burbuja.classList.remove('pensando'); burbuja.textContent = text; },
+    });
+    charla.turnos.push({ role: 'assistant', content: respuesta });
+    $('chat-estado').textContent = '';
+  } catch (e) {
+    if (e && e.text) charla.turnos.push({ role: 'assistant', content: e.text + ' […]' });
+    else { charla.turnos.pop(); $('chat-texto').value = texto; } // te devolvemos el texto para reintentar
+    errorIA(e, 'chat-estado');
+  } finally {
+    charla.ctl = null;
+    $('chat-enviar').disabled = false; $('chat-parar').hidden = true;
+    renderCharla();
+  }
+}
+
+function textoCharla() {
+  const lineas = charla.turnos.map(t => (t.role === 'user' ? 'Persona: ' : 'Night: ') + t.content);
+  const borrador = $('chat-texto').value.trim();
+  if (borrador) lineas.push('Persona: ' + borrador);
+  return lineas.join('\n');
+}
+
+async function proponer() {
+  if (!IA.sample) return;
+  $('proponer').disabled = true;
+  $('cierre-estado').textContent = 'Night está armando tu plan…';
+  try {
+    const { resumen, prioridades } = await proponerPrioridades(contextoDelDia(), textoCharla());
+    prioridades.forEach((p, i) => { $('pm-' + i).value = p; });
+    charla.resumen = resumen;
+    $('cierre-estado').textContent = 'Revisalas y cambiá lo que quieras antes de guardar.';
+  } catch (e) {
+    errorIA(e, 'cierre-estado');
+  } finally {
+    $('proponer').disabled = false;
+  }
+}
+
+async function guardarCierre() {
+  const h = hoy(), manana = sumarDias(h, 1);
+  const energia = Number(elegido('c-energia')) || null, animo = Number(elegido('c-animo')) || null;
+  const sueno = $('c-sueno').value === '' ? null : Number($('c-sueno').value);
+  const prios = [0, 1, 2].map(i => $('pm-' + i).value.trim()).filter(Boolean);
+  if (!energia || !animo) { avisar('Contame tu energía y tu ánimo (paso 2).'); return; }
+  if (!prios.length) { avisar('Escribí al menos una prioridad para mañana (paso 4).'); return; }
+
+  const relato = [...charla.turnos.filter(t => t.role === 'user').map(t => t.content), $('chat-texto').value.trim()].filter(Boolean).join('\n\n');
+  $('guardar-cierre').disabled = true;
+  try {
+    // Si estás rehaciendo el cierre, primero borramos las prioridades que había creado el anterior.
+    const previo = E.cierres.find(c => c.fecha === h);
+    for (const id of (previo && previo.prioridades_ids) || []) await Datos.borrar('prioridades', id).catch(() => {});
+    const ids = [];
+    for (const [i, texto] of prios.entries()) {
+      const ref = await Datos.agregar('prioridades', { fecha: manana, texto, hecha: false, orden: i, origen: 'cierre', creado: Date.now() });
+      ids.push(ref.id);
+    }
+    await Datos.guardar('cierres', h, {
+      fecha: h, energia, animo, sueno_horas: sueno, relato,
+      conversacion: charla.turnos.map(t => ({ rol: t.role === 'user' ? 'yo' : 'night', texto: t.content })),
+      resumen: charla.resumen || '', prioridades_ids: ids, guardado: Date.now(),
+    });
+    Object.assign(charla, { turnos: [], resumen: '', rehacer: false });
+    $('chat-texto').value = ''; $('cierre-estado').textContent = ''; $('chat-estado').textContent = '';
+    for (const i of [0, 1, 2]) $('pm-' + i).value = '';
+    avisar('Cierre guardado. Que descanses.');
+    renderTodo();
+  } catch {
+    avisar('No se pudo guardar el cierre. Probá de nuevo.');
+  } finally {
+    $('guardar-cierre').disabled = false;
+  }
+}
+
+function rehacerCierre() {
+  const h = hoy(), c = E.cierres.find(x => x.fecha === h);
+  if (!c) return;
+  charla.rehacer = true;
+  charla.turnos = (c.conversacion || []).map(t => ({ role: t.rol === 'yo' ? 'user' : 'assistant', content: t.texto }));
+  charla.resumen = c.resumen || '';
+  elegir('c-energia', c.energia); elegir('c-animo', c.animo);
+  $('c-sueno').value = c.sueno_horas ?? '';
+  filasDe('prioridades', sumarDias(h, 1)).sort(porOrden).slice(0, 3).forEach((p, i) => { $('pm-' + i).value = p.texto; });
+  renderCierre();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- 10. Pantalla SEMANA ---------- */
+
+function barra(etiqueta, fraccion, valor, esHoy) {
+  const ancho = Math.round(Math.max(0, Math.min(1, fraccion)) * 100);
+  return el('div', { className: 'barra' + (esHoy ? ' hoy' : '') },
+    el('span', { className: 'lbl-b', textContent: etiqueta }),
+    el('div', { className: 'pista' }, el('div', { className: 'relleno', style: 'width:' + ancho + '%' })),
+    el('span', { className: 'v', textContent: valor }));
+}
+
+// Cuántos días seguidos hiciste el cierre (si hoy todavía no, cuenta desde ayer).
+function racha() {
+  const fechas = new Set(E.cierres.map(c => c.fecha));
+  let d = hoy(), n = 0;
+  if (!fechas.has(d)) d = sumarDias(d, -1);
+  while (fechas.has(d)) { n++; d = sumarDias(d, -1); }
+  return n;
+}
+
+function renderSemana() {
+  const h = hoy();
+  const dias = [...Array(7)].map((_, i) => sumarDias(h, i - 6));
+  const minPorDia = dias.map(d => suma(filasDe('estudio', d), 'minutos'));
+  const cierres7 = E.cierres.filter(c => c.fecha >= dias[0] && c.fecha <= h);
+  const prom = campo => {
+    const v = promedio(cierres7.map(c => c[campo]).filter(x => typeof x === 'number'));
+    return v == null ? '—' : v.toFixed(1).replace('.', ',');
+  };
+  const n = racha();
+  $('sem-numeros').replaceChildren(
+    numero(minutosTexto(minPorDia.reduce((a, b) => a + b, 0)), 'de estudio en 7 días'),
+    numero(n + (n === 1 ? ' día' : ' días'), 'seguidos con cierre'),
+    numero(prom('energia') + ' / 5', 'energía promedio'),
+    numero(prom('sueno_horas') + ' h', 'sueño promedio'));
+
+  const max = Math.max(60, ...minPorDia);
+  $('sem-barras').replaceChildren(...dias.map((d, i) => barra(diaCorto(d), minPorDia[i] / max, minutosTexto(minPorDia[i]), d === h)));
+
+  // Minutos por tema: es un GROUP BY tema con SUM(minutos), hecho a mano.
+  const porTema = {};
+  for (const s of E.estudio) if (s.fecha >= dias[0] && s.fecha <= h) porTema[s.tema] = (porTema[s.tema] || 0) + (Number(s.minutos) || 0);
+  const temas = Object.entries(porTema).sort((a, b) => b[1] - a[1]);
+  const maxT = Math.max(1, ...temas.map(t => t[1]));
+  $('sem-temas').replaceChildren(...(temas.length
+    ? temas.map(([t, m]) => barra(t, m / maxT, minutosTexto(m)))
+    : [el('p', { className: 'nota', textContent: 'Cuando registres sesiones de estudio, vas a ver acá en qué temas pusiste tu tiempo.' })]));
+
+  const lista = [...E.cierres].sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 14);
+  $('sem-cierres').replaceChildren(...(lista.length
+    ? lista.map(c => el('li', null, el('span', { className: 'txt' },
+        el('b', { textContent: fechaLarga(c.fecha) }),
+        el('span', { className: 'nota bloque', textContent: [c.resumen, c.energia ? 'energía ' + c.energia + '/5' : '', c.animo ? 'ánimo ' + c.animo + '/5' : ''].filter(Boolean).join(' · ') }))))
+    : [vacio('Tu primer cierre va a aparecer acá.')]));
+}
+
+/* ---------- 11. Pantalla PLAN ---------- */
+
+function renderPlan() {
+  const h = hoy(), actual = semanaDe(h);
+  const fechaCorta = x => aFecha(x).toLocaleDateString('es-AR', { day: 'numeric', month: 'short' });
+  $('plan-tabla').tBodies[0].replaceChildren(...PLAN_SEMANAS.map(s => el('tr', { className: actual && actual.n === s.n ? 'actual' : '' },
+    el('td', { textContent: String(s.n) }),
+    el('td', { textContent: fechaCorta(s.desde) + ' – ' + fechaCorta(s.hasta) }),
+    el('td', { textContent: s.foco }),
+    el('td', { textContent: s.night }))));
+  $('plan-dias').replaceChildren(...Object.entries(PLAN_DIAS).map(([f, d]) => el('li', { className: f === h ? 'actual' : (f < h ? 'pasado' : '') },
+    el('b', { textContent: fechaLarga(f) }),
+    el('span', { className: 'bloque', textContent: d.tema }),
+    el('span', { className: 'nota bloque', textContent: d.hacer }))));
+}
+
+/* ---------- 12. Dibujar todo y navegar ---------- */
+
+function renderTodo() {
+  $('fecha-larga').textContent = fechaLarga(hoy());
+  dibujarLuna(progresoDelDia());
+  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan();
+}
+
+const VISTAS = ['hoy', 'estudiar', 'cierre', 'semana', 'plan'];
+function mostrarVista() {
+  const pedida = location.hash.slice(1), v = VISTAS.includes(pedida) ? pedida : 'hoy';
+  for (const n of VISTAS) $('v-' + n).hidden = n !== v;
+  for (const a of $('tabs').children) {
+    if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  }
+}
+
+/* ---------- 13. Dictado por voz ---------- */
+
+const Mic = { d: null, destino: null, boton: null, base: '' };
+const unir = (a, b) => (a && b ? a.replace(/\s+$/, '') + ' ' + b.trim() : (a || '') + (b || ''));
+
+async function prepararMic() {
+  Mic.d = await usar('dictation');
+  if (!Mic.d) return;
+  for (const b of document.querySelectorAll('.mic')) { b.hidden = false; b.addEventListener('click', () => alternarMic(b)); }
+  Mic.d.onPartial(({ text }) => { if (Mic.destino) Mic.destino.value = unir(Mic.base, text); });
+  Mic.d.onFinal(({ text }) => { if (Mic.destino) { Mic.base = unir(Mic.base, text); Mic.destino.value = Mic.base; } });
+  Mic.d.onState(({ state }) => {
+    const escuchando = state === 'listening';
+    if (Mic.boton) { Mic.boton.classList.toggle('on', escuchando); Mic.boton.setAttribute('aria-pressed', String(escuchando)); }
+    if (!escuchando) { Mic.boton = null; Mic.destino = null; }
+  });
+}
+
+function alternarMic(b) {
+  if (Mic.boton) { Mic.d.stop().catch(() => {}); return; } // si ya está escuchando, lo frena
+  Mic.boton = b; Mic.destino = $(b.dataset.para); Mic.base = Mic.destino.value;
+  Mic.d.start().catch(e => {
+    b.classList.remove('on'); Mic.boton = null; Mic.destino = null;
+    if (e && e.code === 'not_granted') document.querySelectorAll('.mic').forEach(x => { x.hidden = true; });
+    else if (!(e && e.code === 'dismissed')) avisar('No se pudo usar el micrófono.');
+  });
+}
+
+/* ---------- 14. Arranque ---------- */
+
+function suscribir() {
+  const desde = sumarDias(hoy(), -60); // traemos los últimos 60 días (y lo que viene)
+  let confirmado = false;
+  const espera = setTimeout(() => { if (!confirmado) mostrarAviso('Todavía no pude traer tus datos. Si tarda mucho, revisá tu conexión.'); }, 10000);
+  const listo = meta => { if (!meta.fromCache && !confirmado) { confirmado = true; clearTimeout(espera); ocultarAviso(); } };
+  const error = e => {
+    clearTimeout(espera);
+    mostrarAviso(e && e.code === 'revoked' ? 'Night perdió la conexión con tus datos. Volvé a abrirla.' : 'No pude leer tus datos. Volvé a abrir Night en un rato.');
+  };
+  for (const t of ['capturas', 'estudio', 'prioridades', 'cierres']) {
+    Datos.escuchar(t, desde, (filas, meta) => { E[t] = filas; listo(meta); renderTodo(); }, error);
+  }
+  Datos.escucharEstado((datos, meta) => { E.estado = datos; listo(meta); renderCrono(); dibujarLuna(progresoDelDia()); }, error);
+}
+
+async function iniciar() {
+  // Controles que no dependen de los datos.
+  grupo('captura-tipo', [{ texto: 'Tarea', valor: 'tarea' }, { texto: 'Idea', valor: 'idea' }, { texto: 'Nota', valor: 'nota' }]);
+  elegir('captura-tipo', 'nota');
+  grupo('sesion-tema', TEMAS, t => { $('sesion-otro').hidden = t !== 'Otro'; if (t === 'Otro') $('sesion-otro').focus(); });
+  grupo('sesion-min-chips', [15, 25, 45, 60, 90].map(m => ({ texto: m + ' min', valor: m })), m => { $('sesion-min').value = m; });
+  for (const id of ['sesion-conc', 'c-energia', 'c-animo']) grupo(id, [1, 2, 3, 4, 5]);
+  const area = PLAN_DIAS[hoy()] && PLAN_DIAS[hoy()].area;
+  if (area) elegir('sesion-tema', area);
+
+  // Qué hace cada botón.
+  $('form-prioridad').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const texto = $('nueva-prioridad').value.trim();
+    if (!texto) return;
+    const orden = filasDe('prioridades', hoy()).length;
+    if (await agregarFila('prioridades', { fecha: hoy(), texto, hecha: false, orden, origen: 'manual', creado: Date.now() })) $('nueva-prioridad').value = '';
+  });
+  $('form-captura').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const texto = $('captura-texto').value.trim();
+    if (!texto) return;
+    if (await agregarFila('capturas', { fecha: hoy(), texto, tipo: elegido('captura-tipo') || 'nota', hecha: false, creado: Date.now() })) {
+      $('captura-texto').value = '';
+      avisar('Guardado.');
+    }
+  });
+  $('captura-texto').addEventListener('keydown', ev => { if (ev.key === 'Enter' && (ev.ctrlKey || ev.metaKey)) $('form-captura').requestSubmit(); });
+  $('copiar-prompt').addEventListener('click', () => {
+    navigator.clipboard.writeText($('foco-prompt').textContent)
+      .then(() => { $('copiar-estado').textContent = 'Copiado.'; })
+      .catch(() => { $('copiar-estado').textContent = 'No pude copiar: seleccioná el texto y copialo a mano.'; });
+  });
+  $('sesion-min').addEventListener('input', () => elegir('sesion-min-chips', $('sesion-min').value));
+  $('crono-btn').addEventListener('click', alternarCrono);
+  $('form-sesion').addEventListener('submit', guardarSesion);
+  $('form-chat').addEventListener('submit', enviarCharla);
+  $('chat-parar').addEventListener('click', () => { if (charla.ctl) charla.ctl.abort(); });
+  $('proponer').addEventListener('click', proponer);
+  $('guardar-cierre').addEventListener('click', guardarCierre);
+  $('rehacer').addEventListener('click', rehacerCierre);
+  addEventListener('hashchange', () => { mostrarVista(); window.scrollTo(0, 0); });
+  // Si dejás Night abierta y cambia el día, se actualiza al volver.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) renderTodo(); });
+
+  mostrarVista();
+  renderTodo();
+  renderModoIA();
+
+  // Conectar con tu cuenta de Claude.
+  const [hayDatos] = await Promise.all([Datos.conectar(), IA.conectar(), prepararMic()]);
+  renderModoIA();
+  if (!hayDatos) {
+    mostrarAviso('Night guarda tus datos en tu cuenta de Claude. Abrila desde claude.ai con tu sesión iniciada para empezar a usarla.');
+    return;
+  }
+  suscribir();
+}
+
+iniciar();

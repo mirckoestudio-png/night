@@ -1,0 +1,108 @@
+# Semana 1: cómo funciona Night por dentro
+
+Esta semana construimos la primera versión de Night. Este diario te explica cómo funciona, desde cero. No hace falta que entiendas todo hoy: volvé a leerlo durante la semana.
+
+## 1. Una página web tiene tres capas
+
+| Capa | Archivo | Qué hace | Comparación |
+|---|---|---|---|
+| **HTML** | `index.html` | La estructura: qué hay en la pantalla (títulos, botones, campos de texto) | El esqueleto |
+| **CSS** | `estilo.css` | La apariencia: colores, tamaños, cómo se acomoda todo | La ropa |
+| **JavaScript** | los `.js` | El comportamiento: qué pasa cuando tocás un botón | Los músculos |
+
+Abrí `index.html` y buscá `<section id="v-hoy"`. Ahí empieza la pantalla **Hoy**. Cada pantalla es una `<section>`, y `app.js` muestra una a la vez según la pestaña que tocaste.
+
+## 2. Los cuatro archivos de JavaScript
+
+Separamos el código por responsabilidad, como se hace en proyectos profesionales:
+
+- **`plan.js`**: solo datos. Las semanas del plan y los días de la semana 1. Si querés cambiar qué estudiás un día, se cambia acá.
+- **`datos.js`**: guardar y leer. Es la puerta a tu base de datos.
+- **`ia.js`**: las conversaciones con Claude. Acá están los *prompts*.
+- **`app.js`**: las pantallas y los botones. Usa a los otros tres.
+
+## 3. Tus datos ya son una base de datos
+
+Night guarda todo en tu cuenta de Claude, en un espacio privado. Aunque no usa SQL todavía, ya está organizado como una base de datos:
+
+- una **colección** es una **tabla**,
+- un **documento** es una **fila**,
+- cada **campo** es una **columna**.
+
+Estas son tus tablas por ahora:
+
+**`estudio`**: una fila por sesión de estudio.
+
+| fecha | tema | minutos | concentracion | nota | creado |
+|---|---|---|---|---|---|
+| 2026-12-11 | Lógica | 45 | 4 | Las proposiciones son frases verdaderas o falsas. | 1797022800000 |
+
+**`prioridades`**: una fila por prioridad, con la fecha del día para el que es.
+
+| fecha | texto | hecha | orden | origen |
+|---|---|---|---|---|
+| 2026-12-12 | Hacer las tablas de verdad | false | 0 | cierre |
+
+**`capturas`**: ideas, tareas y notas (`fecha`, `texto`, `tipo`, `hecha`).
+
+**`cierres`**: una fila por día. Su id es la fecha, así no puede haber dos cierres el mismo día (`energia`, `animo`, `sueno_horas`, `relato`, `conversacion`, `resumen`).
+
+Dos detalles de especialista que ya están aplicados:
+
+- **Las fechas van como `AAAA-MM-DD`.** Es el formato estándar de las bases de datos y tiene una ventaja: ordenarlo como texto lo ordena por fecha.
+- **`creado` es un número enorme:** la cantidad de milisegundos desde el 1 de enero de 1970. Así guardan el tiempo casi todas las computadoras.
+
+## 4. Cómo Night habla con Claude
+
+Claude **no recuerda nada** entre una conversación y otra. Por eso, en cada cierre, Night le manda todo junto:
+
+1. **Quién sos** (`QUIEN_SOS` en `ia.js`): tus carreras, el ingreso, tu objetivo.
+2. **Cómo tiene que responder** (`REGLAS_COACH`): en rioplatense, máximo 120 palabras, sin frases vacías, terminando con una pregunta o una sugerencia.
+3. **Tus datos de hoy** (`contextoDelDia()` en `app.js`): minutos, prioridades, energía y los últimos 5 cierres.
+4. **La charla** hasta ese momento.
+
+Ese texto se llama **prompt**. Escribir buenos prompts es una habilidad: fijate que las reglas son concretas ("máximo 120 palabras") y no vagas ("sé breve").
+
+Para proponer las prioridades, Night le pide a Claude la respuesta en **JSON**, un formato de datos que un programa puede leer sin ambigüedad:
+
+```json
+{ "resumen": "Día sólido de lógica con energía media.",
+  "prioridades": ["Hacer las tablas de verdad", "Estudiar 60 minutos", "Ordenar el escritorio"] }
+```
+
+Y aunque lo pidamos bien, el código **revisa** lo que llega antes de usarlo. Regla de oro con datos: nunca confíes ciegamente en lo que viene de afuera.
+
+## 5. La luna
+
+La luna del encabezado es tu progreso del día:
+
+- 40 % por tus prioridades cumplidas,
+- 40 % por tu estudio (90 minutos = completo),
+- 20 % por hacer el cierre.
+
+Es una **métrica compuesta**: varias medidas combinadas con pesos. En la carrera vas a ver muchas, como índices de satisfacción o de rendimiento.
+
+## 6. Para pensar esta semana
+
+No hace falta escribir código. Son preguntas para entender lo que construimos y prepararte para la semana 2:
+
+1. **Lógica.** En `app.js`, buscá la función `progresoDelDia`. Si cumpliste 2 de 3 prioridades, estudiaste 45 minutos y no hiciste el cierre, ¿cuánto se ilumina la luna? (Respuesta abajo.)
+2. **Datos.** Mirá la tabla `estudio`. La columna `tema` repite "Lógica" en muchas filas. ¿Qué problema podría traer eso si un día querés renombrar el tema? Esta es la pregunta que responde la normalización, en la semana 2.
+3. **Modelado.** En un papel, anotá qué "cosas" existen en Night (sesiones, temas, días, prioridades…) y cómo se relacionan entre sí. Por ejemplo: "un día tiene muchas sesiones". Es tu primer borrador de diagrama entidad-relación.
+4. **Prompts.** Leé `REGLAS_COACH` en `ia.js`. Si después de unos días querés que Night sea más exigente, o más suave, ¿qué línea cambiarías? Contámelo y lo cambiamos juntos.
+
+## Glosario
+
+| Palabra | Qué significa |
+|---|---|
+| **Variable** | Un nombre que guarda un valor, como `minutos = 45` |
+| **Función** | Un bloque de código con nombre que hace una tarea, como `progresoDelDia()` |
+| **Base de datos** | Un lugar organizado donde se guardan datos para consultarlos después |
+| **Tabla / fila / columna** | Cómo se organizan los datos: cada fila es un registro y cada columna un dato |
+| **Prompt** | El texto con instrucciones y datos que se le manda a una IA |
+| **JSON** | Un formato de texto para intercambiar datos entre programas |
+| **API** | La forma en que un programa le pide algo a otro |
+
+---
+
+*Respuesta de la pregunta 1:* 0,4 × (2/3) + 0,4 × (45/90) + 0,2 × 0 = 0,267 + 0,2 + 0 ≈ **47 %**.

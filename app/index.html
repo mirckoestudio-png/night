@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night</title>
+<meta name="claude:search" content="Night es una app personal de productividad y estudio con estética nocturna y una luna que se ilumina con el progreso del día. Se anotan prioridades, ideas y tareas, se registran sesiones de estudio con cronómetro y cada noche se hace un cierre del día con un coach de IA que propone las prioridades de mañana. Se parece a un diario, un planificador y un registro de hábitos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<!--
+  index.html — la ESTRUCTURA de Night (qué hay en la pantalla).
+  La apariencia está en estilo.css y el comportamiento en los archivos .js.
+  Cada pantalla es una <section> con id "v-algo"; app.js muestra una a la vez.
+-->
+<header class="cab">
+  <div class="cab-in">
+    <svg id="luna" class="luna" viewBox="0 0 48 48" role="img" aria-label="Tu luna de hoy">
+      <circle cx="24" cy="24" r="20" class="luna-sombra"/>
+      <path id="luna-luz" class="luna-luz" d=""/>
+      <circle cx="24" cy="24" r="20" class="luna-borde"/>
+    </svg>
+    <div>
+      <h1>Night</h1>
+      <p id="fecha-larga" class="sub"></p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Secciones">
+  <a href="#hoy" data-v="hoy">Hoy</a>
+  <a href="#estudiar" data-v="estudiar">Estudiar</a>
+  <a href="#cierre" data-v="cierre">Cierre</a>
+  <a href="#semana" data-v="semana">Semana</a>
+  <a href="#plan" data-v="plan">Plan</a>
+</nav>
+
+<p id="aviso" class="aviso" hidden></p>
+
+<main>
+  <!-- ============ HOY ============ -->
+  <section id="v-hoy" class="vista">
+    <a id="llamado-cierre" class="llamado" href="#cierre" hidden>
+      <b>Es de noche: hacé tu cierre</b>
+      <span>Cinco minutos para cerrar el día y elegir las prioridades de mañana.</span>
+    </a>
+
+    <div class="numeros" id="hoy-numeros"></div>
+    <p class="nota">La luna de arriba se ilumina a medida que cumplís tus prioridades, estudiás y hacés el cierre.</p>
+
+    <article class="card">
+      <h2>Prioridades de hoy</h2>
+      <ul id="prioridades" class="lista"></ul>
+      <form id="form-prioridad" class="fila">
+        <input id="nueva-prioridad" placeholder="Agregar una prioridad" maxlength="140" aria-label="Nueva prioridad">
+        <button class="btn sec">Agregar</button>
+      </form>
+    </article>
+
+    <article class="card foco">
+      <p class="etiqueta" id="foco-semana"></p>
+      <h2 id="foco-tema"></h2>
+      <p id="foco-hacer"></p>
+      <p class="nota" id="foco-extra"></p>
+      <details>
+        <summary>Estudiar este tema con Claude</summary>
+        <p class="nota">Copiá esta pregunta y pegala en un chat nuevo de Claude:</p>
+        <p class="prompt" id="foco-prompt"></p>
+        <div class="fila">
+          <button type="button" class="btn sec" id="copiar-prompt">Copiar</button>
+          <span class="nota" id="copiar-estado"></span>
+        </div>
+      </details>
+    </article>
+
+    <article class="card">
+      <h2>Captura rápida</h2>
+      <form id="form-captura">
+        <div class="campo-mic">
+          <textarea id="captura-texto" rows="2" placeholder="Una idea, una tarea, algo que no querés olvidar…" aria-label="Texto de la captura"></textarea>
+          <button type="button" class="mic" data-para="captura-texto" aria-label="Dictar" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+        </div>
+        <div class="fila entre">
+          <div class="chips" id="captura-tipo" role="radiogroup" aria-label="Tipo de captura"></div>
+          <button class="btn">Guardar</button>
+        </div>
+      </form>
+      <ul id="capturas" class="lista separada"></ul>
+      <h3 id="pendientes-titulo" hidden>Tareas pendientes de otros días</h3>
+      <ul id="pendientes" class="lista"></ul>
+    </article>
+  </section>
+
+  <!-- ============ ESTUDIAR ============ -->
+  <section id="v-estudiar" class="vista" hidden>
+    <form class="card" id="form-sesion">
+      <p class="etiqueta">Sesión de estudio</p>
+      <h2>¿Qué vas a estudiar?</h2>
+      <div class="chips" id="sesion-tema" role="radiogroup" aria-label="Tema"></div>
+      <input id="sesion-otro" placeholder="¿Qué tema?" maxlength="60" aria-label="Otro tema" hidden>
+
+      <div class="crono" id="crono-card">
+        <p class="reloj" id="reloj">00:00</p>
+        <p class="nota" id="crono-info"></p>
+        <button type="button" class="btn grande" id="crono-btn">Empezar</button>
+      </div>
+
+      <label class="lbl" for="sesion-min">Minutos</label>
+      <div class="fila">
+        <div class="chips" id="sesion-min-chips" role="radiogroup" aria-label="Minutos rápidos"></div>
+        <input id="sesion-min" type="number" inputmode="numeric" min="1" max="600" class="corto" aria-label="Minutos">
+      </div>
+
+      <p class="lbl">Concentración</p>
+      <div class="escala" id="sesion-conc" role="radiogroup" aria-label="Concentración de 1 a 5"></div>
+      <p class="nota">1 = me distraje todo el tiempo · 5 = foco total</p>
+
+      <label class="lbl" for="sesion-nota">¿Qué aprendiste? <span class="nota">Opcional, pero te va a servir para repasar.</span></label>
+      <div class="campo-mic">
+        <textarea id="sesion-nota" rows="3" placeholder="Con tus palabras, en una o dos frases."></textarea>
+        <button type="button" class="mic" data-para="sesion-nota" aria-label="Dictar" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      </div>
+      <button class="btn grande" id="sesion-guardar">Guardar sesión</button>
+    </form>
+
+    <article class="card">
+      <h2>Sesiones de hoy</h2>
+      <ul id="sesiones" class="lista"></ul>
+    </article>
+  </section>
+
+  <!-- ============ CIERRE ============ -->
+  <section id="v-cierre" class="vista" hidden>
+    <article class="card" id="cierre-hecho" hidden>
+      <p class="etiqueta">Cierre de hoy guardado</p>
+      <h2 id="hecho-resumen"></h2>
+      <h3>Tus prioridades para mañana</h3>
+      <ol id="hecho-prios" class="numerada"></ol>
+      <div class="fila"><button type="button" class="btn sec" id="rehacer">Rehacer el cierre</button></div>
+    </article>
+
+    <div id="cierre-flujo" class="vista">
+      <article class="card">
+        <p class="etiqueta">Paso 1 de 4</p>
+        <h2>Tu día en números</h2>
+        <div id="cierre-numeros" class="numeros"></div>
+      </article>
+
+      <article class="card">
+        <p class="etiqueta">Paso 2 de 4</p>
+        <h2>¿Cómo estás?</h2>
+        <p class="lbl">Energía</p>
+        <div class="escala" id="c-energia" role="radiogroup" aria-label="Energía de 1 a 5"></div>
+        <p class="lbl">Ánimo</p>
+        <div class="escala" id="c-animo" role="radiogroup" aria-label="Ánimo de 1 a 5"></div>
+        <p class="nota">1 = muy bajo · 5 = excelente</p>
+        <label class="lbl" for="c-sueno">Horas que dormiste anoche</label>
+        <input id="c-sueno" type="number" inputmode="decimal" min="0" max="16" step="0.5" class="corto">
+      </article>
+
+      <article class="card">
+        <p class="etiqueta">Paso 3 de 4</p>
+        <h2>Contame tu día</h2>
+        <p class="nota" id="chat-ayuda"></p>
+        <div id="chat" class="chat" aria-live="polite"></div>
+        <form id="form-chat">
+          <div class="campo-mic">
+            <textarea id="chat-texto" rows="3" placeholder="Qué hiciste, qué no, qué te frenó, qué salió bien…" aria-label="Contale a Night tu día"></textarea>
+            <button type="button" class="mic" data-para="chat-texto" aria-label="Dictar" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+          </div>
+          <div class="fila">
+            <button class="btn" id="chat-enviar">Enviar</button>
+            <button type="button" class="btn sec" id="chat-parar" hidden>Detener</button>
+            <span class="nota" id="chat-estado"></span>
+          </div>
+        </form>
+      </article>
+
+      <article class="card">
+        <p class="etiqueta">Paso 4 de 4</p>
+        <h2>Plan de mañana</h2>
+        <p class="nota">Tres prioridades, chicas y concretas. Mañana las vas a ver en Hoy.</p>
+        <button type="button" class="btn sec" id="proponer">Que Night proponga 3 prioridades</button>
+        <ol class="numerada campos">
+          <li><input id="pm-0" maxlength="140" aria-label="Prioridad 1"></li>
+          <li><input id="pm-1" maxlength="140" aria-label="Prioridad 2"></li>
+          <li><input id="pm-2" maxlength="140" aria-label="Prioridad 3"></li>
+        </ol>
+        <button type="button" class="btn grande" id="guardar-cierre">Guardar cierre</button>
+        <p class="nota" id="cierre-estado"></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SEMANA ============ -->
+  <section id="v-semana" class="vista" hidden>
+    <div class="numeros cuatro" id="sem-numeros"></div>
+    <article class="card">
+      <h2>Minutos de estudio, últimos 7 días</h2>
+      <div id="sem-barras" class="barras"></div>
+    </article>
+    <article class="card">
+      <h2>En qué temas pusiste tu tiempo</h2>
+      <div id="sem-temas" class="barras"></div>
+    </article>
+    <article class="card">
+      <h2>Tus cierres</h2>
+      <ul id="sem-cierres" class="lista"></ul>
+    </article>
+  </section>
+
+  <!-- ============ PLAN ============ -->
+  <section id="v-plan" class="vista" hidden>
+    <article class="card">
+      <h2>Tu plan hasta marzo</h2>
+      <p>Diciembre y enero: construir Night y aprender las bases. Febrero: el ingreso es la prioridad; Night se usa, no se construye.</p>
+      <div class="scroll">
+        <table class="stack" id="plan-tabla">
+          <thead><tr><th>Semana</th><th>Fechas</th><th>Estudiás</th><th>En Night</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+    <article class="card">
+      <h2>Semana 1, día por día</h2>
+      <ol id="plan-dias" class="dias"></ol>
+    </article>
+    <article class="card">
+      <h2>Las reglas</h2>
+      <ul class="reglas">
+        <li>Entre 1 h 30 y 2 h por día, 6 días por semana. La constancia vale más que los maratones.</li>
+        <li>Si algo se atrasa, lo que no se negocia es SQL y estadística.</li>
+        <li>Con Claude: primero intentás solo, después pedís una pista y la solución queda para el final.</li>
+        <li>Nada entra en Night sin que lo entiendas.</li>
+      </ul>
+    </article>
+  </section>
+</main>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="plan.js"></script>
+<script src="datos.js"></script>
+<script src="ia.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
