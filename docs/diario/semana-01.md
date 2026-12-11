@@ -141,6 +141,8 @@ Elegiste mantener la noche y la luna, pero con más orden, y que Night ande igua
 3. **La luna se ve aunque esté vacía,** y al lado aparece el porcentaje del día. Es la misma cuenta de la sección 5.
 4. **Las pestañas tienen ícono.** En el celular el ícono va arriba del nombre, así entran las 6 aunque la pantalla mida 360 px.
 
+**Paso 2, Hoy.** Lo primero que ves es lo que te toca estudiar. No hizo falta tocar el código que arma la pantalla: solo se movió la tarjeta en `index.html`. Es una ventaja de separar la **estructura** (`index.html`), la **apariencia** (`estilo.css`) y el **comportamiento** (`app.js`): cada cambio toca un solo archivo.
+
 Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar de 1120, ¿cuántas líneas de `estilo.css` hay que cambiar? (Respuesta abajo.)
 
 ## Glosario

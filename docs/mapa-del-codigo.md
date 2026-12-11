@@ -31,7 +31,7 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L29 usar, L91 enCola
 
-## app/estilo.css (282 líneas)
+## app/estilo.css (295 líneas)
 
 - L9 Colores y medidas que se repiten (variables)
 - L33 Encabezado con la luna
@@ -44,30 +44,30 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L139 Micrófono dentro de un campo de texto
 - L150 Listas
 - L166 Foco del día y pregunta para Claude
-- L171 Cronómetro
-- L177 Charla del cierre
-- L188 Barras de la semana
-- L197 Plan
-- L208 Carreras
-- L234 Mensaje flotante
-- L245 Dos columnas en la computadora
-- L255 Celular
+- L178 Cronómetro
+- L184 Charla del cierre
+- L195 Barras de la semana
+- L204 Plan
+- L215 Carreras
+- L241 Mensaje flotante
+- L252 Dos columnas en la computadora
+- L268 Celular
 
 ## app/ia.js (85 líneas)
 
 - **(inicio)** (desde L1): L11 IA, L16 QUIEN_SOS, L25 REGLAS_COACH, L38 responderCoach, L46 proponerPrioridades, L73 ERRORES_PERMANENTES, L76 mensajeErrorIA
 
-## app/index.html (262 líneas)
+## app/index.html (265 líneas)
 
 - L20 <header>
 - L36 <nav> #tabs
 - L47 <main>
 - L49 <section> #v-hoy
-- L102 <section> #v-estudiar
-- L140 <section> #v-cierre
-- L203 <section> #v-semana
-- L220 <section> #v-plan
-- L248 <section> #v-carreras
+- L105 <section> #v-estudiar
+- L143 <section> #v-cierre
+- L206 <section> #v-semana
+- L223 <section> #v-plan
+- L251 <section> #v-carreras
 
 ## app/plan.js (88 líneas)
 

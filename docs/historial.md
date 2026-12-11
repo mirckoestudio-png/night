@@ -85,3 +85,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
   - las pestañas tienen ícono (en el celular, arriba del nombre; entran en 360 px);
   - en Carreras, Contacto pasó arriba de Documentos y Materias.
   Se probó en 390, 700 y 1280 px: sin errores y sin desplazamiento hacia los costados. `/ponytail-review` no estaba cargado en la sesión. Se republicó Night el mismo día (versión 1797027067-0441).
+
+- **2026-12-11:** rediseño, paso 2 de 4: **Hoy**. La tarjeta del tema del día pasó arriba de todo, con más presencia (título más grande y un brillo de luna) y un botón "Ir a estudiar". En la computadora, Prioridades y Captura van de a dos. Además, las pestañas se achican entre 601 y 800 px, para que entren las 6 con Night al lado del chat. Se probó en 9 anchos, de 360 a 1280 px.

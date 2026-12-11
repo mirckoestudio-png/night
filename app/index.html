@@ -47,6 +47,24 @@
 <main>
   <!-- ============ HOY ============ -->
   <section id="v-hoy" class="vista dos">
+    <!-- El tema del día va primero: es lo más importante de la pantalla. -->
+    <article class="card foco ancho">
+      <p class="etiqueta" id="foco-semana"></p>
+      <h2 id="foco-tema"></h2>
+      <p id="foco-hacer"></p>
+      <p class="nota" id="foco-extra"></p>
+      <div class="fila"><a class="btn" href="#estudiar">Ir a estudiar</a></div>
+      <details>
+        <summary>Estudiar este tema con Claude</summary>
+        <p class="nota">Copiá esta pregunta y pegala en un chat nuevo de Claude:</p>
+        <p class="prompt" id="foco-prompt"></p>
+        <div class="fila">
+          <button type="button" class="btn sec" id="copiar-prompt">Copiar</button>
+          <span class="nota" id="copiar-estado"></span>
+        </div>
+      </details>
+    </article>
+
     <a id="llamado-cierre" class="llamado" href="#cierre" hidden>
       <b>Es de noche: hacé tu cierre</b>
       <span>Cinco minutos para cerrar el día y elegir las prioridades de mañana.</span>
@@ -64,23 +82,8 @@
       </form>
     </article>
 
-    <article class="card foco">
-      <p class="etiqueta" id="foco-semana"></p>
-      <h2 id="foco-tema"></h2>
-      <p id="foco-hacer"></p>
-      <p class="nota" id="foco-extra"></p>
-      <details>
-        <summary>Estudiar este tema con Claude</summary>
-        <p class="nota">Copiá esta pregunta y pegala en un chat nuevo de Claude:</p>
-        <p class="prompt" id="foco-prompt"></p>
-        <div class="fila">
-          <button type="button" class="btn sec" id="copiar-prompt">Copiar</button>
-          <span class="nota" id="copiar-estado"></span>
-        </div>
-      </details>
-    </article>
 
-    <article class="card ancho">
+    <article class="card">
       <h2>Captura rápida</h2>
       <form id="form-captura">
         <div class="campo-mic">
