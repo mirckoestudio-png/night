@@ -82,16 +82,16 @@ El tablero completo está en `estudios/README.md`.
   - clases desde el 22/3/2027;
   - el plan (30 materias, muy estadístico) quedó en `estudios/LAyGD/carrera/`;
   - el temario del cuadernillo de Matemática (funciones, ecuaciones, proporcionalidad y sistemas) quedó en `estudios/LAyGD/ingreso/material/`.
+- **2026-12-11:** el plan pasó a tener 15 semanas, hasta el 21/3/2027. Las semanas 5 a 8 son del cuadernillo de la LAyGD, la 9 es un simulacro, de la 10 a la 14 va el curso de ingreso y la 15 es de transición. `QUIEN_SOS` ya nombra la UNSL y la UNdeC. Night se republicó.
 - **Ojo:** el módulo de "Lógica" del ingreso UNdeC es resolución de problemas, no lógica proposicional. La lógica proposicional de la semana 1 sigue igual, porque es la base de SQL.
 
 ## Pendientes
 
 - [ ] **LAyGD, urgente:** preguntar si la persona ya hizo la preinscripción en el SIU Guaraní (abierta desde el 2/11/2026; el cierre no figura en el sitio).
-- [ ] Ajustar `app/plan.js` y `docs/plan-2027.md`: las semanas 5 a 8 se llenan con el cuadernillo de Matemática de la LAyGD (Unidad 1, después Unidad 2), y el plan se extiende hasta el 15/3/2027, fin del ingreso. Después hay que republicar la app.
 - [ ] Hacer los apuntes del cuadernillo de la LAyGD. Ecuaciones y sistemas van a `comun/apuntes/`, porque también están en el ingreso de la UNdeC.
 - [ ] **UNdeC, urgente:** preguntar si la persona está preinscripta (los cupos 2027 están completos), si hizo el ingreso virtual de sep-oct 2026 y cuál es el ingreso de febrero que tiene que rendir.
 - [ ] UNdeC: confirmar que la "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos. Si lo es, renombrar la carpeta a `tec-ciencia-de-datos/`.
 - [ ] UNdeC: leer el cuadernillo de Introducción a la Vida Universitaria 2027.
 - [ ] Si el ingreso de febrero es el presencial de la UNdeC: hacer los apuntes de Matemática y Lógica en `comun/apuntes/` y cargarlos en las semanas 5 a 8 de `app/plan.js`.
 - [ ] Decidir si el repositorio pasa a privado, para poder guardar material de las facultades.
-- [ ] Cuando las carreras estén confirmadas, actualizar en `app/ia.js` el texto `QUIEN_SOS` (hoy dice "dos carreras") y republicar la app.
+- [ ] Cuando la UNdeC confirme la situación, actualizar en `app/ia.js` el texto `QUIEN_SOS` y el calendario, y republicar la app.

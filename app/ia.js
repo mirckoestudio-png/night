@@ -14,9 +14,12 @@ const IA = {
 };
 
 const QUIEN_SOS =
-  'La persona que usa esta app se está preparando para estudiar en 2027 dos carreras a la vez: ' +
-  'la Licenciatura en Análisis y Gestión de Datos y la Tecnicatura en Bases de Datos. En febrero rinde el ingreso. ' +
-  'Arranca desde cero en programación y quiere que 2027 sea su año más productivo y convertirse en experta o experto en bases de datos.';
+  'La persona que usa esta app se prepara para estudiar en 2027 la Licenciatura en Análisis y Gestión de Datos ' +
+  '(Universidad Nacional de San Luis, a distancia) y, si se confirma su lugar, tecnicaturas a distancia de la ' +
+  'Universidad Nacional de Chilecito (Desarrollo Web y una de datos). Del 10 de febrero al 15 de marzo de 2027 cursa ' +
+  'el ingreso virtual de la licenciatura, que es obligatorio y eliminatorio: matemática (funciones, ecuaciones, ' +
+  'proporcionalidad y sistemas) con Excel y GeoGebra. Las clases empiezan el 22 de marzo. ' +
+  'Arranca desde cero en programación y quiere que 2027 sea su año más productivo y llegar a especialista en bases de datos.';
 
 const REGLAS_COACH = `Sos Night, su coach personal. Esto es el cierre del día: te cuenta cómo le fue.
 

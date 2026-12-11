@@ -184,8 +184,8 @@ function renderFoco() {
     $('foco-hacer').textContent = 'Elegí uno de los temas de la semana y dedicale tu bloque de estudio de hoy.';
     $('foco-extra').textContent = '';
   } else {
-    $('foco-tema').textContent = 'Llegaste a marzo';
-    $('foco-hacer').textContent = 'Es momento de armar el plan para tu primer cuatrimestre. Pedíselo a Claude con tu plan de estudios a mano.';
+    $('foco-tema').textContent = 'Empieza la cursada';
+    $('foco-hacer').textContent = 'Terminó el plan de preparación. Armá el plan de tu primer cuatrimestre: pedíselo a Claude con tu plan de estudios a mano.';
     $('foco-extra').textContent = '';
   }
   $('foco-prompt').textContent = promptEstudio(dia ? dia.tema : (sem ? sem.foco : 'cómo organizar mi primer cuatrimestre'), dia && dia.pista);

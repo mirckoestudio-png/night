@@ -1,5 +1,5 @@
 // ============================================================
-// plan.js — tu plan de preparación (diciembre a febrero)
+// plan.js — tu plan de preparación (diciembre a marzo)
 // ------------------------------------------------------------
 // Este archivo tiene solo DATOS, nada de lógica: la app los lee para
 // mostrarte qué toca hoy. Las fechas van en formato AAAA-MM-DD, que es
@@ -10,14 +10,20 @@ const PLAN_SEMANAS = [
   { n: 1,  desde: '2026-12-11', hasta: '2026-12-17', foco: 'Lógica y conjuntos · Excel básico', night: 'Captura, estudio y cierre nocturno' },
   { n: 2,  desde: '2026-12-18', hasta: '2026-12-24', foco: 'Modelado de datos: entidades, relaciones y claves · Excel: BUSCARX y SUMAR.SI.CONJUNTO', night: 'Brújula 2027 y el diseño de la base de datos de Night' },
   { n: 3,  desde: '2026-12-25', hasta: '2026-12-31', foco: 'SQL I: SELECT, WHERE y ORDER BY (semana liviana por las fiestas)', night: 'Consola SQL' },
-  { n: 4,  desde: '2027-01-01', hasta: '2027-01-07', foco: 'SQL II: GROUP BY y HAVING · Excel: tablas dinámicas', night: 'Repaso espaciado' },
-  { n: 5,  desde: '2027-01-08', hasta: '2027-01-14', foco: 'SQL III: JOIN · Estadística descriptiva I · Matemática del ingreso', night: 'Desafío diario' },
-  { n: 6,  desde: '2027-01-15', hasta: '2027-01-21', foco: 'Normalización · Estadística descriptiva II · Matemática del ingreso', night: 'Laboratorio de tus datos' },
-  { n: 7,  desde: '2027-01-22', hasta: '2027-01-28', foco: 'Subconsultas y CTE · Probabilidad básica · Matemática del ingreso', night: 'Modo Feynman' },
-  { n: 8,  desde: '2027-01-29', hasta: '2027-02-04', foco: 'Funciones de ventana · Power Query · Repaso general', night: 'Mapa de habilidades' },
-  { n: 9,  desde: '2027-02-05', hasta: '2027-02-11', foco: 'Ingreso (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
-  { n: 10, desde: '2027-02-12', hasta: '2027-02-18', foco: 'Ingreso (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
-  { n: 11, desde: '2027-02-19', hasta: '2027-02-28', foco: 'Ingreso (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
+  { n: 4,  desde: '2027-01-01', hasta: '2027-01-07', foco: 'SQL II: GROUP BY y HAVING · Excel: tablas dinámicas y gráficos · GeoGebra: primeros pasos', night: 'Repaso espaciado' },
+  // De la semana 5 a la 8: el cuadernillo de Matemática del ingreso a la LAyGD (UNSL).
+  { n: 5,  desde: '2027-01-08', hasta: '2027-01-14', foco: 'Ingreso LAyGD, unidad 1: modelos lineales · SQL III: JOIN · Estadística descriptiva I', night: 'Desafío diario' },
+  { n: 6,  desde: '2027-01-15', hasta: '2027-01-21', foco: 'Ingreso LAyGD, unidad 1: modelos exponenciales y cuadráticos · Normalización · Estadística descriptiva II', night: 'Laboratorio de tus datos' },
+  { n: 7,  desde: '2027-01-22', hasta: '2027-01-28', foco: 'Ingreso LAyGD: oferta y demanda (fin de la unidad 1) y ecuaciones (unidad 2) · Subconsultas y CTE · Probabilidad básica', night: 'Modo Feynman' },
+  { n: 8,  desde: '2027-01-29', hasta: '2027-02-04', foco: 'Ingreso LAyGD, unidad 2: proporcionalidad, inecuaciones y sistemas de ecuaciones · Repaso de SQL', night: 'Mapa de habilidades' },
+  { n: 9,  desde: '2027-02-05', hasta: '2027-02-09', foco: 'Simulacro con todo el cuadernillo · Libro "Herramientas del entorno virtual" · Dejar lista el aula virtual', night: 'Solo usarla' },
+  // Del 10 de febrero al 15 de marzo: el curso de ingreso (virtual, obligatorio y eliminatorio).
+  { n: 10, desde: '2027-02-10', hasta: '2027-02-16', foco: 'Curso de ingreso LAyGD (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
+  { n: 11, desde: '2027-02-17', hasta: '2027-02-23', foco: 'Curso de ingreso LAyGD (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
+  { n: 12, desde: '2027-02-24', hasta: '2027-03-02', foco: 'Curso de ingreso LAyGD (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
+  { n: 13, desde: '2027-03-03', hasta: '2027-03-09', foco: 'Curso de ingreso LAyGD (prioridad) · 15 minutos diarios de SQL y repaso', night: 'Solo usarla' },
+  { n: 14, desde: '2027-03-10', hasta: '2027-03-15', foco: 'Cierre del curso de ingreso LAyGD (termina el 15 de marzo) · 15 minutos diarios de SQL', night: 'Solo usarla' },
+  { n: 15, desde: '2027-03-16', hasta: '2027-03-21', foco: 'Descanso y transición: organizar el 1.er cuatrimestre (Cálculo I, Introducción al Álgebra y CTS) · SQL: funciones de ventana', night: 'Solo usarla' },
 ];
 
 // La semana 1, día por día. "area" es el tema que se elige solo en Estudiar.
