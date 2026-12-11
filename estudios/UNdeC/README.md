@@ -60,6 +60,14 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
   - el formulario firmado;
   - 3 fotos 3×3 con fondo azul;
   - fotocopia autenticada del título secundario, o una constancia de que está en trámite.
+- Para las carreras a distancia, la página dice "enviar la misma documentación en formato digital". No aclara el formato de los archivos ni cómo se manda una copia autenticada o las tres fotos por mail: **por confirmar**. (Se releyó la página el 2026-12-11. Ojo: ahí la dirección aparece con un espacio, "undec.edu. ar"; la correcta es docdigital@undec.edu.ar.)
+
+### Cómo armar el mail del paso 2 (consejos nuestros, no de la UNdeC)
+
+- Un archivo por documento, en PDF o en foto bien nítida, con nombres claros: `dni.pdf`, `formulario-firmado.pdf`, `foto-3x3.jpg`, `titulo.pdf`.
+- En el asunto: "Documentación preinscripción 2027", tu nombre y tu DNI.
+- En el texto: que te preinscribiste el 4/9/2026 en las dos tecnicaturas a distancia (Ciencia de Datos y Desarrollo Web).
+- Si la copia del título todavía no está autenticada, mandá igual el escaneo y aclaralo en el mail, preguntando si lo aceptan así.
 
 ## Contacto de ingreso
 
@@ -96,7 +104,7 @@ Todavía nada.
 - [ ] **Te toca el ingreso de febrero (1 al 26/2) y no podés viajar a Chilecito.** Hay que confirmar con la UNdeC si para las carreras a distancia se hace por el campus. Mientras tanto, revisá si en el campus ya aparece un aula del curso de ingreso 2027.
 - [ ] Ojo: el ingreso de febrero de la UNdeC **se superpone** con el de la LAyGD (10/2 al 15/3). Cuando se confirme la modalidad, hay que ajustar el plan de Night.
 - [x] Preinscripción (paso 1): hecha el 4/9/2026, fecha aproximada, en Ciencia de Datos y en Desarrollo Web. Ya tenés acceso al campus.
-- [ ] **Paso 2:** confirmar si mandaste la documentación digital a docdigital@undec.edu.ar. Si no, mandarla.
+- [ ] **Paso 2:** mandar la documentación digital a docdigital@undec.edu.ar. No se había mandado; la persona la manda el 2026-12-12.
 - [x] Ingreso virtual de septiembre y octubre de 2026: no lo hiciste.
 - [x] La "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos (confirmado el 2026-12-11).
 - [ ] Preguntar si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos.
