@@ -35,7 +35,8 @@ El tablero completo está en `estudios/README.md`.
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
 - `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push.
 - `estudios/sql/`: la base de práctica de SQL (`datos.sql`, con datos reales de las carreras y sesiones inventadas) y 20 ejercicios.
-- `.claude/`: las habilidades (`skills/`: material, apunte, tutor, feynman, repaso, sql y simulacro), los agentes (`agents/`: corrector, verificador y bibliotecario), el gancho de inicio (`hooks/`) y `settings.json`, con 3 plugins oficiales. Cómo se usan: `docs/skills-y-plugins.md`.
+- `.claude/`: las habilidades (`skills/`: material, apunte, tutor, feynman, repaso, sql y simulacro), los agentes (`agents/`: corrector, verificador y bibliotecario), el gancho de inicio (`hooks/`) y `settings.json`, con 3 plugins oficiales y Ponytail. Cómo se usan: `docs/skills-y-plugins.md`.
+- Ponytail (versión fija 5.3.3) está **apagado por defecto** para que no cambie el tono de las sesiones de estudio. Usá su habilidad cuando programes en `app/`, y antes de republicar Night pasá `/ponytail-review`.
 - `.githooks/pre-commit`: el guardián de privacidad. Frena PDFs, mails personales, DNI, CUIL y links de WhatsApp. Lo activa el gancho de inicio. Si un mail institucional nuevo es de Gmail, sumalo a `.githooks/mails-permitidos.txt`.
 - Rama de trabajo: `claude/wonderful-curie-mfzlml`, que también es la rama por defecto en GitHub.
 
@@ -127,8 +128,12 @@ El tablero completo está en `estudios/README.md`.
   - 7 habilidades propias en español, 3 agentes, el gancho de inicio con la agenda del día y el guardián de privacidad;
   - el mazo de repaso, con 10 tarjetas de Lógica I que aparecen desde el 2026-12-12;
   - la consola de SQL, con 20 ejercicios para las semanas 3 a 5;
-  - 3 plugins oficiales en `.claude/settings.json`: claude-md-management, playground y skill-creator. Falta confirmar si se instalan solos en las sesiones en la nube.
+  - 3 plugins oficiales en `.claude/settings.json`: claude-md-management, playground y skill-creator. Se confirmó que se instalan solos en las sesiones en la nube.
   Todo está explicado en `docs/skills-y-plugins.md`.
+
+- **2026-12-11:** la persona preguntó por OmniRoute y Ponytail.
+  - **Ponytail** se sumó, fijado en la versión 5.3.3 y apagado por defecto (`PONYTAIL_DEFAULT_MODE=off`). Prendido, mete en cada sesión una instrucción de "programador perezoso" que choca con el tono del tutor. Falta confirmar que el apagado por defecto funcione en la nube.
+  - **OmniRoute no se sumó.** Es un servidor que manda los pedidos a otros modelos de IA. No anda en las sesiones en la nube, Night no lo necesita, y sacaría los datos de estudio hacia otras empresas. Además, algunas de sus funciones pueden ir contra los términos de los proveedores.
 
 ## Pendientes
 

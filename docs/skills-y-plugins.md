@@ -58,7 +58,23 @@ Están anotados en `.claude/settings.json`, del catálogo oficial [`anthropics/c
 | `playground` | Arma páginas interactivas de un solo archivo para explorar un tema, por ejemplo un mapa de conceptos o un explorador de datos |
 | `skill-creator` | Para crear y mejorar nuestras propias habilidades, y medir si funcionan |
 
-Claude Code debería ofrecerte instalarlos la próxima vez que abras el proyecto. Si en las sesiones en la nube no aparecen solos (**por confirmar**), se instalan escribiendo `/plugin` y eligiendo el catálogo `claude-plugins-official`.
+**Se instalan solos:** al volver a abrir la sesión en la nube, el 2026-12-11, ya estaban los tres. Si en otra computadora no aparecen, se instalan escribiendo `/plugin` y eligiendo el catálogo `claude-plugins-official`.
+
+### Ponytail (de la comunidad, desde el 2026-12-11)
+
+[Ponytail](https://github.com/DietrichGebert/ponytail) es una regla para cuando Claude **programa**: antes de escribir código, se pregunta si hace falta, si ya existe en el proyecto o si lo trae el lenguaje, y escribe lo mínimo que resuelve todo. Nunca recorta validaciones, seguridad ni accesibilidad. Tiene licencia MIT y se revisó su código antes de sumarlo.
+
+**Para qué te sirve:** Night va a crecer mucho. Con menos código es más fácil de leer (y de aprender leyéndolo) y tiene menos errores. Dos comandos útiles:
+- `/ponytail-review` revisa un cambio antes de republicar Night;
+- `/ponytail-audit` revisa todo el proyecto y dice qué arreglar primero.
+
+**Cómo quedó configurado** (en `.claude/settings.json`):
+- **Versión fija, la 5.3.3.** No se actualiza sola: si el autor cambia algo, no entra sin revisarlo.
+- **Apagado por defecto.** Prendido, le dice a Claude en cada sesión que es "un programador senior perezoso" y que termine cada respuesta con lo que no revisó. Eso choca con las sesiones de estudio, donde necesitás explicaciones con paciencia.
+- **Para prenderlo** cuando se trabaja en el código de Night: `/ponytail lite` (propone la opción más chica y vos elegís) o `/ponytail` (nivel normal). Se apaga con `/ponytail off`.
+- **Por confirmar:** que "apagado por defecto" funcione en la nube. Si en una sesión de estudio ves que está activo, escribí `/ponytail off`.
+- **No anda en la nube:** la barra de costos sobre el chat (el autor avisa que no se ve en sesiones en la nube) y su tablero local (se guarda en una carpeta que se borra).
+- Los números del autor (53 % menos de código) salen de sus propias pruebas: tomalos como una idea, no como una garantía.
 
 ## Lo que se revisó y no se instaló
 
@@ -74,6 +90,7 @@ Un plugin puede correr comandos en tu sesión y leer todo el repositorio. Por es
 | [wgong/sqlite-mcp-server](https://github.com/wgong/sqlite-mcp-server) y otros servidores de SQLite | Conectan Claude a una base de datos | No hace falta: Python ya trae SQLite, y así no se suma un programa externo | La consola `/sql` usa ese SQLite de Python |
 | `learning-output-style` y `explanatory-output-style` (oficiales) | Claude explica más y te pide escribir partes del código | Cambian **todas** las respuestas, también las de mantenimiento, y gastan más uso | Si los querés probar, se activan con `/plugin` y se sacan igual |
 | `duckdb-skills` (oficial) | Analizar archivos de datos grandes | DuckDB no está instalado en este entorno, y para el ingreso no hace falta | Queda para la Fase 2, para estadística |
+| [OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Un "puente" que manda los pedidos de Claude Code a otros modelos de IA, muchos gratis, y salta de uno a otro cuando se termina el uso | 1) Es un servidor que tiene que estar prendido en tu computadora o en un servidor propio: en las sesiones en la nube no se usa, y Night no lo necesita, porque usa la IA de claude.ai con tu plan. 2) Tus preguntas y tus apuntes pasarían por otras empresas, y algunos planes gratis usan lo que les mandás para entrenar. 3) Otros modelos no conocen tus reglas y pueden explicar peor: si empezás de cero, una explicación equivocada se aprende mal. 4) Algunas funciones (compartir una suscripción entre varias personas, disfrazar el tráfico para que no lo bloqueen) pueden ir contra los términos de los proveedores y hacer que te suspendan la cuenta | Nada |
 | [anthropics/skills](https://github.com/anthropics/skills) (Excel, PDF, Word, PowerPoint) | Leer y crear esos archivos | Ya están disponibles en tu cuenta | La de Excel sirve para las semanas 1 a 4 del plan |
 
 ## Cómo probar cada cosa sin Claude
