@@ -7,8 +7,8 @@ Acá se organiza todo lo que estudiás para cada carrera y cada ingreso. Cada ca
 | Carpeta | Qué es | Ingreso | Estado |
 |---|---|---|---|
 | [`LAyGD/`](LAyGD/README.md) | Licenciatura en Análisis y Gestión de Datos | Por confirmar | Esperando material |
-| [`UNdeC/`](UNdeC/README.md) | Universidad Nacional de Chilecito: Tecnicatura en Desarrollo Web y tecnicatura de análisis y bases de datos | Curso de ingreso, febrero 2027 (por confirmar) | Esperando material, con una alerta sobre cupos |
-| [`comun/`](comun/README.md) | Temas que sirven para más de una carrera | No aplica | Vacía |
+| [`UNdeC/`](UNdeC/README.md) | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web y tecnicatura de datos (¿Ciencia de Datos?), las dos a distancia | Virtual: 28 sep al 30 oct 2026 (ya pasó). Presencial: 1 al 26 feb 2027. Falta saber cuál te toca | Datos confirmados y cuadernillos encontrados. **Alerta: cupos 2027 completos** |
+| [`comun/`](comun/README.md) | Temas que sirven para más de una carrera | No aplica | Lista de temas compartidos, sin apuntes todavía |
 
 ## Dentro de cada carrera
 
@@ -28,7 +28,7 @@ Acá se organiza todo lo que estudiás para cada carrera y cada ingreso. Cada ca
 
 | Fecha | Qué | Carrera | Confirmado |
 |---|---|---|---|
-| 1 al 26 feb 2027 | Curso de ingreso presencial | UNdeC | No: sale de resultados de búsqueda; falta verlo en la web oficial |
+| 1 al 26 feb 2027 | Curso de ingreso presencial | UNdeC | Sí, en la [web oficial](https://www.undec.edu.ar/curso-de-ingreso/) (2026-12-11). Falta saber si es el tuyo |
 | Por confirmar | Ingreso | LAyGD | No |
 
 ## Cómo mandarme material

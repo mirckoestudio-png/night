@@ -1,59 +1,95 @@
 # UNdeC: Universidad Nacional de Chilecito
 
-**Estado:** esperando material. Hay una alerta sobre cupos que conviene revisar ya.
+**Estado:** datos del ingreso confirmados en la web oficial el 2026-12-11. Hay una **alerta de cupos** que tenés que revisar ya, y falta confirmar a qué ingreso vas.
 
 ## Carreras
 
-| Carpeta | Carrera | Nombre oficial | Fuente |
-|---|---|---|---|
-| [`tec-desarrollo-web/`](tec-desarrollo-web/README.md) | Tecnicatura en Desarrollo Web | "Tecnicatura Universitaria en Desarrollo Web" (en los cuadernillos aparece como "Desarrollo de Aplicaciones Web") | Resultados de búsqueda, 11/12/2026 |
-| [`tec-analisis-bases-de-datos/`](tec-analisis-bases-de-datos/README.md) | Tecnicatura en Análisis y Bases de Datos | **Por confirmar.** En la web de la UNdeC aparece una "Tecnicatura Universitaria en Ciencia(s) de Datos" (Plan 014/24). ¿Es esa? | Resultados de búsqueda, 11/12/2026 |
+| Carpeta | Carrera | Nombre oficial | Modalidad | Fuente |
+|---|---|---|---|---|
+| [`tec-desarrollo-web/`](tec-desarrollo-web/README.md) | Tecnicatura en Desarrollo Web | Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) | 100 % a distancia, 2 años | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/), leída el 2026-12-11 |
+| [`tec-analisis-bases-de-datos/`](tec-analisis-bases-de-datos/README.md) | Tecnicatura en Análisis y Bases de Datos | **Por confirmar.** En la oferta de la UNdeC no hay una con ese nombre. La más parecida es la Tecnicatura Universitaria en Ciencia de Datos (Plan 014/24). ¿Es esa? | 100 % a distancia, 2 años | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/), leída el 2026-12-11 |
 
-## Curso de ingreso 2027
+**Ojo:** en la lista de cuadernillos aparece la "Tecnicatura Universitaria en Desarrollo de **Aplicaciones** Web". Es otra carrera de la Escuela de Ingeniería, distinta de la Tecnicatura en Desarrollo Web a distancia.
 
-Estos datos salen de los **resultados de búsqueda**, que leen la web de la UNdeC. No pude abrir la página oficial para confirmarlos: la red de esta sesión no deja entrar a `undec.edu.ar`. Están marcados **por confirmar** hasta que los veamos en la fuente.
+## Alerta: cupos completos
 
-| Dato | Valor | Estado |
-|---|---|---|
-| ¿Obligatorio? | Sí, introductorio y obligatorio | Por confirmar |
-| Modalidad a distancia | Del 28 de septiembre al 30 de octubre de 2026 (ya pasó) | Por confirmar |
-| Modalidad presencial | Del 1 al 26 de febrero de 2027 | Por confirmar |
-| Qué se cursa | Dos "espacios disciplinares" según la carrera, más Introducción a la Vida Universitaria | Por confirmar |
-| Cómo se aprueba | Con un trabajo integrador final de conocimientos básicos y de Introducción a la Vida Universitaria | Por confirmar |
-| Cuadernillos | Los de la Escuela de Ingeniería incluyen la Tecnicatura en Desarrollo de Aplicaciones Web | Por confirmar: falta conseguirlos |
-| Preinscripción | Desde el 3 de septiembre de 2026, en dos pasos: preinscripción virtual y presentación de documentación | Por confirmar |
+Las páginas oficiales de las dos tecnicaturas dicen, textual:
 
-### Alerta: cupos
+> "Informamos que se ha completado el número total de aspirantes previsto para el 2027 en las siguientes carreras: • Tecnicatura Universitaria en Ciencia de Datos • Tecnicatura Universitaria en Desarrollo Web. Agradecemos el interés y les recomendamos estar atentos a futuras convocatorias."
 
-Según los resultados de búsqueda, la UNdeC informó que **se completó el número de aspirantes previsto para 2027** en la Tecnicatura en Desarrollo Web y en la Tecnicatura en Ciencia de Datos.
+Qué hacer:
 
-- Si **ya hiciste la preinscripción**, revisá que esté completa (los dos pasos) y guardá el comprobante.
-- Si **todavía no la hiciste**, consultá ya mismo con la UNdeC si queda lugar o hay lista de espera.
+- **Si ya te preinscribiste:** revisá que hayas hecho los dos pasos (el formulario y el envío de la documentación) y guardá los comprobantes. Si tenés dudas, escribí a infoingreso@undec.edu.ar.
+- **Si no te preinscribiste:** consultá cuanto antes si hay lista de espera o lugar en otra carrera parecida. Por ejemplo, Desarrollo de Aplicaciones Web, que figura en los cuadernillos de la Escuela de Ingeniería. Su modalidad no la confirmé: preguntá si se cursa presencial con ingreso en febrero.
 
-### Fuentes
+## Curso de ingreso 2027 (confirmado)
 
-- [Curso de ingreso, UNdeC](https://www.undec.edu.ar/curso-de-ingreso/)
-- [Apertura del período de preinscripciones 2027, UNdeC](https://www.undec.edu.ar/apertura-del-periodo-de-preinscripciones-para-el-ciclo-lectivo-2027/)
-- [Tecnicatura Universitaria en Desarrollo Web, UNdeC](https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/)
-- [Oferta académica, UNdeC](https://www.undec.edu.ar/oferta-academica/)
-- [Plan 014/24, Tecnicatura Universitaria en Ciencias de Datos (PDF)](https://www.undec.edu.ar/wp-content/uploads/2026/07/Tecnicatura-Universitaria-en-Ciencias-de-Datos.pdf)
-- [Calendario académico, UNdeC](https://www.undec.edu.ar/calendario-academico/)
+Fuente: [Curso de ingreso, UNdeC](https://www.undec.edu.ar/curso-de-ingreso/), leída el 2026-12-11.
+
+| Dato | Valor |
+|---|---|
+| ¿Es obligatorio? | Sí. Es introductorio y obligatorio: hay que cursarlo y aprobarlo |
+| Modalidad virtual | Del 28 de septiembre al 30 de octubre de 2026 (**ya pasó**). Se cursa en aulas virtuales, de forma asincrónica |
+| Modalidad presencial | Del **1 al 26 de febrero de 2027**, en la universidad |
+| Qué se cursa | Dos espacios. Un **módulo disciplinar específico** de la carrera: mínimo 6 h por semana, 36 h en total. Y el módulo **Introducción a la Vida Universitaria**: 4 h por semana, 24 h en total |
+| Cómo se aprueba | Con un **trabajo integrador** de conocimientos básicos de la carrera y de Vida Universitaria |
+
+**Pregunta abierta:** tus dos tecnicaturas son a distancia, y el ingreso virtual ya fue en septiembre y octubre. ¿Lo hiciste? ¿O el ingreso de febrero que tenés que rendir es de otra carrera o de otra universidad?
+
+## Cuadernillos del ingreso (Escuela de Ingeniería)
+
+Son públicos y están en una [carpeta de Google Drive de la UNdeC](https://drive.google.com/drive/folders/1DeSAHFztEsDa1X71yIunGYm3patA5pIH). La lista de lo que trae cada uno y los links están en [`ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md`](ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md).
+
+- **Matemática** (36 páginas): números naturales, enteros y racionales; potencias, raíces, divisibilidad, MCD y mcm, operaciones combinadas y racionalización.
+- **Lógica** (26 páginas): en realidad es resolución de problemas. Trae pensamiento computacional, sucesiones, razonamiento abstracto, ecuaciones, problemas de edades, sistemas de dos ecuaciones y acertijos.
+- **Introducción a la Vida Universitaria 2027**: todavía no lo leí.
+
+No encontré cuadernillo propio para Ciencia de Datos ni para Desarrollo Web a distancia. Esas carreras usaban el campus virtual en el ingreso de septiembre.
+
+## Preinscripción (confirmado)
+
+Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.ar/apertura-del-periodo-de-preinscripciones-para-el-ciclo-lectivo-2027/), leída el 2026-12-11.
+
+- Abierta desde el 3 de septiembre de 2026.
+- **Paso 1:** completar el formulario en el Sistema de Preinscripción a Carreras de la UNdeC.
+- **Paso 2:** imprimir el formulario, firmarlo y presentarlo con la documentación en Despacho de Alumnos (de 8 a 20 h). **En las carreras a distancia, la documentación se manda en formato digital a docdigital@undec.edu.ar.**
+- Documentación:
+  - fotocopia del DNI, frente y dorso;
+  - el formulario firmado;
+  - 3 fotos 3×3 con fondo azul;
+  - fotocopia autenticada del título secundario, o una constancia de que está en trámite.
+
+## Contacto de ingreso
+
+- Mail: infoingreso@undec.edu.ar
+- Teléfono: 03825-427205, interno 2113
+- En persona: Campus Los Sarmientos, planta baja (Ingreso Nuevo), Ruta "Camino Los Peregrinos s/n". De lunes a viernes, de 8 a 12 y de 16 a 20 h.
+
+## Fuentes
+
+- [Curso de ingreso](https://www.undec.edu.ar/curso-de-ingreso/)
+- [Preinscripciones 2027](https://www.undec.edu.ar/apertura-del-periodo-de-preinscripciones-para-el-ciclo-lectivo-2027/)
+- [Tecnicatura Universitaria en Desarrollo Web](https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/) y su [plan (PDF)](https://www.undec.edu.ar/wp-content/uploads/2026/11/PLAN_DESARROLLO-WEB.pdf)
+- [Tecnicatura Universitaria en Ciencia de Datos](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/) y su [plan (PDF)](https://www.undec.edu.ar/wp-content/uploads/2026/09/PLAN_CS_DATOS.pdf)
+- [Oferta académica](https://www.undec.edu.ar/oferta-academica/)
+- [Cuadernillos de la Escuela de Ingeniería (Google Drive)](https://drive.google.com/drive/folders/1DeSAHFztEsDa1X71yIunGYm3patA5pIH)
 
 ## Índice del material
 
-### Ingreso: material recibido (`ingreso/material/`)
-Todavía nada.
+### Ingreso: material (`ingreso/material/`)
+- [2026-12-11: Cuadernillos de la Escuela de Ingeniería](ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md) (links y temario)
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
-Todavía nada.
+Todavía nada. Primero hay que confirmar a qué ingreso vas.
 
 ### Ingreso: práctica (`ingreso/practica/`)
 Todavía nada.
 
 ## Pendientes
 
-- [ ] **Urgente:** confirmar el estado de tu preinscripción y de los cupos.
-- [ ] Confirmar el nombre oficial de la tecnicatura de datos.
-- [ ] Conseguir los cuadernillos del curso de ingreso de la Escuela de Ingeniería, para las dos tecnicaturas.
-- [ ] Confirmar las fechas del curso presencial y qué dos espacios disciplinares tocan a cada tecnicatura.
-- [ ] ¿Vas a hacer las dos tecnicaturas o elegir una?
+- [ ] **Urgente:** ¿ya hiciste la preinscripción? ¿En qué carreras? ¿Completaste los dos pasos?
+- [ ] ¿Hiciste el ingreso virtual de septiembre y octubre de 2026? ¿Lo aprobaste?
+- [ ] Confirmar si la "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos.
+- [ ] Leer el cuadernillo de Introducción a la Vida Universitaria 2027.
+- [ ] Si vas al ingreso presencial de febrero: hacer los apuntes de Matemática y Lógica (resolución de problemas) y sumarlos a las semanas 5 a 8 del plan.
+- [ ] ¿Vas a hacer las dos tecnicaturas o una sola?

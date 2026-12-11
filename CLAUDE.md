@@ -19,8 +19,8 @@ El tablero completo está en `estudios/README.md`.
 | Carpeta | Qué es | Estado |
 |---|---|---|
 | `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos (institución por confirmar) | Esperando material |
-| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura en Desarrollo Web y tecnicatura de análisis y bases de datos (nombre oficial por confirmar) | Esperando material, con datos del ingreso por confirmar |
-| `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Vacía |
+| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) y tecnicatura de datos (¿Ciencia de Datos, Plan 014/24?). Las dos son a distancia | Datos oficiales confirmados el 2026-12-11. **Cupos 2027 completos** en las dos. Falta saber si la persona está preinscripta y a qué ingreso va |
+| `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Lista de temas compartidos, sin apuntes todavía |
 
 ## Mapa del repositorio
 
@@ -60,18 +60,27 @@ El tablero completo está en `estudios/README.md`.
 
 ## Limitaciones conocidas
 
-- La red del entorno de Claude no deja abrir `www.undec.edu.ar`. Para leer esa web hay que permitir el sitio en la configuración del entorno, o que la persona descargue el material y lo mande.
+- La web de la UNdeC se puede leer desde el entorno "night", que permite `www.undec.edu.ar` y `undec.edu.ar` (se creó el 2026-12-11). Si una sesión nueva no puede entrar, revisá que esté en ese entorno.
+- Los Google Drive públicos de la UNdeC se leen con el conector de Google Drive. La carpeta de cuadernillos de la Escuela de Ingeniería es `1DeSAHFztEsDa1X71yIunGYm3patA5pIH`.
 - Los campus virtuales con usuario y contraseña no se pueden leer desde acá. La persona tiene que descargar el material o copiar el texto.
 
 ## Estado actual
 
-- **11/12/2026:** se creó la estructura de `estudios/`. Night v0 está publicada y el plan de la semana 1 (lógica, conjuntos y Excel) empezó hoy.
+- **2026-12-11:** se creó la estructura de `estudios/`. Night v0 está publicada y el plan de la semana 1 (lógica, conjuntos y Excel) empezó hoy.
+- **2026-12-11:** se confirmaron en la web oficial los datos de la UNdeC:
+  - el ingreso: virtual del 28/9 al 30/10/2026 (ya pasó) y presencial del 1 al 26/2/2027;
+  - los dos planes de estudio;
+  - el aviso de cupos completos;
+  - los cuadernillos: se leyeron Matemática y Lógica, y el temario está en `estudios/UNdeC/ingreso/material/`.
+- **Ojo:** el módulo de "Lógica" del ingreso UNdeC es resolución de problemas, no lógica proposicional. La lógica proposicional de la semana 1 sigue igual, porque es la base de SQL.
 
 ## Pendientes
 
 - [ ] Confirmar la institución de LAyGD y su ingreso (fechas y temas).
-- [ ] UNdeC: confirmar el nombre oficial de la tecnicatura de datos, las fechas del curso de ingreso 2027 y el estado de la preinscripción y de los cupos. Hay una alerta en `estudios/UNdeC/README.md`.
-- [ ] Conseguir los cuadernillos del curso de ingreso de la UNdeC (Escuela de Ingeniería).
+- [ ] **UNdeC, urgente:** preguntar si la persona está preinscripta (los cupos 2027 están completos), si hizo el ingreso virtual de sep-oct 2026 y cuál es el ingreso de febrero que tiene que rendir.
+- [ ] UNdeC: confirmar que la "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos. Si lo es, renombrar la carpeta a `tec-ciencia-de-datos/`.
+- [ ] UNdeC: leer el cuadernillo de Introducción a la Vida Universitaria 2027.
+- [ ] Si el ingreso de febrero es el presencial de la UNdeC: hacer los apuntes de Matemática y Lógica en `comun/apuntes/` y cargarlos en las semanas 5 a 8 de `app/plan.js`.
 - [ ] Decidir si el repositorio pasa a privado, para poder guardar material de las facultades.
 - [ ] Cuando las carreras estén confirmadas, actualizar en `app/ia.js` el texto `QUIEN_SOS` (hoy dice "dos carreras") y republicar la app.
 - [ ] Ajustar en `app/plan.js` las semanas 5 a 11 según los temas de cada ingreso.
