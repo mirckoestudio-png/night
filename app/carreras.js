@@ -164,8 +164,13 @@ const CARRERAS = {
       { desde: '2027-02-01', hasta: '2027-02-26', que: 'Curso de ingreso de febrero: es el tuyo', nota: 'La web lo da como presencial en Chilecito. Falta confirmar si para las carreras a distancia es virtual. Se superpone con el ingreso de la LAyGD.' },
     ],
     pendientes: [
-      { id: 'undec-mail', texto: 'Mandar el mail a infoingreso@undec.edu.ar, con copia a tecsistemas@undec.edu.ar' },
-      { id: 'undec-preinscripcion', texto: 'Paso 2: mandar a docdigital@undec.edu.ar el DNI, el formulario firmado, la foto 3×3 y la copia del título' },
+      // Paso 2 de la preinscripción: los 4 documentos y el envío (para el 12/12).
+      { id: 'undec-doc-dni', texto: 'Documento 1: escanear el DNI, frente y dorso' },
+      { id: 'undec-doc-formulario', texto: 'Documento 2: imprimir el formulario de preinscripción, firmarlo y escanearlo' },
+      { id: 'undec-doc-foto', texto: 'Documento 3: una foto 3×3 con fondo azul, en digital' },
+      { id: 'undec-doc-titulo', texto: 'Documento 4: escanear la copia autenticada del título (o la constancia de título en trámite)' },
+      { id: 'undec-preinscripcion', texto: 'Mandar los 4 archivos a docdigital@undec.edu.ar (paso 2)' },
+      { id: 'undec-mail', texto: 'Mandar el mail de consultas a infoingreso@undec.edu.ar, con copia a tecsistemas@undec.edu.ar' },
       { id: 'undec-ingreso', texto: 'Averiguar si el ingreso de febrero es virtual para las carreras a distancia' },
       { id: 'undec-campus', texto: 'Revisar en el campus si ya hay un aula del curso de ingreso 2027' },
       { id: 'undec-modulo', texto: 'Preguntar si el módulo disciplinar es Matemática, Lógica o los dos' },

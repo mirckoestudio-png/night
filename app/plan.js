@@ -39,6 +39,7 @@ const PLAN_DIAS = {
     tema: 'Lógica II: tablas de verdad y el "si… entonces"',
     hacer: 'Armá a mano las tablas de verdad de Y, O y NO. Después la de "p Y (q O NO r)". Comprobalas con Claude.',
     pista: 'Incluí el condicional "si p entonces q" y por qué es verdadero cuando p es falso.',
+    extra: 'Trámite del día: mandá a docdigital@undec.edu.ar los 4 documentos del paso 2 de la UNdeC: DNI frente y dorso, formulario firmado, foto 3×3 con fondo azul y copia autenticada del título. Los tildás en Carreras → UNdeC.',
   },
   '2026-12-13': {
     area: 'Lógica',

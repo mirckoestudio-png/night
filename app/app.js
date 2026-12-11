@@ -515,7 +515,8 @@ function renderPlan() {
   $('plan-dias').replaceChildren(...Object.entries(PLAN_DIAS).map(([f, d]) => el('li', { className: f === h ? 'actual' : (f < h ? 'pasado' : '') },
     el('b', { textContent: fechaLarga(f) }),
     el('span', { className: 'bloque', textContent: d.tema }),
-    el('span', { className: 'nota bloque', textContent: d.hacer }))));
+    el('span', { className: 'nota bloque', textContent: d.hacer }),
+    d.extra && el('span', { className: 'nota bloque', textContent: d.extra }))));
 }
 
 /* ---------- 12. Pantalla CARRERAS ---------- */
