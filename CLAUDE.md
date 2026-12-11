@@ -90,6 +90,11 @@ El tablero completo está en `estudios/README.md`.
   - exámenes virtuales con cámara, micrófono y pantalla compartida, y mucho trabajo en grupo;
   - la ficha está en `estudios/LAyGD/ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md` y una práctica de 13 preguntas en `estudios/LAyGD/ingreso/practica/`.
   - No se guardan en el repo: el link del grupo de WhatsApp, nombres, ni los libros completos con derechos de autor que hay en su Drive.
+- **2026-12-11:** se leyeron los programas 2025 de 1.º a 3.er año de la LAyGD. Ahora `estudios/LAyGD/carrera/plan-de-estudios.md` dice de qué trata cada materia:
+  - 13 de las 30 materias son de estadística;
+  - **sí hay SQL**: Laboratorio de Datos, en 2.º año. Antes decíamos que no había;
+  - 4.º y 5.º año están sin programa (solo por el nombre).
+  - La comparación de las tres carreras, por familia y con lo que se repite, está en `estudios/comun/mapa-de-materias.md`.
 
 ## Pendientes
 

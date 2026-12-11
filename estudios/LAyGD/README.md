@@ -101,7 +101,8 @@ Todavía nada.
 - [Preguntas con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md): 13 preguntas inventadas, con pistas y respuestas
 
 ### Carrera (`carrera/`)
-- [Plan de estudios y correlatividades](carrera/plan-de-estudios.md)
+- [Plan de estudios y correlatividades](carrera/plan-de-estudios.md), con **de qué trata cada materia** (programas 2025 de 1.º a 3.er año)
+- [Mapa de materias: qué se repite con las tecnicaturas de la UNdeC](../comun/mapa-de-materias.md)
 - Qué se ve en cada materia de 1.er año (programas 2025): en la [ficha del sitio de estudiantes](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md#las-materias-de-1er-año-programas-2025)
 
 ## Pendientes
