@@ -3,7 +3,7 @@
 > Es la nota que una sesión le deja a la siguiente. Claude la lee al empezar cada sesión (el gancho de inicio muestra las líneas que empiezan con guion). Al terminar una sesión de construcción, se reescribe entera: qué quedó hecho, qué sigue y qué falta decidir. Máximo 12 líneas con guion.
 
 - Última sesión (2026-12-11): rediseño, paso 1 de 4 (la base): todo alineado con `--ancho`, dos columnas desde 1000 px (clases `dos` y `ancho`), luna visible con porcentaje y pestañas con ícono.
-- Si la base todavía no se republicó, republicala primero (los 7 archivos de `app/`).
+- La base ya está publicada en Night (versión 1797027067-0441, del 2026-12-11).
 - Sigue el paso 2, **Hoy**: el tema del día arriba de todo, como tarjeta principal (en la compu, a todo el ancho), y abajo Prioridades y Captura de a pares. Hoy Prioridades queda con espacio vacío en la compu.
 - Paso 3, **Plan**: línea de tiempo con la semana actual abierta y las demás cerradas (hoy la tabla mide unas 6 pantallas en el celular).
 - Paso 4, **Carreras**: la próxima fecha arriba, con los días que faltan, y las secciones cerradas hasta abrirlas.

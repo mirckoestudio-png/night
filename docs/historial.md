@@ -84,4 +84,4 @@ Las entradas nuevas van al final, con la fecha en negrita.
   - la luna es más grande, se ve aunque esté vacía y muestra el porcentaje del día;
   - las pestañas tienen ícono (en el celular, arriba del nombre; entran en 360 px);
   - en Carreras, Contacto pasó arriba de Documentos y Materias.
-  Se probó en 390, 700 y 1280 px: sin errores y sin desplazamiento hacia los costados. `/ponytail-review` no estaba cargado en la sesión.
+  Se probó en 390, 700 y 1280 px: sin errores y sin desplazamiento hacia los costados. `/ponytail-review` no estaba cargado en la sesión. Se republicó Night el mismo día (versión 1797027067-0441).
