@@ -28,7 +28,7 @@ El tablero completo está en `estudios/README.md`.
   - slug `800f8b98-52a6-4bed-aa08-87187962c089`
   - https://claude.ai/artifact/GpBZWsUukribm1ruHxLtik
   - capacidades declaradas: db, user, sample, dictation y ui
-  - para republicarla, usá publish_files con los 6 archivos de `app/`
+  - para republicarla, usá publish_files con los 7 archivos de `app/` (desde el 2026-12-11 está `carreras.js`)
 - `docs/plan-2027.md`: la estrategia y el calendario de diciembre a febrero.
 - `docs/diario/`: un diario por semana que explica lo que se construyó.
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
@@ -48,7 +48,7 @@ El tablero completo está en `estudios/README.md`.
 5. **Temas que se repiten.** Si un tema aparece en más de una carrera (matemática, lógica, comprensión de textos, vida universitaria), el apunte va a `estudios/comun/apuntes/` y cada carrera lo enlaza. Lo que se repite se estudia una sola vez.
 6. **Actualizar la ficha** (`README.md`) de la carpeta: índice del material, fechas clave, temas y pendientes.
 7. **Anotar en `registro.md`** de la carpeta qué llegó, cuándo y qué se hizo.
-8. **Actualizar el plan** si cambia una fecha o un tema: `estudios/README.md` y, si corresponde, `app/plan.js` y `docs/plan-2027.md`. Si cambia `app/`, hay que republicar el artifact.
+8. **Actualizar el plan** si cambia una fecha o un tema: `estudios/README.md` y, si corresponde, `app/plan.js`, `app/carreras.js` (fechas, pendientes y materias de la pestaña Carreras) y `docs/plan-2027.md`. Si cambia `app/`, hay que republicar el artifact.
 9. **Commit** con mensaje en español y **push** a la rama de trabajo. Lo que no se sube se pierde.
 
 ## Convenciones
@@ -95,6 +95,11 @@ El tablero completo está en `estudios/README.md`.
   - **sí hay SQL**: Laboratorio de Datos, en 2.º año. Antes decíamos que no había;
   - 4.º y 5.º año están sin programa (solo por el nombre).
   - La comparación de las tres carreras, por familia y con lo que se repite, está en `estudios/comun/mapa-de-materias.md`.
+
+- **2026-12-11:** Night tiene una pestaña nueva, **Carreras**, para ver todo desde el celular, el trabajo o la laptop. La persona había pedido un localhost; se le explicó que solo andaría en una computadora, y que Night ya es privada y abre en cualquier dispositivo.
+  - Tiene tres vistas: LAyGD, UNdeC (con Ciencia de Datos y Desarrollo Web) y Comparar. Muestra fechas con días que faltan, "Qué tenés que hacer", el ingreso, las materias y los contactos.
+  - Los datos están en `app/carreras.js`. **Si cambia una fecha o un dato de una carrera, hay que actualizarlo ahí también** y republicar.
+  - Lo que se marca se guarda en la tabla `carreras` de la base de Night. No cambies los `id` de los pendientes: perderías lo marcado.
 
 ## Pendientes
 

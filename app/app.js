@@ -53,7 +53,7 @@ function ocultarAviso() { $('aviso').hidden = true; }
 
 /* ---------- 2. El estado: lo que Night sabe ahora ---------- */
 
-const E = { capturas: [], estudio: [], prioridades: [], cierres: [], estado: {} };
+const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], estado: {} };
 const TEMAS = ['Lógica', 'Conjuntos', 'Excel', 'SQL', 'Modelado', 'Estadística', 'Matemática', 'Ingreso', 'Python', 'Otro'];
 
 // Equivale a: SELECT * FROM tabla WHERE fecha = ...
@@ -109,7 +109,7 @@ function itemTarea(texto, hecha, alAlternar, alBorrar, etiqueta) {
   chk.setAttribute('role', 'checkbox');
   chk.setAttribute('aria-checked', String(!!hecha));
   chk.setAttribute('aria-label', 'Marcar como hecha');
-  return el('li', { className: hecha ? 'hecha' : '' }, chk, el('span', { className: 'txt', textContent: texto }), etiqueta, botonBorrar(alBorrar));
+  return el('li', { className: hecha ? 'hecha' : '' }, chk, el('span', { className: 'txt', textContent: texto }), etiqueta, alBorrar && botonBorrar(alBorrar));
 }
 function itemCaptura(c, mostrarFecha) {
   const etiqueta = el('span', { className: 'tipo t-' + c.tipo, textContent: mostrarFecha ? diaCorto(c.fecha) : c.tipo });
@@ -518,15 +518,201 @@ function renderPlan() {
     el('span', { className: 'nota bloque', textContent: d.hacer }))));
 }
 
-/* ---------- 12. Dibujar todo y navegar ---------- */
+/* ---------- 12. Pantalla CARRERAS ---------- */
+// Los datos (fechas, materias, contactos) están en carreras.js.
+// Lo que marcás como hecho se guarda en la tabla "carreras".
+// La parte fija se dibuja solo cuando cambiás de carrera (o de día),
+// para que no se cierren los desplegables cada vez que llega un dato.
+
+const Car = { vista: 'laygd', plan: 'datos', dibujo: '' };
+try {
+  Car.vista = localStorage.getItem('night-carrera') || 'laygd';
+  Car.plan = localStorage.getItem('night-plan-undec') || 'datos';
+} catch { /* sin localStorage: se usan los valores de arriba */ }
+if (!['laygd', 'undec', 'comparar'].includes(Car.vista)) Car.vista = 'laygd';
+function recordar(clave, valor) { try { localStorage.setItem(clave, valor); } catch { /* no pasa nada */ } }
+
+// Cuántos días faltan para una fecha (negativo si ya pasó).
+const diasHasta = iso => Math.round((aFecha(iso) - aFecha(hoy())) / 86400000);
+const fechaTexto = (iso, anio) => aFecha(iso).toLocaleDateString('es-AR', anio ? { day: 'numeric', month: 'long', year: 'numeric' } : { day: 'numeric', month: 'long' });
+function rangoTexto(f) {
+  if (!f.hasta) return 'Desde el ' + fechaTexto(f.desde, true);
+  if (f.hasta === f.desde) return fechaTexto(f.desde, true);
+  const mismoMes = f.desde.slice(0, 7) === f.hasta.slice(0, 7);
+  const inicio = mismoMes ? String(aFecha(f.desde).getDate()) : fechaTexto(f.desde, f.desde.slice(0, 4) !== f.hasta.slice(0, 4));
+  return 'Del ' + inicio + ' al ' + fechaTexto(f.hasta, true);
+}
+function estadoFecha(f) {
+  if (f.estado) return { texto: f.estado, clase: 'ojo' };
+  const ini = diasHasta(f.desde), fin = f.hasta ? diasHasta(f.hasta) : Infinity;
+  if (fin < 0) return { texto: 'ya pasó', clase: 'pasado' };
+  if (ini <= 0) return { texto: f.hasta === f.desde ? 'hoy' : (f.hasta ? 'en curso' : 'abierta'), clase: 'ahora' };
+  return { texto: ini === 1 ? 'mañana' : 'faltan ' + ini + ' días', clase: 'pronto' };
+}
+
+function enlaceBoton(l) { return el('a', { className: 'btn sec', href: l.url, target: '_blank', rel: 'noopener', textContent: l.texto }); }
+function chipsSueltos(id, etiqueta, opciones, actual, alElegir) {
+  const cont = el('div', { className: 'chips', id });
+  cont.setAttribute('role', 'radiogroup');
+  cont.setAttribute('aria-label', etiqueta);
+  for (const o of opciones) {
+    const b = el('button', { type: 'button', textContent: o.texto, onclick: () => alElegir(o.valor) });
+    b.setAttribute('role', 'radio');
+    b.setAttribute('aria-checked', String(o.valor === actual));
+    cont.append(b);
+  }
+  return cont;
+}
+function tablaSimple(cabeza, filas) {
+  return el('div', { className: 'scroll' }, el('table', { className: 'stack' },
+    el('thead', null, el('tr', null, ...cabeza.map(t => el('th', { textContent: t })))),
+    el('tbody', null, ...filas.map(f => el('tr', null, ...f.map(t => el('td', { textContent: t })))))));
+}
+const listaSimple = items => el('ul', { className: 'reglas' }, ...items.map(t => el('li', { textContent: t })));
+
+function itemFecha(f) {
+  const est = estadoFecha(f);
+  return el('li', { className: est.clase === 'pasado' ? 'pasada' : '' },
+    el('span', { className: 'txt' },
+      el('b', { className: 'bloque', textContent: rangoTexto(f) }),
+      el('span', { className: 'bloque', textContent: f.que }),
+      f.nota && el('span', { className: 'nota bloque', textContent: f.nota })),
+    el('span', { className: 'tipo e-' + est.clase, textContent: est.texto }));
+}
+
+function itemMateria(m) {
+  return el('li', null,
+    el('div', { className: 'm-cab' },
+      el('b', { textContent: (m.n ? m.n + '. ' : '') + m.nombre }),
+      el('span', { className: 'tipo f-' + m.familia, textContent: FAMILIAS[m.familia] || '' })),
+    m.cuando && el('span', { className: 'nota bloque', textContent: m.cuando }),
+    el('span', { className: 'bloque', textContent: m.trata }),
+    m.req && el('span', { className: 'nota bloque', textContent: 'Para cursarla: ' + m.req + '.' }));
+}
+
+function tarjetaMaterias(c) {
+  const plan = c.planes.find(p => p.id === Car.plan) || c.planes[0];
+  const total = plan.bloques.reduce((n, b) => n + b.materias.length, 0);
+  const card = el('article', { className: 'card' },
+    el('h2', { textContent: 'Materias' }),
+    c.planes.length > 1 && chipsSueltos('car-plan', 'Qué tecnicatura ver', c.planes.map(p => ({ texto: p.texto, valor: p.id })), plan.id, v => {
+      Car.plan = v; recordar('night-plan-undec', v); renderCarreras();
+      const b = document.querySelector('#car-plan [aria-checked="true"]');
+      if (b) b.focus();
+    }),
+    el('p', { className: 'nota', textContent: total + ' materias. ' + plan.fuente }));
+  plan.bloques.forEach((b, i) => card.append(el('details', { className: 'anio', open: i === 0 },
+    el('summary', { textContent: b.titulo + ' · ' + b.materias.length + (b.materias.length === 1 ? ' materia' : ' materias') }),
+    el('ul', { className: 'materias' }, ...b.materias.map(itemMateria)))));
+  return card;
+}
+
+function vistaCarrera(c) {
+  const nueva = el('input', { id: 'car-nueva', placeholder: 'Agregar algo tuyo para esta carrera', maxLength: 140 });
+  nueva.setAttribute('aria-label', 'Nueva tarea para esta carrera');
+  const i = c.ingreso;
+  return [
+    el('article', { className: 'card' },
+      el('p', { className: 'etiqueta', textContent: c.universidad }),
+      el('h2', { textContent: c.nombre }),
+      el('p', { textContent: c.resumen }),
+      c.alerta && el('p', { className: 'alerta', textContent: c.alerta }),
+      el('p', { className: 'nota', textContent: c.estado }),
+      el('div', { className: 'fila' }, ...c.links.map(enlaceBoton))),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Fechas' }),
+      el('ul', { className: 'lista fechas' }, ...c.fechas.map(itemFecha))),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Qué tenés que hacer' }),
+      el('p', { className: 'nota', id: 'car-cuenta' }),
+      el('ul', { className: 'lista', id: 'car-checks' }),
+      el('form', { className: 'fila', onsubmit: agregarTareaCarrera }, nueva, el('button', { className: 'btn sec', textContent: 'Agregar' }))),
+    el('article', { className: 'card' },
+      el('p', { className: 'etiqueta', textContent: i.etiqueta }),
+      el('h2', { textContent: i.titulo }),
+      ...i.parrafos.map(t => el('p', { textContent: t })),
+      ...i.bloques.map(b => el('div', null, el('h3', { textContent: b.titulo }), listaSimple(b.items))),
+      el('div', { className: 'fila' }, ...i.links.map(enlaceBoton))),
+    tarjetaMaterias(c),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Contacto' }),
+      el('ul', { className: 'contactos' }, ...c.contacto.mails.map(m => el('li', null,
+        el('span', { className: 'nota bloque', textContent: m.para }),
+        el('a', { href: 'mailto:' + m.mail, textContent: m.mail })))),
+      ...c.contacto.notas.map(t => el('p', { className: 'nota', textContent: t }))),
+  ];
+}
+
+function vistaComparar() {
+  const K = COMPARAR;
+  return [
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Las tres carreras, en una frase' }),
+      tablaSimple(['Carrera', 'Duración', 'En una frase'], K.carreras)),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Las materias, por familia' }),
+      tablaSimple(['Familia', 'LAyGD', 'Ciencia de Datos', 'Desarrollo Web'], K.familias)),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Lo que se parece entre la LAyGD y Ciencia de Datos' }),
+      tablaSimple(['LAyGD', 'Ciencia de Datos', 'Qué comparten'], K.parecidas),
+      ...K.notasParecidas.map(t => el('p', { className: 'nota', textContent: t }))),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Para tu meta: especialista en bases de datos' }),
+      listaSimple(K.meta)),
+    el('article', { className: 'card' },
+      el('h2', { textContent: 'Horas por semana, en 1.er año' }),
+      el('div', { className: 'numeros' }, ...K.horas.map(([v, e]) => numero(v, e))),
+      el('p', { className: 'nota', textContent: K.notaHoras })),
+  ];
+}
+
+// Lo único que cambia con tus datos: la lista de "Qué tenés que hacer".
+function renderChecks() {
+  const c = CARRERAS[Car.vista], ul = $('car-checks');
+  if (!c || !ul) return;
+  const fila = id => E.carreras.find(f => f.id === id);
+  const items = c.pendientes.map(p => {
+    const hecha = !!(fila(p.id) || {}).hecha;
+    return { hecha, li: itemTarea(p.texto, hecha, () => marcarPendiente(p.id, !hecha)) };
+  });
+  for (const f of E.carreras.filter(x => x.propia && x.carrera === Car.vista).sort(porCreado)) {
+    items.push({ hecha: !!f.hecha, li: itemTarea(f.texto, f.hecha, () => cambiar('carreras', f.id, { hecha: !f.hecha }), () => quitar('carreras', f.id), el('span', { className: 'tipo t-idea', textContent: 'tuya' })) });
+  }
+  ul.replaceChildren(...items.map(x => x.li));
+  $('car-cuenta').textContent = items.filter(x => x.hecha).length + ' de ' + items.length + ' hechas';
+}
+
+function marcarPendiente(id, hecha) {
+  Datos.guardar('carreras', id, { carrera: Car.vista, hecha, cambiado: Date.now() })
+    .catch(() => avisar('No se pudo guardar. Revisá tu conexión.'));
+}
+
+async function agregarTareaCarrera(ev) {
+  ev.preventDefault();
+  const texto = $('car-nueva').value.trim();
+  if (!texto) return;
+  if (await agregarFila('carreras', { carrera: Car.vista, texto, hecha: false, propia: true, creado: Date.now() })) $('car-nueva').value = '';
+}
+
+function renderCarreras() {
+  const clave = Car.vista + '|' + Car.plan + '|' + hoy();
+  if (Car.dibujo !== clave) {
+    Car.dibujo = clave;
+    elegir('car-elegir', Car.vista);
+    $('car-contenido').replaceChildren(...(Car.vista === 'comparar' ? vistaComparar() : vistaCarrera(CARRERAS[Car.vista])));
+  }
+  renderChecks();
+}
+
+/* ---------- 13. Dibujar todo y navegar ---------- */
 
 function renderTodo() {
   $('fecha-larga').textContent = fechaLarga(hoy());
   dibujarLuna(progresoDelDia());
-  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan();
+  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan(); renderCarreras();
 }
 
-const VISTAS = ['hoy', 'estudiar', 'cierre', 'semana', 'plan'];
+const VISTAS = ['hoy', 'estudiar', 'cierre', 'semana', 'plan', 'carreras'];
 function mostrarVista() {
   const pedida = location.hash.slice(1), v = VISTAS.includes(pedida) ? pedida : 'hoy';
   for (const n of VISTAS) $('v-' + n).hidden = n !== v;
@@ -535,7 +721,7 @@ function mostrarVista() {
   }
 }
 
-/* ---------- 13. Dictado por voz ---------- */
+/* ---------- 14. Dictado por voz ---------- */
 
 const Mic = { d: null, destino: null, boton: null, base: '' };
 const unir = (a, b) => (a && b ? a.replace(/\s+$/, '') + ' ' + b.trim() : (a || '') + (b || ''));
@@ -563,7 +749,7 @@ function alternarMic(b) {
   });
 }
 
-/* ---------- 14. Arranque ---------- */
+/* ---------- 15. Arranque ---------- */
 
 function suscribir() {
   const desde = sumarDias(hoy(), -60); // traemos los últimos 60 días (y lo que viene)
@@ -577,6 +763,7 @@ function suscribir() {
   for (const t of ['capturas', 'estudio', 'prioridades', 'cierres']) {
     Datos.escuchar(t, desde, (filas, meta) => { E[t] = filas; listo(meta); renderTodo(); }, error);
   }
+  Datos.escucharTodo('carreras', (filas, meta) => { E.carreras = filas; listo(meta); renderCarreras(); }, error);
   Datos.escucharEstado((datos, meta) => { E.estado = datos; listo(meta); renderCrono(); dibujarLuna(progresoDelDia()); }, error);
 }
 
@@ -587,6 +774,9 @@ async function iniciar() {
   grupo('sesion-tema', TEMAS, t => { $('sesion-otro').hidden = t !== 'Otro'; if (t === 'Otro') $('sesion-otro').focus(); });
   grupo('sesion-min-chips', [15, 25, 45, 60, 90].map(m => ({ texto: m + ' min', valor: m })), m => { $('sesion-min').value = m; });
   for (const id of ['sesion-conc', 'c-energia', 'c-animo']) grupo(id, [1, 2, 3, 4, 5]);
+  grupo('car-elegir', [{ texto: 'LAyGD', valor: 'laygd' }, { texto: 'UNdeC', valor: 'undec' }, { texto: 'Comparar', valor: 'comparar' }], v => {
+    Car.vista = v; recordar('night-carrera', v); renderCarreras();
+  });
   const area = PLAN_DIAS[hoy()] && PLAN_DIAS[hoy()].area;
   if (area) elegir('sesion-tema', area);
 

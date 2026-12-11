@@ -186,12 +186,33 @@ details summary { cursor: pointer; color: var(--acc); font-weight: 500; min-heig
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { color: var(--muted); font-weight: 500; }
-td:nth-child(2) { white-space: nowrap; }
+#plan-tabla td:nth-child(2) { white-space: nowrap; }
 tr.actual td { background: #15303a; }
 .dias { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
 .dias li.pasado { opacity: .6; }
 .dias li.actual b { color: var(--acc); }
 .reglas { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+
+/* ---------- Carreras ---------- */
+.card a:not(.btn) { color: var(--acc); overflow-wrap: anywhere; }
+.alerta { background: #3a2722; border-radius: 10px; padding: 12px 14px; }
+.fechas li { align-items: flex-start; padding: 8px 12px; }
+.fechas li.pasada { opacity: .6; }
+.fechas .tipo { margin-top: 4px; }
+.tipo.e-ahora { color: var(--acc); }
+.tipo.e-pronto { color: var(--moon); }
+.tipo.e-ojo { color: var(--warn); }
+.tipo.f-bd { color: var(--acc); }
+.tipo.f-est { color: var(--moon); }
+details.anio { border-top: 1px solid var(--line); }
+details.anio:last-child { border-bottom: 1px solid var(--line); }
+details.anio[open] > summary { margin-bottom: 4px; }
+.materias { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 6px; }
+.materias li { background: var(--panel2); border-radius: 10px; padding: 10px 12px; display: grid; gap: 2px; }
+.m-cab { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+.m-cab b { overflow-wrap: anywhere; }
+#car-plan { margin-bottom: 10px; }
+.contactos { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 10px; }
 
 /* ---------- Mensaje flotante ---------- */
 .toast {
@@ -212,7 +233,7 @@ pre, .scroll { overflow-x: auto; }
     position: fixed; top: auto; bottom: 0; left: 0; right: 0; justify-content: space-around; gap: 0;
     padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); border-bottom: 0; border-top: 1px solid var(--line);
   }
-  .tabs a { padding: 0 10px; font-size: 14px; }
+  .tabs a { padding: 0 7px; font-size: 14px; }
   body { padding-bottom: 72px; }
   .toast { bottom: 88px; }
   .numeros { gap: 6px; }

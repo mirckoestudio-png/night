@@ -15,6 +15,8 @@
 //   prioridades  fecha (el día para el que es), texto, hecha, orden, origen, creado
 //   cierres      fecha (es también su id: un cierre por día), energia, animo,
 //                sueno_horas, relato, conversacion, resumen, prioridades_ids, guardado
+//   carreras     lo que marcás en la pestaña Carreras: carrera (laygd | undec), hecha.
+//                Las tareas que agregás vos llevan además texto, propia y creado
 //
 // "creado" y "guardado" son la hora exacta en milisegundos desde 1970
 // (así guardan el tiempo casi todas las computadoras).
@@ -51,6 +53,14 @@ const Datos = {
   // Es parecido a:  SELECT * FROM tabla WHERE fecha >= desde
   escuchar(nombre, desde, alCambiar, alError) {
     return this.tabla(nombre).where('fecha', '>=', desde).onSnapshot(
+      snap => alCambiar(snap.docs.map(d => ({ id: d.id, ...d.data() })), snap.metadata),
+      alError
+    );
+  },
+
+  // Escucha una tabla entera, sin filtrar por fecha (como SELECT * FROM tabla).
+  escucharTodo(nombre, alCambiar, alError) {
+    return this.tabla(nombre).onSnapshot(
       snap => alCambiar(snap.docs.map(d => ({ id: d.id, ...d.data() })), snap.metadata),
       alError
     );

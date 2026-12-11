@@ -12,14 +12,15 @@ Esta semana construimos la primera versión de Night. Este diario te explica có
 
 Abrí `index.html` y buscá `<section id="v-hoy"`. Ahí empieza la pantalla **Hoy**. Cada pantalla es una `<section>`, y `app.js` muestra una a la vez según la pestaña que tocaste.
 
-## 2. Los cuatro archivos de JavaScript
+## 2. Los archivos de JavaScript
 
 Separamos el código por responsabilidad, como se hace en proyectos profesionales:
 
 - **`plan.js`**: solo datos. Las semanas del plan y los días de la semana 1. Si querés cambiar qué estudiás un día, se cambia acá.
+- **`carreras.js`**: solo datos, como `plan.js`. Las fechas, el ingreso, las materias y los contactos de tus carreras (se sumó el 2026-12-11).
 - **`datos.js`**: guardar y leer. Es la puerta a tu base de datos.
 - **`ia.js`**: las conversaciones con Claude. Acá están los *prompts*.
-- **`app.js`**: las pantallas y los botones. Usa a los otros tres.
+- **`app.js`**: las pantallas y los botones. Usa a todos los demás.
 
 ## 3. Tus datos ya son una base de datos
 
@@ -91,6 +92,24 @@ No hace falta escribir código. Son preguntas para entender lo que construimos y
 3. **Modelado.** En un papel, anotá qué "cosas" existen en Night (sesiones, temas, días, prioridades…) y cómo se relacionan entre sí. Por ejemplo: "un día tiene muchas sesiones". Es tu primer borrador de diagrama entidad-relación.
 4. **Prompts.** Leé `REGLAS_COACH` en `ia.js`. Si después de unos días querés que Night sea más exigente, o más suave, ¿qué línea cambiarías? Contámelo y lo cambiamos juntos.
 
+## 7. La pestaña Carreras (2026-12-11)
+
+Querías una página para ver tus carreras desde el celular, el trabajo y la laptop. Un *localhost* (una página que corre en tu propia computadora) solo se ve en esa computadora. Por eso la sumamos a Night, que ya abre en cualquier dispositivo con tu cuenta de Claude y es privada.
+
+Tiene tres vistas: **LAyGD**, **UNdeC** y **Comparar**. En cada carrera hay fechas con los días que faltan, una lista de "Qué tenés que hacer", el ingreso, las materias año por año y los contactos.
+
+Lo que marcás se guarda en una tabla nueva, **`carreras`**, con dos tipos de filas:
+
+| id | carrera | hecha | texto | propia |
+|---|---|---|---|---|
+| laygd-preinscripcion | laygd | true | | |
+| id47 | laygd | false | Preguntar por la beca | true |
+
+- Los pendientes que vienen de `carreras.js` usan un **id elegido por nosotros** (`laygd-preinscripcion`). Así, marcarlo dos veces pisa la misma fila en vez de crear otra. Es la misma idea que la fecha como id de `cierres`. En SQL se llama **clave natural**.
+- Las tareas que agregás vos reciben un **id automático** que inventa la base (`id47`). En SQL se llama **clave subrogada**, y es lo que hace un `AUTO_INCREMENT`.
+
+Pregunta para pensar: si mañana cambiamos el texto de un pendiente en `carreras.js` pero dejamos su id, ¿se pierde lo que ya marcaste? (Respuesta abajo.)
+
 ## Glosario
 
 | Palabra | Qué significa |
@@ -104,5 +123,7 @@ No hace falta escribir código. Son preguntas para entender lo que construimos y
 | **API** | La forma en que un programa le pide algo a otro |
 
 ---
+
+*Respuesta de la sección 7:* no. La fila guarda el id y si está hecha, no el texto. Por eso el id no se cambia nunca y el texto sí.
 
 *Respuesta de la pregunta 1:* 0,4 × (2/3) + 0,4 × (45/90) + 0,2 × 0 = 0,267 + 0,2 + 0 ≈ **47 %**.
