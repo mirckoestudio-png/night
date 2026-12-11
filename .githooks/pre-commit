@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# pre-commit — guardián de privacidad de Night.
+# El repositorio es PÚBLICO: este control frena un commit si encuentra
+#   - archivos que no se suben (PDF, Word, PowerPoint, Excel, ePub, ZIP),
+#   - mails personales (se permiten los de las universidades),
+#   - algo que parezca un DNI o un CUIL,
+#   - links de grupos de WhatsApp.
+# Lo activa .claude/hooks/inicio.sh (git config core.hooksPath .githooks).
+# Si es un falso positivo y lo revisaste, podés saltearlo con: git commit --no-verify
+set -u
+problemas=""
+
+# 1. Tipos de archivo que no van en un repositorio público
+bloqueados=$(git diff --cached --name-only --diff-filter=AM | grep -iE '\.(pdf|docx?|pptx?|xlsx?|epub|zip|rar)$' || true)
+[ -n "$bloqueados" ] && problemas+="Archivos que no se suben (guardá solo el link y tu resumen):\n$bloqueados\n\n"
+
+# Solo las líneas agregadas, sin el propio guardián (que nombra los patrones)
+agregado=$(git diff --cached -U0 --diff-filter=AM -- . ':(exclude).githooks/*' | grep -E '^\+' | grep -vE '^\+\+\+ ' || true)
+
+# 2. Mails que no son de una institución
+mails=$(printf '%s\n' "$agregado" | grep -oiE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}' \
+  | grep -viE '@([a-z0-9-]+\.)*(undec\.edu\.ar|unsl\.edu\.ar|edu\.ar|anthropic\.com|example\.(com|org))$' \
+  | grep -vixF -f <(grep -vE '^\s*(#|$)' .githooks/mails-permitidos.txt 2>/dev/null; echo '@@nada@@') \
+  | sort -u || true)
+[ -n "$mails" ] && problemas+="Mails personales (no van en el repo):\n$mails\n\n"
+
+# 3. DNI (12.345.678, o "DNI" seguido de números) y CUIL (20-12345678-3)
+dni=$(printf '%s\n' "$agregado" | grep -oE '\b[0-9]{1,2}\.[0-9]{3}\.[0-9]{3}\b|DNI[^0-9]{0,6}[0-9]{7,8}|\b[0-9]{2}-[0-9]{8}-[0-9]\b' | sort -u || true)
+[ -n "$dni" ] && problemas+="Algo que parece un DNI o un CUIL:\n$dni\n\n"
+
+# 4. Grupos de WhatsApp
+wa=$(printf '%s\n' "$agregado" | grep -oiE 'chat\.whatsapp\.com/[A-Za-z0-9]+' | sort -u || true)
+[ -n "$wa" ] && problemas+="Links de grupos de WhatsApp:\n$wa\n\n"
+
+if [ -n "$problemas" ]; then
+  printf '\nGuardián de privacidad: frené el commit porque el repositorio es público.\n\n' >&2
+  printf '%b' "$problemas" >&2
+  printf 'Sacalo del commit (git restore --staged <archivo>) o borrá el dato.\nSi revisaste y es un falso positivo: git commit --no-verify\n' >&2
+  exit 1
+fi
+exit 0

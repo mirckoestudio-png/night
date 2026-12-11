@@ -62,27 +62,32 @@ Night ya usa: base de datos, preguntarle a Claude, dictado por voz y tu usuario.
 
 ## Habilidades (skills) y agentes propios
 
-**Habilidades:** se llaman con una barra, como `/material`.
+**Habilidades:** se llaman con una barra, como `/material`, o solas cuando lo que pedís coincide con su descripción. Desde el 2026-12-11 están en `.claude/skills/`. Cómo usarlas: [`docs/skills-y-plugins.md`](skills-y-plugins.md).
 
-| Habilidad | Qué hace |
-|---|---|
-| `/material` | Corre los 9 pasos del protocolo cuando llega algo nuevo: lo guarda, hace el apunte y las preguntas, actualiza el registro y Night, y sube los cambios |
-| `/apunte <tema>` | Arma un apunte con el formato de siempre: resumen, ejemplo y 5 preguntas con respuestas al final |
-| `/simulacro` | Arma un examen de práctica con el temario y el estilo del ingreso |
-| `/repaso` | La sesión de repaso espaciado del día, en el chat |
-| `/semana` | Revisa la semana y ajusta el plan |
+| Habilidad | Qué hace | Estado |
+|---|---|---|
+| `/material` | Corre los 9 pasos del protocolo cuando llega algo nuevo: lo guarda, hace el apunte y las preguntas, actualiza el registro y Night, y sube los cambios | Hecha |
+| `/apunte <tema>` | Arma un apunte con el formato de siempre: resumen, ejemplo y 5 preguntas con respuestas al final | Hecha |
+| `/tutor` | Enseña con preguntas y pistas graduadas; la solución, al final | Hecha |
+| `/feynman` | Explicás vos y Claude marca errores, huecos y palabras difíciles | Hecha |
+| `/repaso` | La sesión de repaso espaciado del día, en el chat. Las tarjetas se guardan en el repositorio | Hecha, con 10 tarjetas de Lógica I |
+| `/sql` | Práctica de SQL con una base de verdad (SQLite) armada con tus carreras | Hecha, con 20 ejercicios |
+| `/simulacro` | Arma y corrige un examen de práctica con el estilo del ingreso | Hecha |
+| `/semana` | Revisa la semana y ajusta el plan | Pendiente |
 
-**Agentes:** cada uno tiene un solo trabajo y solo las herramientas que necesita.
+**Agentes:** cada uno tiene un solo trabajo y solo las herramientas que necesita. Están en `.claude/agents/` y se usan cuando los pedís.
 
-| Agente | Su trabajo |
-|---|---|
-| `tutor-socratico` | Enseña sin dar la respuesta primero |
-| `corrector` | Corrige con grilla: qué estuvo bien, qué faltó y qué estuvo mal |
-| `verificador` | Controla los datos contra las fuentes oficiales y marca lo que está **por confirmar** |
-| `bibliotecario` | Encuentra documentos nuevos y los suma a `DOCUMENTOS` |
-| `guardian-de-privacidad` | Antes de cada commit, revisa que no se suban DNI, mails ni material con derechos de autor (el repositorio es público) |
+| Agente | Su trabajo | Estado |
+|---|---|---|
+| `corrector` | Revisa apuntes y simulacros: resuelve todo de cero y compara | Hecho |
+| `verificador` | Controla los datos contra las fuentes oficiales y marca lo que está **por confirmar** | Hecho |
+| `bibliotecario` | Propone documentos nuevos para `DOCUMENTOS`, sin libros con derechos de autor | Hecho |
+| `tutor-socratico` | Pasó a ser la habilidad `/tutor`: un agente aparte no puede charlar con vos, una habilidad sí | Cambió |
+| `guardian-de-privacidad` | Pasó a ser un gancho de git (`.githooks/pre-commit`): revisa cada commit solo, sin gastar uso de Claude | Cambió |
 
-**Ganchos (*hooks*):** acciones automáticas. Por ejemplo, el control de privacidad antes de cada commit, o mostrar los pendientes del día al abrir una sesión.
+**Ganchos (*hooks*):** acciones automáticas. Desde el 2026-12-11 hay dos:
+- al abrir una sesión, Claude recibe la agenda del día y cuántas tarjetas tenés para repasar (`.claude/hooks/inicio.sh`);
+- antes de cada commit, el guardián de privacidad frena PDFs, mails personales, DNI, CUIL y links de WhatsApp (`.githooks/pre-commit`).
 
 **Plugin propio:** cuando las habilidades y los agentes funcionen, se empaquetan como un plugin "night", con su catálogo en este mismo repositorio. Así se instalan en cualquier sesión nueva.
 

@@ -122,6 +122,16 @@ El buscador hace tres cosas, y las tres existen también en SQL:
 
 Pregunta para pensar: si buscaras con `OR` en vez de `AND`, ¿te aparecerían más documentos o menos? (Respuesta abajo.)
 
+## 9. Habilidades, agentes y ganchos (2026-12-11)
+
+Claude ahora tiene recetas propias para estudiar con vos: `/tutor`, `/feynman`, `/repaso`, `/sql`, `/simulacro`, `/apunte` y `/material`. La explicación completa está en [`docs/skills-y-plugins.md`](../skills-y-plugins.md). Tres ideas de cómo están hechas:
+
+1. **Las tarjetas de repaso son una tabla.** Cada tarjeta es una fila con columnas: `id`, `tema`, `pregunta`, `respuesta`, `caja` y `proxima` (la fecha en que vuelve). "Qué tengo que repasar hoy" es, en SQL, `SELECT * FROM tarjetas WHERE proxima <= '2026-12-12'`. Por eso las fechas van como AAAA-MM-DD: así, ordenar el texto es lo mismo que ordenar las fechas.
+2. **La consola de SQL usa SQLite**, la base de datos que tienen adentro casi todos los celulares. Cada vez que corrés una consulta, arma la base de cero con `estudios/sql/datos.sql`. Así podés borrar todo sin miedo.
+3. **El guardián de privacidad busca patrones**, no entiende el texto. Busca "dos números, punto, tres números, punto, tres números", que es la forma de un DNI. Por eso a veces se equivoca: un precio grande escrito con puntos tiene la misma forma, y también lo frena. A eso se le llama **falso positivo**.
+
+Pregunta para pensar: si una tarjeta está en la caja 2 (vuelve a los 7 días) y la contestás bien, ¿cuándo vuelve? (Respuesta abajo.)
+
 ## Glosario
 
 | Palabra | Qué significa |
@@ -133,8 +143,13 @@ Pregunta para pensar: si buscaras con `OR` en vez de `AND`, ¿te aparecerían m�
 | **Prompt** | El texto con instrucciones y datos que se le manda a una IA |
 | **JSON** | Un formato de texto para intercambiar datos entre programas |
 | **API** | La forma en que un programa le pide algo a otro |
+| **Habilidad (skill)** | Una receta escrita que Claude sigue para una tarea, como `/repaso` |
+| **Gancho (hook)** | Algo que pasa solo en un momento fijo, como antes de cada commit |
+| **Falso positivo** | Cuando un control avisa de un problema que en realidad no existe |
 
 ---
+
+*Respuesta de la sección 9:* sube a la caja 3, que espera 14 días.
 
 *Respuesta de la sección 8:* más. Con `OR` alcanza con que aparezca una de las palabras: entrarían todos los de cálculo y todos los videos.
 

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "tarjetas": [
+    {
+      "id": "logica-i-001",
+      "tema": "Lógica I",
+      "pregunta": "¿Qué es una proposición?",
+      "respuesta": "Una frase que puede ser verdadera o falsa, pero no las dos cosas a la vez. Ejemplo: \"Hoy estudié una hora\".",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-002",
+      "tema": "Lógica I",
+      "pregunta": "¿\"¿Qué hora es?\" es una proposición? ¿Y \"Cerrá la puerta\"?",
+      "respuesta": "No. Una pregunta y una orden no son ni verdaderas ni falsas.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-003",
+      "tema": "Lógica I",
+      "pregunta": "¿\"x + 2 = 5\" es una proposición?",
+      "respuesta": "No, mientras no se sepa cuánto vale x: su valor depende de x. Se llama proposición abierta (o función proposicional). Con x = 3 pasa a ser una proposición verdadera.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-004",
+      "tema": "Lógica I",
+      "pregunta": "Si p es verdadera, ¿qué valor tiene NO p (¬p)?",
+      "respuesta": "Falsa. La negación da vuelta el valor: lo verdadero pasa a falso y lo falso a verdadero.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-005",
+      "tema": "Lógica I",
+      "pregunta": "¿Cuándo es verdadera la conjunción \"p Y q\" (p ∧ q)?",
+      "respuesta": "Solo cuando las dos son verdaderas. Alcanza con que una sea falsa para que todo sea falso.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-006",
+      "tema": "Lógica I",
+      "pregunta": "¿Cuándo es falsa la disyunción \"p O q\" (p ∨ q)?",
+      "respuesta": "Solo cuando las dos son falsas. Si al menos una es verdadera, la disyunción es verdadera.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-007",
+      "tema": "Lógica I",
+      "pregunta": "\"Estudié SQL y estudié Excel\": si estudiaste SQL pero no Excel, ¿es verdadera o falsa?",
+      "respuesta": "Falsa, porque es una Y y una de las dos partes es falsa.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-008",
+      "tema": "Lógica I",
+      "pregunta": "¿Qué símbolos se usan para Y, O y NO?",
+      "respuesta": "Y: ∧. O: ∨. NO: ¬ (también se escribe ~).",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-009",
+      "tema": "Lógica I",
+      "pregunta": "¿Qué diferencia hay entre la O inclusiva y la O exclusiva?",
+      "respuesta": "La inclusiva (∨) es verdadera si al menos una es verdadera, también si lo son las dos. La exclusiva (⊻) es verdadera solo si exactamente una lo es. En lógica, la O sin aclarar es la inclusiva.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    },
+    {
+      "id": "logica-i-010",
+      "tema": "Lógica I",
+      "pregunta": "¿Para qué te sirve la lógica de esta semana en SQL?",
+      "respuesta": "El WHERE de SQL combina condiciones con AND, OR y NOT, que funcionan como Y, O y NO. La diferencia aparece con los datos vacíos (NULL), que vas a ver en la semana 5.",
+      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "creada": "2026-12-11",
+      "caja": 0,
+      "proxima": "2026-12-12",
+      "historial": []
+    }
+  ]
+}

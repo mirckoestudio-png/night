@@ -1,0 +1,9 @@
+# Mails institucionales que pueden ir en el repo aunque no sean @...edu.ar.
+# Son direcciones públicas de las facultades, publicadas en sus sitios oficiales.
+# Un mail por línea. NUNCA agregues acá el mail de la persona ni de un docente o estudiante.
+alumnos.fmn@gmail.com
+diracademicafmn@gmail.com
+equivalencia.fmn@gmail.com
+evirtual.unsl@gmail.com
+ingreso.fmn@gmail.com
+laygd.unsl@gmail.com

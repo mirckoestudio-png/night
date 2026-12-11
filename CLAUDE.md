@@ -33,6 +33,10 @@ El tablero completo está en `estudios/README.md`.
 - `docs/hoja-de-ruta.md`: lo que se puede sumar a Night en tres fases, más las habilidades, los agentes, el plugin propio y los conectores. Leelo antes de proponer funciones nuevas.
 - `docs/diario/`: un diario por semana que explica lo que se construyó.
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
+- `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push.
+- `estudios/sql/`: la base de práctica de SQL (`datos.sql`, con datos reales de las carreras y sesiones inventadas) y 20 ejercicios.
+- `.claude/`: las habilidades (`skills/`: material, apunte, tutor, feynman, repaso, sql y simulacro), los agentes (`agents/`: corrector, verificador y bibliotecario), el gancho de inicio (`hooks/`) y `settings.json`, con 3 plugins oficiales. Cómo se usan: `docs/skills-y-plugins.md`.
+- `.githooks/pre-commit`: el guardián de privacidad. Frena PDFs, mails personales, DNI, CUIL y links de WhatsApp. Lo activa el gancho de inicio. Si un mail institucional nuevo es de Gmail, sumalo a `.githooks/mails-permitidos.txt`.
 - Rama de trabajo: `claude/wonderful-curie-mfzlml`, que también es la rama por defecto en GitHub.
 
 ## Protocolo: cuando llega material
@@ -118,6 +122,13 @@ El tablero completo está en `estudios/README.md`.
   - Los videos no se pueden ver desde acá: solo se sabe su título.
 
 - **2026-12-11:** la persona quiere un "proyecto gigantesco" con plugins, agentes y conectores. Se armó `docs/hoja-de-ruta.md`, en 3 fases y con la regla de que construir nunca reemplaza horas de estudio. Se verificó que Night puede declarar `mcp` (usar conectores), `tts`, `assets`, `downloads`, `desktop` y `room`. Se le mostraron tres plugins de la comunidad: Study Desk, Ágora Learning y learning-framework. Falta que elija por dónde empezar.
+
+- **2026-12-11:** la persona pidió buscar en internet habilidades y plugins. Se revisaron el catálogo oficial de Anthropic y proyectos de la comunidad (claude-tutor, tutor-skills, claude-learn, socratic y otros): ninguno de la comunidad se instaló, porque guardan el progreso fuera del repositorio, bloquean la escritura de archivos o están en inglés. Se tomaron sus ideas y se armaron:
+  - 7 habilidades propias en español, 3 agentes, el gancho de inicio con la agenda del día y el guardián de privacidad;
+  - el mazo de repaso, con 10 tarjetas de Lógica I que aparecen desde el 2026-12-12;
+  - la consola de SQL, con 20 ejercicios para las semanas 3 a 5;
+  - 3 plugins oficiales en `.claude/settings.json`: claude-md-management, playground y skill-creator. Falta confirmar si se instalan solos en las sesiones en la nube.
+  Todo está explicado en `docs/skills-y-plugins.md`.
 
 ## Pendientes
 
