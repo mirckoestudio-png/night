@@ -38,15 +38,13 @@ const CARRERAS = {
     ],
     fechas: [
       { desde: '2026-11-02', que: 'Preinscripción en el SIU Guaraní', nota: 'Ya la hiciste. Guardá el formulario en PDF: en abril va firmado con la documentación.', estado: 'hecha', clase: 'ahora' },
-      { desde: '2027-02-10', hasta: '2027-03-15', que: 'Curso de ingreso, a distancia', nota: 'Obligatorio y eliminatorio.' },
+      { desde: '2027-02-10', hasta: '2027-03-15', que: 'Curso de ingreso, a distancia', nota: 'Obligatorio y eliminatorio. Se superpone con el ingreso de la UNdeC (1 al 26/2).' },
       { desde: '2027-03-22', hasta: '2027-03-22', que: 'Empiezan las clases: CTS, Cálculo I e Introducción al Álgebra', nota: 'La facultad te inscribe sola.' },
       { desde: '2027-04-06', hasta: '2027-04-30', que: 'Documentación, en persona o por correo postal a San Luis', nota: 'Solo si aprobaste el curso. No se acepta por mail.' },
     ],
     // "id" es el nombre con el que se guarda si ya lo hiciste. No lo cambies.
     pendientes: [
-      { id: 'laygd-preinscripcion', texto: 'Guardar el formulario de preinscripción en PDF (la preinscripción ya está hecha)' },
-      { id: 'laygd-secundario', texto: 'Confirmar que en abril de 2027 no vas a deber materias del secundario' },
-      { id: 'laygd-analitico', texto: 'Conseguir el analítico legalizado o la constancia de finalización' },
+                  { id: 'laygd-analitico', texto: 'Conseguir una copia del analítico legalizada por la escuela o por un escribano' },
       { id: 'laygd-libros', texto: 'Bajar los dos libros del curso de ingreso' },
       { id: 'laygd-geogebra', texto: 'Instalar GeoGebra o probarlo en el navegador' },
       { id: 'laygd-camara', texto: 'Conseguir una webcam o preparar el celular como cámara para los exámenes' },
@@ -151,8 +149,8 @@ const CARRERAS = {
     universidad: 'Universidad Nacional de Chilecito (UNdeC) · Escuela de Ingeniería',
     nombre: 'Tecnicaturas en Ciencia de Datos y en Desarrollo Web',
     resumen: 'Dos tecnicaturas universitarias 100 % a distancia, de 2 años y 16 materias cada una. Comparten 5 materias, entre ellas Bases de Datos I (SQL) y II (NoSQL).',
-    alerta: 'Cupos 2027 completos en las dos tecnicaturas, según sus páginas oficiales. Falta saber si tenés lugar y qué ingreso te corresponde.',
-    estado: 'Te preinscribiste (11/12/2026). Falta confirmar en qué carreras, si mandaste la documentación y si tu "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos.',
+    alerta: 'Te toca el curso de ingreso de febrero (del 1 al 26/2). La web lo da como presencial en Chilecito: falta confirmar si para las carreras a distancia es virtual.',
+    estado: 'Te preinscribiste en las dos el 4/9/2026, un día después de que abrió la preinscripción, y ya tenés acceso al campus. Los cupos se completaron después.',
     links: [
       { texto: 'Curso de ingreso', url: 'https://www.undec.edu.ar/curso-de-ingreso/' },
       { texto: 'Ciencia de Datos', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/' },
@@ -161,17 +159,17 @@ const CARRERAS = {
       { texto: 'Tus apuntes', url: 'https://github.com/mirckoestudio-png/night/tree/HEAD/estudios/UNdeC' },
     ],
     fechas: [
-      { desde: '2026-09-03', que: 'Preinscripción 2027: formulario y documentación digital', nota: 'En las carreras a distancia, la documentación va a docdigital@undec.edu.ar.', estado: 'cupos completos' },
-      { desde: '2026-09-28', hasta: '2026-10-30', que: 'Curso de ingreso virtual, asincrónico', nota: 'Que sea el de las carreras a distancia es una suposición, por confirmar.' },
-      { desde: '2027-02-01', hasta: '2027-02-26', que: 'Curso de ingreso presencial, en Chilecito', nota: 'No podés viajar en febrero: hay que confirmar si te corresponde este.' },
+      { desde: '2026-09-03', que: 'Preinscripción 2027: formulario y documentación digital', nota: 'Te preinscribiste el 4/9. Falta confirmar si mandaste la documentación a docdigital@undec.edu.ar.', estado: 'hecha', clase: 'ahora' },
+      { desde: '2026-09-28', hasta: '2026-10-30', que: 'Curso de ingreso virtual, asincrónico', nota: 'No lo hiciste: te toca el de febrero.' },
+      { desde: '2027-02-01', hasta: '2027-02-26', que: 'Curso de ingreso de febrero: es el tuyo', nota: 'La web lo da como presencial en Chilecito. Falta confirmar si para las carreras a distancia es virtual. Se superpone con el ingreso de la LAyGD.' },
     ],
     pendientes: [
       { id: 'undec-mail', texto: 'Mandar el mail a infoingreso@undec.edu.ar, con copia a tecsistemas@undec.edu.ar' },
-      { id: 'undec-preinscripcion', texto: 'Confirmar tu preinscripción: el formulario y la documentación digital' },
-      { id: 'undec-ingreso', texto: 'Averiguar qué ingreso corresponde a las carreras a distancia' },
+      { id: 'undec-preinscripcion', texto: 'Paso 2: confirmar que mandaste la documentación a docdigital@undec.edu.ar (y si no, mandarla)' },
+      { id: 'undec-ingreso', texto: 'Averiguar si el ingreso de febrero es virtual para las carreras a distancia' },
+      { id: 'undec-campus', texto: 'Revisar en el campus si ya hay un aula del curso de ingreso 2027' },
       { id: 'undec-modulo', texto: 'Preguntar si el módulo disciplinar es Matemática, Lógica o los dos' },
-      { id: 'undec-carrera', texto: 'Confirmar que tu tecnicatura de datos es la de Ciencia de Datos' },
-      { id: 'undec-decidir', texto: 'Decidir si hacés una tecnicatura, las dos o ninguna, con las horas a la vista' },
+            { id: 'undec-decidir', texto: 'Decidir si hacés una tecnicatura, las dos o ninguna, con las horas a la vista' },
     ],
     ingreso: {
       etiqueta: 'Curso de ingreso',
@@ -316,5 +314,5 @@ const COMPARAR = {
     ['22 a 24 h', 'cada tecnicatura'],
     ['unas 45 h', 'LAyGD y una tecnicatura'],
   ],
-  notaHoras: 'Por semana y sin contar tu estudio por tu cuenta. Las tres juntas pasan de 65 h. Primero hay que saber si tenés lugar en la UNdeC.',
+  notaHoras: 'Por semana y sin contar tu estudio por tu cuenta. Las tres juntas pasan de 65 h: conviene decidirlo antes de marzo.',
 };

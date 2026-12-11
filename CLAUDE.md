@@ -19,7 +19,7 @@ El tablero completo está en `estudios/README.md`.
 | Carpeta | Qué es | Estado |
 |---|---|---|
 | `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos, **Universidad Nacional de San Luis (UNSL)**, a distancia. Sitio oficial: https://sites.google.com/view/laygd/. Sitio de estudiantes (no oficial): https://sites.google.com/view/laygd-unsl-2026/inicio | Confirmado el 2026-12-11. **Ingreso virtual del 10/2 al 15/3/2027**, obligatorio y eliminatorio, con Excel y GeoGebra. Es el "ingreso de febrero" |
-| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) y tecnicatura de datos (¿Ciencia de Datos, Plan 014/24?). Las dos son a distancia | Datos oficiales confirmados el 2026-12-11. **Cupos 2027 completos** en las dos. La persona se preinscribió (2026-12-11). Falta saber en qué carreras, si mandó la documentación y a qué ingreso va |
+| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicaturas Universitarias en Desarrollo Web (Plan 013/24) y en Ciencia de Datos (Plan 014/24), las dos a distancia | Preinscripción hecha el 4/9/2026 (aprox.) en las dos, con acceso al campus. **Le toca el ingreso de febrero (1 al 26/2/2027)**; falta saber si es virtual para las carreras a distancia y si mandó la documentación (paso 2) |
 | `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Lista de temas compartidos, sin apuntes todavía |
 
 ## Mapa del repositorio
@@ -103,12 +103,17 @@ El tablero completo está en `estudios/README.md`.
 
 - **2026-12-11:** la persona contó que hizo la preinscripción en la UNSL y en la UNdeC. Se le explicó qué falta saber. **No guardar en el repo** el DNI, el número de trámite ni el formulario: solo "hecha" y la fecha.
 
+- **2026-12-11:** respuestas de la persona sobre la preinscripción:
+  - **LAyGD:** formulario guardado en PDF, revisa el mail que puso y terminó el secundario en 2024.
+  - **UNdeC:** se preinscribió el 4/9/2026 (aprox.) en **Ciencia de Datos y Desarrollo Web**. Ya tiene acceso al campus. No hizo el ingreso virtual: **le toca el de febrero**. No sabe si hizo el paso 2.
+  - La carpeta `tec-analisis-bases-de-datos/` pasó a llamarse `tec-ciencia-de-datos/`.
+
 ## Pendientes
 
-- [ ] LAyGD: la preinscripción está **hecha** (2026-12-11). Falta confirmar que guardó el formulario en PDF y que el mail que puso lo revisa.
+- [ ] LAyGD: preinscripción hecha, formulario guardado en PDF y secundario terminado en 2024. Falta conseguir la copia legalizada del analítico para abril.
 - [ ] Hacer los apuntes del cuadernillo de la LAyGD. Ecuaciones y sistemas van a `comun/apuntes/`, porque también están en el ingreso de la UNdeC.
-- [ ] **UNdeC, urgente:** la persona está preinscripta (2026-12-11). Falta saber en qué carreras, cuándo se preinscribió (los cupos 2027 están completos), si mandó la documentación a docdigital@undec.edu.ar, si hizo el ingreso virtual de sep-oct 2026 y qué ingreso tiene que rendir.
-- [ ] UNdeC: confirmar que la "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos. Si lo es, renombrar la carpeta a `tec-ciencia-de-datos/`.
+- [ ] **UNdeC, urgente:** confirmar si la persona mandó la documentación (paso 2) a docdigital@undec.edu.ar, y preguntar a la UNdeC si el ingreso de febrero (1 al 26/2) es virtual para las carreras a distancia. El borrador del mail se le pasó en el chat el 2026-12-11.
+- [ ] Cuando la UNdeC confirme la modalidad del ingreso de febrero: ajustar `app/plan.js` y `docs/plan-2027.md`, porque se superpone con el ingreso de la LAyGD (10/2 al 15/3).
 - [ ] UNdeC: preguntar (a infoingreso o al coordinador, tecsistemas@undec.edu.ar) si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos. La explicación completa para la persona está en `estudios/UNdeC/ingreso/guia-del-ingreso.md`.
 - [ ] Si el ingreso de febrero es el presencial de la UNdeC: hacer los apuntes de Matemática y Lógica en `comun/apuntes/` y cargarlos en las semanas 5 a 8 de `app/plan.js`.
 - [ ] Decidir si el repositorio pasa a privado, para poder guardar material de las facultades.

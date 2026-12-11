@@ -1,12 +1,10 @@
-# Tecnicatura en Análisis y Bases de Datos (UNdeC)
+# Tecnicatura Universitaria en Ciencia de Datos (UNdeC)
 
-**Estado:** falta confirmar el nombre oficial. La UNdeC no tiene una carrera con este nombre. La más parecida es la **Tecnicatura Universitaria en Ciencia de Datos**: lo de abajo es de esa carrera. **Cupos 2027 completos:** mirá la alerta en la [ficha de la UNdeC](../README.md).
-
-Cuando confirmes que es esta, la carpeta pasa a llamarse `tec-ciencia-de-datos/`.
+**Estado:** confirmado el 2026-12-11. La persona la llamaba "tecnicatura en análisis y bases de datos", pero se preinscribió en esta: la **Tecnicatura Universitaria en Ciencia de Datos**. Se preinscribió el 4/9/2026 (fecha aproximada) y ya tiene acceso al campus. La situación del ingreso está en la [ficha de la UNdeC](../README.md).
 
 | Dato | Valor | Fuente |
 |---|---|---|
-| Nombre oficial | Tecnicatura Universitaria en Ciencia de Datos (por confirmar que sea la tuya) | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/), leída el 2026-12-11 |
+| Nombre oficial | Tecnicatura Universitaria en Ciencia de Datos | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/), leída el 2026-12-11 |
 | Plan | 014/24 | [Plan de estudios (PDF)](https://www.undec.edu.ar/wp-content/uploads/2026/09/PLAN_CS_DATOS.pdf) y [Ordenanza 014/24 (PDF)](https://www.undec.edu.ar/wp-content/uploads/2025/06/Ord.-N°-014-24-Tec.-en-Ciencia-de-Datos-Nueva-Carrera-2.pdf) |
 | Duración y modalidad | 2 años (4 cuatrimestres), 100 % a distancia, con clases sincrónicas y asincrónicas | Página oficial |
 | Materias | 16 asignaturas | Ídem |

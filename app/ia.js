@@ -15,8 +15,9 @@ const IA = {
 
 const QUIEN_SOS =
   'La persona que usa esta app se prepara para estudiar en 2027 la Licenciatura en Análisis y Gestión de Datos ' +
-  '(Universidad Nacional de San Luis, a distancia) y, si se confirma su lugar, tecnicaturas a distancia de la ' +
-  'Universidad Nacional de Chilecito (Desarrollo Web y una de datos). Del 10 de febrero al 15 de marzo de 2027 cursa ' +
+  '(Universidad Nacional de San Luis, a distancia). También hizo la preinscripción en dos tecnicaturas a distancia de la ' +
+  'Universidad Nacional de Chilecito (Ciencia de Datos y Desarrollo Web), cuyo curso de ingreso es del 1 al 26 de febrero ' +
+  '(falta confirmar si es virtual). Del 10 de febrero al 15 de marzo de 2027 cursa ' +
   'el ingreso virtual de la licenciatura, que es obligatorio y eliminatorio: matemática (funciones, ecuaciones, ' +
   'proporcionalidad y sistemas) con Excel y GeoGebra. Las clases empiezan el 22 de marzo. ' +
   'Arranca desde cero en programación y quiere que 2027 sea su año más productivo y llegar a especialista en bases de datos.';

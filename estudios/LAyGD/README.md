@@ -108,9 +108,9 @@ Todavía nada.
 ## Pendientes
 
 - [x] Preinscripción en el SIU Guaraní: hecha (lo contó la persona el 2026-12-11).
-- [ ] Confirmar que el formulario de preinscripción quedó guardado en PDF o impreso: se manda firmado con la documentación en abril. Y que el mail que pusiste es uno que revisás, porque por ahí llega el acceso al aula virtual.
-- [ ] ¿Terminás el secundario en 2026? ¿Debés alguna materia? En abril de 2027 no podés deber ninguna.
-- [ ] Conseguir el analítico o la constancia de finalización, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
+- [x] El formulario de preinscripción está guardado en PDF, y el mail que pusiste lo revisás (2026-12-11).
+- [x] Terminaste el secundario en 2024 (2026-12-11).
+- [ ] Conseguir una copia del **certificado analítico** legalizada por la escuela o por un escribano, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
 - [ ] Hacer los apuntes del cuadernillo de Matemática, empezando por la Unidad 1 (modelos funcionales).
 - [ ] Instalar GeoGebra o usarlo en el navegador: el cuadernillo lo usa todo el tiempo.
 - [ ] Conseguir una **webcam** o preparar el celular como cámara: los exámenes son virtuales con cámara, micrófono y pantalla compartida, y varios encuentros piden la cámara prendida.

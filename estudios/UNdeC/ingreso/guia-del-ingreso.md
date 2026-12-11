@@ -154,4 +154,4 @@ Y lo que ya está en tu plan de Night (SQL, modelado de datos y estadística) es
 
 ## 7. Algo para pensar con calma
 
-Cada tecnicatura pide hasta 24 h por semana. Las dos juntas son unas 46 a 48 h, y a eso se suma la licenciatura de la UNSL, que tiene actividades sincrónicas obligatorias. Es mucho. No hace falta decidirlo ahora, porque primero hay que saber si tenés lugar. Pero cuando lo sepas, conviene elegir con los números a la vista.
+Cada tecnicatura pide hasta 24 h por semana. Las dos juntas son unas 46 a 48 h, y a eso se suma la licenciatura de la UNSL, que tiene actividades sincrónicas obligatorias. Es mucho. Te preinscribiste en las dos (el 4/9/2026) y ya tenés acceso al campus. Antes de que empiecen las clases, conviene elegir con los números a la vista.

@@ -1,13 +1,13 @@
 # UNdeC: Universidad Nacional de Chilecito
 
-**Estado:** datos del ingreso confirmados en la web oficial el 2026-12-11. Hay una **alerta de cupos** que tenés que revisar ya, y falta confirmar a qué ingreso vas.
+**Estado (2026-12-11):** te preinscribiste en **las dos tecnicaturas** el 4/9/2026 (fecha aproximada), un día después de que abrió la preinscripción, y **ya tenés acceso al campus**. No hiciste el ingreso virtual de septiembre y octubre: **te toca el curso de ingreso de febrero** (del 1 al 26/2/2027). Falta confirmar si para las carreras a distancia es virtual o presencial, y si mandaste la documentación (paso 2).
 
 ## Carreras
 
 | Carpeta | Carrera | Nombre oficial | Modalidad | Fuente |
 |---|---|---|---|---|
 | [`tec-desarrollo-web/`](tec-desarrollo-web/README.md) | Tecnicatura en Desarrollo Web | Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) | 100 % a distancia, 2 años | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/), leída el 2026-12-11 |
-| [`tec-analisis-bases-de-datos/`](tec-analisis-bases-de-datos/README.md) | Tecnicatura en Análisis y Bases de Datos | **Por confirmar.** En la oferta de la UNdeC no hay una con ese nombre. La más parecida es la Tecnicatura Universitaria en Ciencia de Datos (Plan 014/24). ¿Es esa? | 100 % a distancia, 2 años | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/), leída el 2026-12-11 |
+| [`tec-ciencia-de-datos/`](tec-ciencia-de-datos/README.md) | Tecnicatura en Ciencia de Datos | Tecnicatura Universitaria en Ciencia de Datos (Plan 014/24). Es la que antes llamábamos "análisis y bases de datos": confirmado el 2026-12-11 | 100 % a distancia, 2 años | [Página oficial](https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/), leída el 2026-12-11 |
 
 **Ojo:** en la lista de cuadernillos aparece la "Tecnicatura Universitaria en Desarrollo de **Aplicaciones** Web". Es otra carrera de la Escuela de Ingeniería, distinta de la Tecnicatura en Desarrollo Web a distancia.
 
@@ -93,10 +93,12 @@ Todavía nada.
 
 ## Pendientes
 
-- [ ] **No podés viajar a Chilecito en febrero.** Hay que preguntarle a la UNdeC si las carreras a distancia tienen un ingreso virtual, y si hay otra instancia además de la de septiembre y octubre.
-- [ ] Preinscripción: **hecha** (lo contó la persona el 2026-12-11). Falta saber **en qué carreras**, **cuándo** (¿antes de que se llenaran los cupos?) y si se completó el **paso 2**: mandar la documentación digital a docdigital@undec.edu.ar.
-- [ ] ¿Hiciste el ingreso virtual de septiembre y octubre de 2026? ¿Lo aprobaste?
-- [ ] Confirmar si la "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos.
+- [ ] **Te toca el ingreso de febrero (1 al 26/2) y no podés viajar a Chilecito.** Hay que confirmar con la UNdeC si para las carreras a distancia se hace por el campus. Mientras tanto, revisá si en el campus ya aparece un aula del curso de ingreso 2027.
+- [ ] Ojo: el ingreso de febrero de la UNdeC **se superpone** con el de la LAyGD (10/2 al 15/3). Cuando se confirme la modalidad, hay que ajustar el plan de Night.
+- [x] Preinscripción (paso 1): hecha el 4/9/2026, fecha aproximada, en Ciencia de Datos y en Desarrollo Web. Ya tenés acceso al campus.
+- [ ] **Paso 2:** confirmar si mandaste la documentación digital a docdigital@undec.edu.ar. Si no, mandarla.
+- [x] Ingreso virtual de septiembre y octubre de 2026: no lo hiciste.
+- [x] La "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos (confirmado el 2026-12-11).
 - [ ] Preguntar si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos.
 - [ ] Si te confirman el lugar: hacer los apuntes de Matemática, Lógica y Vida Universitaria, y sumarlos al plan con la fecha que den.
 - [ ] ¿Vas a hacer las dos tecnicaturas o una sola?

@@ -5,7 +5,7 @@
   - LAyGD: el [plan de estudios](../LAyGD/carrera/plan-de-estudios.md) y los programas 2025.
   - UNdeC: las ordenanzas de los dos planes, resumidas en la [guía de la UNdeC](../UNdeC/ingreso/guia-del-ingreso.md).
 - **Fecha:** 2026-12-11
-- **Ojo:** que la tecnicatura de datos de la UNdeC sea la de **Ciencia de Datos** está **por confirmar**. Vos la llamaste "tecnicatura en análisis y bases de datos".
+- La tecnicatura de datos de la UNdeC es la de **Ciencia de Datos**: lo confirmaste el 2026-12-11 (antes la llamabas "tecnicatura en análisis y bases de datos").
 
 ## Las tres carreras, en una frase
 
@@ -58,4 +58,4 @@ Por los contenidos, estas materias cubren temas muy parecidos:
 | LAyGD | 21 h (7 + 7 + 7) | 19 h (7 + 6 + 6) |
 | Cada tecnicatura de la UNdeC | 22 a 24 h | 22 a 24 h |
 
-La LAyGD más una tecnicatura suman **unas 45 horas por semana**, sin contar el estudio por tu cuenta. Las tres juntas pasan de 65. Primero hay que ver si tenés lugar en la UNdeC (los cupos 2027 están completos). Cuando lo sepas, conviene elegir con estos números a la vista.
+La LAyGD más una tecnicatura suman **unas 45 horas por semana**, sin contar el estudio por tu cuenta. Las tres juntas pasan de 65. Te preinscribiste en las dos tecnicaturas y en la licenciatura: antes de marzo conviene elegir con estos números a la vista.
