@@ -4,5 +4,6 @@ Bitácora de lo que fue llegando y lo que se hizo con eso. Lo más nuevo va arri
 
 | Fecha | Qué llegó | Qué se hizo |
 |---|---|---|
+| 2026-12-11 | Pregunta de la persona: ¿dónde dice que el curso es presencial en febrero? | Se volvió a revisar la página oficial. Dice las dos fechas, pero no qué modalidad le toca a cada carrera. Se corrigió la ficha: esa parte quedó marcada por confirmar |
 | 2026-12-11 | Páginas oficiales de la UNdeC (curso de ingreso, preinscripción, las dos tecnicaturas, oferta académica), los dos planes de estudio en PDF y la carpeta de cuadernillos de la Escuela de Ingeniería | Se confirmaron las fechas del ingreso y el texto oficial de cupos completos. Se cargaron los planes de estudio en cada tecnicatura. Se leyeron los cuadernillos de Matemática y Lógica, y su temario quedó en `ingreso/material/` (solo links y resumen propio). Falta leer el de Vida Universitaria |
 | 2026-12-11 | Búsqueda web sobre el ingreso 2027 | Se creó la carpeta y se cargaron en la ficha los datos encontrados, marcados por confirmar. Se detectó la alerta de cupos |

@@ -34,7 +34,9 @@ Fuente: [Curso de ingreso, UNdeC](https://www.undec.edu.ar/curso-de-ingreso/), l
 | Qué se cursa | Dos espacios. Un **módulo disciplinar específico** de la carrera: mínimo 6 h por semana, 36 h en total. Y el módulo **Introducción a la Vida Universitaria**: 4 h por semana, 24 h en total |
 | Cómo se aprueba | Con un **trabajo integrador** de conocimientos básicos de la carrera y de Vida Universitaria |
 
-**Pregunta abierta:** tus dos tecnicaturas son a distancia, y el ingreso virtual ya fue en septiembre y octubre. ¿Lo hiciste? ¿O el ingreso de febrero que tenés que rendir es de otra carrera o de otra universidad?
+**Lo que la página NO dice:** qué modalidad le toca a cada carrera. Solo da las dos fechas y aclara que la presencial se cursa "en días, horarios y espacios que se establezcan para cada carrera". Que las carreras a distancia hayan usado la modalidad virtual es una **suposición nuestra, por confirmar**. La forma segura de saberlo es preguntar a infoingreso@undec.edu.ar.
+
+**Pregunta abierta:** ¿hiciste el ingreso virtual de septiembre y octubre? ¿El ingreso de febrero que tenés que rendir es este o es de otra universidad?
 
 ## Cuadernillos del ingreso (Escuela de Ingeniería)
 
@@ -44,7 +46,7 @@ Son públicos y están en una [carpeta de Google Drive de la UNdeC](https://driv
 - **Lógica** (26 páginas): en realidad es resolución de problemas. Trae pensamiento computacional, sucesiones, razonamiento abstracto, ecuaciones, problemas de edades, sistemas de dos ecuaciones y acertijos.
 - **Introducción a la Vida Universitaria 2027**: todavía no lo leí.
 
-No encontré cuadernillo propio para Ciencia de Datos ni para Desarrollo Web a distancia. Esas carreras usaban el campus virtual en el ingreso de septiembre.
+No encontré cuadernillo propio para Ciencia de Datos ni para Desarrollo Web a distancia. Puede que su material esté solo en el campus virtual, pero eso está **por confirmar**.
 
 ## Preinscripción (confirmado)
 

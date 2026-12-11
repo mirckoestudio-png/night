@@ -68,7 +68,7 @@ El tablero completo está en `estudios/README.md`.
 
 - **2026-12-11:** se creó la estructura de `estudios/`. Night v0 está publicada y el plan de la semana 1 (lógica, conjuntos y Excel) empezó hoy.
 - **2026-12-11:** se confirmaron en la web oficial los datos de la UNdeC:
-  - el ingreso: virtual del 28/9 al 30/10/2026 (ya pasó) y presencial del 1 al 26/2/2027;
+  - el ingreso: virtual del 28/9 al 30/10/2026 (ya pasó) y presencial del 1 al 26/2/2027. La página no dice qué modalidad le toca a cada carrera: que las carreras a distancia vayan a la virtual es una suposición, por confirmar;
   - los dos planes de estudio;
   - el aviso de cupos completos;
   - los cuadernillos: se leyeron Matemática y Lógica, y el temario está en `estudios/UNdeC/ingreso/material/`.
