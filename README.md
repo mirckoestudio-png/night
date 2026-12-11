@@ -24,6 +24,8 @@ Todo lo que registrás se guarda en tu cuenta de Claude, en un espacio privado. 
 | `app/app.js` | Las pantallas y los botones |
 | `docs/plan-2027.md` | La estrategia completa para convertirte en especialista en bases de datos |
 | `docs/diario/` | Un resumen por semana de lo que construimos y aprendiste |
+| `estudios/` | El material de cada carrera e ingreso: LAyGD, UNdeC y temas comunes ([tablero](estudios/README.md)) |
+| `CLAUDE.md` | La memoria de trabajo: Claude la lee al empezar cada sesión |
 
 ## Para leer primero
 
