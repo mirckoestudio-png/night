@@ -321,3 +321,223 @@ const COMPARAR = {
   ],
   notaHoras: 'Por semana y sin contar tu estudio por tu cuenta. Las tres juntas pasan de 65 h: conviene decidirlo antes de marzo.',
 };
+
+// ------------------------------------------------------------
+// DOCUMENTOS: acceso directo a todo lo que hay en los sitios de
+// cada carrera (revisado el 2026-12-11).
+// - fuente: 'oficial' (de la universidad), 'estudiantes' (del sitio de
+//   estudiantes de la LAyGD, que NO es oficial) o 'tuyo' (tus apuntes).
+// - tipo: pdf, video, carpeta, pagina, doc, presentacion.
+// - Un documento puede tener su propia fuente, distinta de la del grupo.
+// Los libros con derechos de autor que hay en esas carpetas
+// (Stewart, Sullivan, Spiegel, Anton, Aguilar, etc.) no se listan a propósito.
+// ------------------------------------------------------------
+const archivo = id => 'https://drive.google.com/file/d/' + id + '/view';
+const carpeta = id => 'https://drive.google.com/drive/folders/' + id;
+const OFICIAL_LAYGD = 'https://sites.google.com/view/laygd/';
+const ESTUDIANTES = 'https://sites.google.com/view/laygd-unsl-2026/';
+const sitio = nombre => 'https://sites.google.com/view/' + nombre + '/p%C3%A1gina-principal';
+
+const FUENTES = {
+  oficial: 'Oficial',
+  estudiantes: 'Sitio de estudiantes (no oficial)',
+  tuyo: 'Tus apuntes',
+};
+const TIPOS = {
+  pdf: 'PDF', video: 'Video', carpeta: 'Carpeta', pagina: 'Página',
+  doc: 'Documento', presentacion: 'Presentación',
+};
+
+const DOCUMENTOS = {
+  laygd: [
+    { grupo: 'Para empezar: lo más útil para el ingreso', fuente: 'estudiantes', items: [
+      { texto: 'Libro de Matemática del ingreso 2027', url: archivo('1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ'), tipo: 'pdf', fuente: 'oficial', nota: 'Es el que tenés que estudiar. Lo publica la carrera.' },
+      { texto: 'Herramientas del entorno virtual 2027', url: archivo('1z4cT8UkN54WIH5XRcU70rk_d93Lu08j9'), tipo: 'pdf', fuente: 'oficial', nota: 'Excel y GeoGebra, que se evalúan en el ingreso.' },
+      { texto: 'Modelo de examen 1', url: archivo('1Nn3ajvQqh0ZpofnU6-ron4Uc9xWeo0Ph'), tipo: 'pdf', nota: 'De un ingreso anterior (2024).' },
+      { texto: 'Modelo de examen 2', url: archivo('12WFiMXyxfLkjFi7sg3xVXN7hDpeyIxS9'), tipo: 'pdf', nota: 'De un ingreso anterior (2024).' },
+      { texto: 'Problema a desarrollar de la Unidad 1, resuelto', url: archivo('1-UUDa2DkHOY1Seao1p-LFAphuTB_Ttn2'), tipo: 'pdf', nota: 'El tipo de problema con datos y pronóstico que toman.' },
+      { texto: 'Preguntas frecuentes del ingreso', url: archivo('1edDpSGCI9vHIy9WGpNetLTMOnp6mlzgC'), tipo: 'doc' },
+    ] },
+    { grupo: 'Ingreso: exámenes de años anteriores', fuente: 'estudiantes', items: [
+      { texto: 'Carpeta con los exámenes de 2025', url: carpeta('1ObINFY0Pi5vWkHoCSYWtBK6CxRvbqCvs'), tipo: 'carpeta' },
+      { texto: 'Carpeta con los exámenes de 2024', url: carpeta('1S_H5fyDeNW0LSfva1DW5eZo5R20amPYQ'), tipo: 'carpeta' },
+      { texto: 'Resolución del TPE 2 (2025)', url: archivo('1Ueg0K-i8fAehwuhcswB1ZjJsFlPKn9jH'), tipo: 'pdf', nota: 'TPE: trabajo práctico evaluativo.' },
+      { texto: 'TPE de las dos unidades, resuelto (2024)', url: archivo('1WH4bneOGdoTedxLanPagchVxu6tyrNh7'), tipo: 'pdf' },
+      { texto: 'Examen 1 de la Unidad 2, turno 18 h (2024)', url: archivo('1b1uyNN1AvSHLzQzgUAzNMwmD8uohrNrR'), tipo: 'pdf' },
+      { texto: 'Examen 1 de la Unidad 2, turno 20 h, resuelto (2024)', url: archivo('1CahzrJC535OYjEbPswRds49VG6ls81oU'), tipo: 'pdf' },
+      { texto: 'Examen 2 de la Unidad 2, turno 18 h, resuelto (2024)', url: archivo('1_KqrkzD1OX0upgFCWz6qy8HeOrxH6-GE'), tipo: 'pdf' },
+      { texto: 'Evaluación de la Unidad 2 (2024)', url: archivo('1DYAEge0gQFpVfvmgbZP11WzW6JLfEC1k'), tipo: 'pdf' },
+      { texto: 'Trabajo práctico de la Unidad 2', url: archivo('1hi9Fhj53Pg-zwbmKEUX7VhoySseK3I2D'), tipo: 'pdf' },
+      { texto: 'Tarea autoevaluativa de la Unidad 1', url: sitio('tarea-autoevaluativa-unidad'), tipo: 'pagina', nota: 'Las preguntas del cuestionario, en capturas.' },
+      { texto: 'Tarea autoevaluativa de la Unidad 2', url: sitio('tareaautoevaluativaunidad2'), tipo: 'pagina' },
+      { texto: 'Carpeta de prácticas y autoevaluaciones', url: carpeta('1voLKhUETyO7ZJ5daYcg2rHS_L74FQmBT'), tipo: 'carpeta' },
+    ] },
+    { grupo: 'Ingreso: guías y repaso', fuente: 'estudiantes', items: [
+      { texto: 'Guía de Matemática para ingresantes (edición 2023)', url: archivo('1vzDZBAp9FkkGyycvL4Qh0_4McF-Xez0v'), tipo: 'pdf', nota: 'El libro oficial de un año anterior.' },
+      { texto: 'Guía de Matemática, versión alternativa', url: archivo('1vkIRW6DWudK12GmUibREHTuWYF6Ff3no'), tipo: 'pdf', nota: 'La armaron estudiantes: más explicada.' },
+      { texto: 'Libro de Matemática para ingresantes (edición más vieja)', url: archivo('1eiT3nWpihzod8ChaCnPZVTKi2hu5WNav'), tipo: 'pdf' },
+      { texto: 'Guía de Matemática, en página web', url: sitio('guia-de-matematica'), tipo: 'pagina' },
+      { texto: 'Apunte de funciones (agosto 2024)', url: archivo('1o_TWATAOcMsE8CNJN9dhlWJbCWnK4je4'), tipo: 'pdf' },
+      { texto: 'Carpeta de repaso (con ejercicios de matemática)', url: carpeta('1AEfaetofGoeUWwzz4-jsuhG06lhjdbxK'), tipo: 'carpeta' },
+    ] },
+    { grupo: 'Ingreso: clases grabadas y videos', fuente: 'estudiantes', items: [
+      { texto: 'Carpeta con las clases del ingreso de febrero de 2026', url: carpeta('1AkU0M_X9ZguJtG5YnUqdXzcKXw5xE_F_'), tipo: 'carpeta' },
+      { texto: 'Clase 2 (20/2/2026)', url: archivo('1geRnZusgpPctpWwIZC_eAqGGTvSp4k6t'), tipo: 'video' },
+      { texto: 'Clase 2, aulas 18 y 19', url: archivo('1YlcoIwJO1YZR7LywDTPsVo3VHALVHZEw'), tipo: 'video' },
+      { texto: 'Clase 3 (26/2/2026)', url: archivo('1Pn_RlU5Zj848t9jl2kkWBTTjXqzBe8lX'), tipo: 'video' },
+      { texto: 'Clase 4, aula 10', url: archivo('13357BoQ4jDa2R7IiDtLeM0AZo7qTJFR9'), tipo: 'video' },
+      { texto: 'Video resumen: modelos funcionales', url: archivo('12Icbjuypou6LMpIJseHBF6YAW1TvyGHz'), tipo: 'video' },
+      { texto: 'Video resumen: ecuaciones', url: archivo('170ezRBVDOtaZDqYMYfy861KgvXa6OImc'), tipo: 'video' },
+      { texto: 'Presentación de Apoyo en Matemática y Herramientas del Entorno Virtual', url: 'https://www.youtube.com/live/w4O641xrjY4', tipo: 'video', nota: 'En YouTube.' },
+      { texto: 'Testimonio de alguien que hizo el ingreso', url: archivo('1tUaKPTCkbEhXmOrvh7Lt1O5eLpP4G4wi'), tipo: 'video' },
+    ] },
+    { grupo: '¿Qué es la ciencia de datos? Charlas', fuente: 'estudiantes', items: [
+      { texto: 'Carpeta "¿Qué es la Ciencia de Datos?" (7 partes)', url: carpeta('1FsxSuJdRxECRovieHj84qo7ANwets0H_'), tipo: 'carpeta' },
+      { texto: 'Carpeta "Ciencia de Datos" (3 partes)', url: carpeta('1sI2Nl0z8YKAkxo8ZOalNSusckrC5cE-X'), tipo: 'carpeta' },
+      { texto: 'Curso de ciencia de datos para principiantes', url: 'https://www.youtube.com/watch?v=UWKQca26LLo', tipo: 'video', nota: 'En YouTube, no es de la UNSL.' },
+      { texto: 'Centro de Informática Educativa de la UNSL', url: 'https://youtu.be/irdkvs9J1JQ', tipo: 'video', nota: 'En YouTube.' },
+    ] },
+    { grupo: 'Plan de estudios y programas de las materias', fuente: 'estudiantes', items: [
+      { texto: 'Plan de estudios con correlativas', url: archivo('1cECuXC-txVjKj7iX39xUo3VFbkRG6p5Q'), tipo: 'pdf', nota: 'Qué materia necesitás para cursar o rendir otra.' },
+      { texto: '1.er año · Ciencia, Tecnología y Sociedad', url: archivo('1cBZn9llKerNY7Q9AaiXxBgRE1BThxb5Y'), tipo: 'pdf' },
+      { texto: '1.er año · Introducción al Álgebra', url: archivo('1NnuBjk943ZmX_7TFT4zcUjhw9wvv3dlH'), tipo: 'pdf' },
+      { texto: '1.er año · Cálculo I', url: archivo('1w2N6dFXUDZnELTl8w-_WID61qKpKB_Qi'), tipo: 'pdf' },
+      { texto: '1.er año · Álgebra Matricial', url: archivo('1LiZsUlF_WIENchXrZJ5xVPtGDPcKagNQ'), tipo: 'pdf' },
+      { texto: '1.er año · Elementos de Programación', url: archivo('15f6qAGRXG4QsZDf3r0r5cIEfiUmUCa7l'), tipo: 'pdf' },
+      { texto: '1.er año · Introducción al Análisis y Gestión de Datos', url: archivo('1JB44VuYU21kYHg7J03emAMkCDAOiM0_2'), tipo: 'pdf' },
+      { texto: '2.º año · Laboratorio de Datos (SQL)', url: archivo('1Fv61hJUJlqtercLbRQHmCQEEIkZZI5Cn'), tipo: 'pdf' },
+      { texto: '2.º año · Probabilidad Aplicada', url: archivo('1qVUvneiuHDEnC4eSYWNerZRLiZe1v7id'), tipo: 'pdf' },
+      { texto: '2.º año · Modelos Paramétricos', url: archivo('1iZpTfGYKAjL8ia0LcSSJ8wvjmaLJXm8S'), tipo: 'pdf' },
+      { texto: '2.º año · Inglés', url: archivo('1caYa36ATD50eXR4GCxs6fOCPIjszU71y'), tipo: 'pdf' },
+      { texto: '2.º año · Técnicas de Muestreo', url: archivo('1UWA4a4YUqx2DxanTaqeYzAsF-INZyW4z'), tipo: 'pdf' },
+      { texto: '2.º año · Modelos no Paramétricos', url: archivo('1tNku-yEKkLboDDsF83AAMoQ_69IlJRMk'), tipo: 'pdf' },
+      { texto: '2.º año · Cálculo II', url: archivo('1GivwS5AtfyFWnfb_wCAMpbMkWN5p9CGb'), tipo: 'pdf' },
+      { texto: '2.º año · Taller Integrador I', url: archivo('1yY-fxG8Ne_2ItI_7l5c_PMX0iqYouqsB'), tipo: 'pdf' },
+      { texto: '3.er año · Análisis de Datos I', url: archivo('1JyjIHiMKQW_-1HgWKAGoH69WiqwV_oQM'), tipo: 'pdf' },
+      { texto: '3.er año · Estimación Bayesiana', url: archivo('1DFQmiO8OFwRwcqPrx1mNxlUdeGXij6pj'), tipo: 'pdf' },
+      { texto: '3.er año · Datos Categóricos', url: archivo('1PtGc-mYNVNoo7X3AkOSfx0u6CoJl9-8m'), tipo: 'pdf' },
+      { texto: '3.er año · Análisis de Datos II', url: archivo('1YaEWVlEe6dXzXTh4WZMkAXmHfno0Ksb7'), tipo: 'pdf' },
+      { texto: '3.er año · Modelos y Simulación', url: archivo('1syDDVpg_EAPUFfMRHgpJg-NoZgEFZgbd'), tipo: 'pdf' },
+      { texto: '3.er año · Taller Integrador II', url: archivo('1TITegzQASgPO-asSyRyCh7Kv9nTtYgaY'), tipo: 'pdf' },
+    ] },
+    { grupo: '1.er año 2026 · Introducción al Álgebra', fuente: 'estudiantes', items: [
+      { texto: 'Página de la materia', url: sitio('introduccion-al-algebra-2026'), tipo: 'pagina' },
+      { texto: 'Unidad 1: Lógica y razonamiento deductivo (teoría)', url: archivo('1JXuXvYoFpgkmEwe01oTBTPflXfU7SvgU'), tipo: 'pdf', nota: 'Es lo que estudiás en la semana 1 de tu plan.' },
+      { texto: 'Unidad 1: guía de actividades prácticas', url: archivo('1C_jOGOjxOjoCzif13WBwNznarhNHr0gU'), tipo: 'pdf' },
+      { texto: 'Unidad 2: Relaciones y combinatoria (teoría)', url: archivo('1ODXx_uV9owER4popXUYMXpdLhcXW9_V7'), tipo: 'pdf' },
+      { texto: 'Unidad 2: guía de actividades prácticas', url: archivo('1pROUpuEgSNOl67iKHIS6sIQEQF4uCjX3'), tipo: 'pdf' },
+      { texto: 'Unidad 3: Vectores, rectas y planos (teoría, 1.ª parte)', url: archivo('13-m4a7XKLWZHXUVQcapbr_BSpTnpiGKW'), tipo: 'pdf' },
+      { texto: 'Unidad 3: guía de actividades prácticas, 1.ª parte', url: archivo('163avWim_oh6V0ECCRB9xIgZ5uj_eFe8h'), tipo: 'pdf' },
+      { texto: 'Unidad 3: Vectores, rectas y planos (teoría, 2.ª parte)', url: archivo('18p3bgj92xzFv-eQlJh1WozN1c-CEyQ0A'), tipo: 'pdf' },
+      { texto: 'Unidad 3: guía de actividades prácticas, 2.ª parte', url: archivo('1nhplyipPe3ebZlQSapdekp9h3tN2t58f'), tipo: 'pdf' },
+      { texto: 'Unidad 4: Sistemas de ecuaciones lineales (teoría)', url: archivo('1NBQiaHXk4mnae9kfuiogCvjUgTF5jMYl'), tipo: 'pdf' },
+      { texto: 'Unidad 4: guía de actividades prácticas', url: archivo('1gi65SUUQ4X02gHj3NjphBuMyrT-fIT70'), tipo: 'pdf' },
+    ] },
+    { grupo: '1.er año 2026 · Cálculo I', fuente: 'estudiantes', items: [
+      { texto: 'Página de la materia', url: sitio('calculo--1'), tipo: 'pagina' },
+      { texto: 'Unidad 1: Funciones logísticas', url: archivo('1TW_Zx7n-lp1pbvLIICROj9mfoCR3kYu3'), tipo: 'pdf' },
+      { texto: 'Unidad 1: problemas', url: archivo('1oewsmQ7RdgWq6h6vva8rExCWEvPiIboL'), tipo: 'pdf' },
+      { texto: 'Unidad 2: Límite y continuidad', url: archivo('1w-0oNl60y2jOa9c20ver9oU04ILuRt3m'), tipo: 'pdf' },
+      { texto: 'Unidad 2: práctico resuelto', url: archivo('1f8cl3qguM0a8F1DiApiekhB8O95ecYHG'), tipo: 'pdf' },
+      { texto: 'Unidad 3: Derivada, definición y reglas', url: archivo('1RcZ7484TYYZQvbj6yigDN1adz6UAVEn2'), tipo: 'pdf' },
+      { texto: 'Unidad 3: Derivada y sus aplicaciones', url: archivo('1ZDHtrIWdKL5aLQcdj9dUKsnQBkZEYO3n'), tipo: 'pdf' },
+      { texto: 'Unidad 4: Integrales', url: archivo('1sWDA2uHyJv-tgnGhyxOm1xhvU159qvQU'), tipo: 'pdf' },
+      { texto: 'Unidad 4: práctico resuelto', url: archivo('13JS6N7zTAz-qbXQxq-dkoyl3qEKWBpoT'), tipo: 'pdf' },
+      { texto: 'Video: Cálculo para analistas de datos', url: archivo('1aV_SoV2ojsMJFgLT1VWLdjWFPXmhDIo2'), tipo: 'video' },
+      { texto: 'Video: Cálculo, el lenguaje del cambio', url: archivo('1WdwTJFl2ei3vsRlov4bnzZSdOBG1SHjG'), tipo: 'video' },
+      { texto: 'Clase grabada del 21/4', url: archivo('1nnXU3BuSlpbVaQA7BM3CmWMjqYtmSf0u'), tipo: 'video' },
+      { texto: 'Clase grabada del 28/4', url: archivo('1KxZ-FLQQXyVUzLWqRZ0XZ6IKwh8YXN3r'), tipo: 'video' },
+      { texto: 'Clase grabada del 5/5', url: archivo('1y_sfJh_8lPSELokbq7dNVWEFu7d-47EE'), tipo: 'video' },
+    ] },
+    { grupo: '1.er año 2026 · Ciencia, Tecnología y Sociedad', fuente: 'estudiantes', items: [
+      { texto: 'Página de la materia', url: sitio('ciencia-tec-y-sociedad-2026'), tipo: 'pagina' },
+      { texto: 'Presentación y Unidad 1, parte 1', url: archivo('18XsRZwzP7PjFzP0DEdDOmqvmc7dMy6gF'), tipo: 'video' },
+      { texto: 'Unidad 2: Paradigmas en la investigación científica', url: archivo('1kl4HB1SE93sqHq0s2w-1GedUWdkJNFze'), tipo: 'pdf' },
+      { texto: 'Unidad 2: síntesis', url: archivo('1gjP6fqARQBOFybg9O3VvRUjzuDj4mTNc'), tipo: 'pdf' },
+      { texto: 'Unidad 3: La revolución tecnocientífica', url: archivo('1bRtGFCJ2Y9dkUEwI3anO8we5pTgKDnMA'), tipo: 'pdf' },
+      { texto: 'Unidad 3: síntesis, 1.ª parte', url: 'https://docs.google.com/presentation/d/1aVThHTzkzSUg8HzOui-RAmQ5AUOIqIYQ/edit', tipo: 'presentacion' },
+    ] },
+    { grupo: 'Años anteriores (2024 y 2025): carpetas por materia', fuente: 'estudiantes', nota: 'Material de cursadas anteriores, ordenado por unidad y con exámenes. Las carpetas "Bibliografía" tienen libros: buscalos en la biblioteca de la UNSL.', items: [
+      { texto: 'Carpeta general de años anteriores', url: carpeta('1A2lxG9l1GE5TnwEjfrSciKPpNtAU7y_S'), tipo: 'carpeta' },
+      { texto: '1.er año · Introducción al Álgebra', url: carpeta('1jTjXeUZnrPP4OxhXiM1_6zXzb18ppDpB'), tipo: 'carpeta' },
+      { texto: '1.er año · Cálculo I', url: carpeta('1NzNQQReapRUJE09kIIxH_Xil_StCAhLp'), tipo: 'carpeta' },
+      { texto: '1.er año · Ciencia, Tecnología y Sociedad', url: carpeta('1alZJcdw4ZuK7Om5r9OqS41Gox6OKkPbJ'), tipo: 'carpeta' },
+      { texto: '1.er año · Álgebra Matricial', url: carpeta('1nZR9M5urAE91XNWgS5ZlTmgELIRADqSx'), tipo: 'carpeta' },
+      { texto: '1.er año · Elementos de Programación', url: carpeta('15-PYh-8x6fgxjZGshrgzoRFFC0HE8LSj'), tipo: 'carpeta' },
+      { texto: '1.er año · Introducción al Análisis y Gestión de Datos', url: carpeta('1FKx6xga9onxxv1E7jkH7c1zOQxDtGjPz'), tipo: 'carpeta' },
+      { texto: '2.º año · Laboratorio de Datos', url: carpeta('1JVB7St0XIOhdrFTP2cVNho6R9TItVsfe'), tipo: 'carpeta' },
+      { texto: '2.º año · Probabilidad Aplicada', url: carpeta('1BG5X7S_9cfsF7TsvbeS-kt5kzKKub8wU'), tipo: 'carpeta' },
+      { texto: '2.º año · Examen final de Probabilidad Aplicada (agosto 2025)', url: archivo('16vyX057eC4Fj5tLtiI8137ukfDPxUaCx'), tipo: 'pdf' },
+      { texto: '2.º año · Modelos Paramétricos', url: carpeta('18Ng9EGMG4UffhC7O1mpn40w_CPEbErRf'), tipo: 'carpeta' },
+      { texto: '2.º año · Inglés', url: carpeta('1ZDpopQ19fvmKau-6fqDV69E7EjWCSdp3'), tipo: 'carpeta' },
+      { texto: '2.º año · Técnicas de Muestreo', url: carpeta('1VLe6ZFMy4Gn5VBHsH4pCCCAdwEa7ZHmg'), tipo: 'carpeta' },
+      { texto: '2.º año · Modelos no Paramétricos', url: carpeta('16EAMCJVIhC3oVw7APo7tetgK9815fcLV'), tipo: 'carpeta' },
+      { texto: '2.º año · Cálculo II', url: carpeta('13EKvJmeNnev4plIp4uKnWtFkkU_f63Vq'), tipo: 'carpeta' },
+      { texto: '2.º año · Taller Integrador I', url: carpeta('1kH7oU_VDokRj1P90a33fsir-tqTySnDD'), tipo: 'carpeta' },
+      { texto: '3.er año · Clase de Análisis de Datos II y Taller Integrador II', url: 'https://www.youtube.com/live/ECwN9_HmIF0', tipo: 'video', nota: 'En YouTube.' },
+    ] },
+    { grupo: 'Sitio oficial de la carrera: cada sección', fuente: 'oficial', items: [
+      { texto: 'Inicio', url: OFICIAL_LAYGD + 'inicio', tipo: 'pagina' },
+      { texto: 'La carrera', url: OFICIAL_LAYGD + 'carrera', tipo: 'pagina' },
+      { texto: 'Inscripciones', url: OFICIAL_LAYGD + 'inscripciones', tipo: 'pagina' },
+      { texto: 'Curso de ingreso', url: OFICIAL_LAYGD + 'curso-de-ingreso', tipo: 'pagina' },
+      { texto: 'Documentación de ingreso', url: OFICIAL_LAYGD + 'documentaci%C3%B3n-de-ingreso', tipo: 'pagina', nota: 'Qué papeles hay que presentar en abril.' },
+      { texto: 'Campus virtual', url: OFICIAL_LAYGD + 'campus-virtual', tipo: 'pagina' },
+      { texto: 'Primer año (ingresantes)', url: OFICIAL_LAYGD + 'primer-a%C3%B1o-ingresantes', tipo: 'pagina' },
+      { texto: '1.er cuatrimestre: grilla de materias y correlatividades', url: OFICIAL_LAYGD + '1-cuatrimestre', tipo: 'pagina' },
+      { texto: '2.º cuatrimestre', url: OFICIAL_LAYGD + '2-cuatrimestre', tipo: 'pagina' },
+      { texto: 'Exámenes finales', url: OFICIAL_LAYGD + 'ex%C3%A1menes-finales', tipo: 'pagina' },
+      { texto: 'Equivalencias', url: OFICIAL_LAYGD + 'equivalencias', tipo: 'pagina' },
+      { texto: 'Formulario de equivalencias (2025)', url: archivo('1nPD_v9iqeRUvp_-T6s2wQ8eM101xguWg'), tipo: 'doc', nota: 'Solo si aprobaste materias en otra carrera.' },
+      { texto: 'Certificados', url: OFICIAL_LAYGD + 'certificados', tipo: 'pagina' },
+      { texto: 'Contacto', url: OFICIAL_LAYGD + 'contacto', tipo: 'pagina' },
+    ] },
+    { grupo: 'Sitio de estudiantes: cada sección', fuente: 'estudiantes', nota: 'Parte del texto de este sitio está hecho con IA: tomalo como opinión, no como dato oficial.', items: [
+      { texto: 'Inicio', url: ESTUDIANTES + 'inicio', tipo: 'pagina' },
+      { texto: 'Asuntos académicos', url: ESTUDIANTES + 'asuntos-acad%C3%A9micos', tipo: 'pagina' },
+      { texto: 'Crédito horario', url: ESTUDIANTES + 'asuntos-acad%C3%A9micos/cr%C3%A9dito-horario', tipo: 'pagina' },
+      { texto: 'Cuántas horas de estudio lleva', url: ESTUDIANTES + 'asuntos-acad%C3%A9micos/estimaci%C3%B3n-de-hsestudio', tipo: 'pagina' },
+      { texto: 'La carrera frente a la inteligencia artificial', url: ESTUDIANTES + 'asuntos-acad%C3%A9micos/laygd-vs-ia', tipo: 'pagina' },
+      { texto: 'Lenguajes de programación', url: ESTUDIANTES + 'asuntos-acad%C3%A9micos/lenguajes', tipo: 'pagina' },
+      { texto: 'Consejos de estudio, audios y videos', url: ESTUDIANTES + 'grupo-de-w', tipo: 'pagina' },
+      { texto: 'Primer año', url: sitio('primer-anio-laygd'), tipo: 'pagina' },
+      { texto: 'Segundo año', url: sitio('segundo-anio-laygd'), tipo: 'pagina' },
+      { texto: 'Tercer año', url: sitio('tercer-anio-laygd'), tipo: 'pagina' },
+    ] },
+    { grupo: 'Tus apuntes y prácticas', fuente: 'tuyo', items: [
+      { texto: 'Práctica con el estilo del ingreso (13 preguntas)', url: REPO + 'estudios/LAyGD/ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md', tipo: 'doc' },
+      { texto: 'Qué trae el libro de Matemática 2027', url: REPO + 'estudios/LAyGD/ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md', tipo: 'doc' },
+      { texto: 'Resumen del sitio de estudiantes', url: REPO + 'estudios/LAyGD/ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md', tipo: 'doc' },
+      { texto: 'El plan de estudios, materia por materia', url: REPO + 'estudios/LAyGD/carrera/plan-de-estudios.md', tipo: 'doc' },
+      { texto: 'Comparación de tus tres carreras', url: REPO + 'estudios/comun/mapa-de-materias.md', tipo: 'doc' },
+    ] },
+  ],
+  undec: [
+    { grupo: 'Cuadernillos del curso de ingreso 2027', fuente: 'oficial', items: [
+      { texto: 'Cuadernillo de Matemática', url: archivo('1o7X_kMkdw4lMEDInC9K7J3uf5fWhsVik'), tipo: 'pdf' },
+      { texto: 'Cuadernillo de Lógica', url: archivo('167SxUCRNyFJwFHTAEHCaSY_5nGGnBUKq'), tipo: 'pdf', nota: 'Es resolución de problemas, no lógica proposicional.' },
+      { texto: 'Cuadernillo de Introducción a la Vida Universitaria', url: archivo('1s01hn_huJtbp9SFoTAsQGA0-ZAVtSqdb'), tipo: 'pdf' },
+      { texto: 'Carpeta con los tres cuadernillos', url: carpeta('1DeSAHFztEsDa1X71yIunGYm3patA5pIH'), tipo: 'carpeta' },
+    ] },
+    { grupo: 'Planes de estudio', fuente: 'oficial', items: [
+      { texto: 'Plan de Ciencia de Datos', url: 'https://www.undec.edu.ar/wp-content/uploads/2026/09/PLAN_CS_DATOS.pdf', tipo: 'pdf' },
+      { texto: 'Plan de Desarrollo Web', url: 'https://www.undec.edu.ar/wp-content/uploads/2026/11/PLAN_DESARROLLO-WEB.pdf', tipo: 'pdf' },
+      { texto: 'Ordenanza 014/24: crea Ciencia de Datos', url: 'https://www.undec.edu.ar/wp-content/uploads/2025/06/Ord.-N%C2%B0-014-24-Tec.-en-Ciencia-de-Datos-Nueva-Carrera-2.pdf', tipo: 'pdf' },
+      { texto: 'Ordenanza 013/24: crea Desarrollo Web', url: 'https://www.undec.edu.ar/wp-content/uploads/2025/06/Ord.-N%C2%B0-013-24-Tec.-Univ.-en-Desarrollo-Web-Nueva-Carrera-7.pdf', tipo: 'pdf' },
+    ] },
+    { grupo: 'Páginas de la universidad', fuente: 'oficial', items: [
+      { texto: 'Curso de ingreso', url: 'https://www.undec.edu.ar/curso-de-ingreso/', tipo: 'pagina' },
+      { texto: 'Preinscripciones 2027 (los pasos y la documentación)', url: 'https://www.undec.edu.ar/apertura-del-periodo-de-preinscripciones-para-el-ciclo-lectivo-2027/', tipo: 'pagina' },
+      { texto: 'Tecnicatura en Ciencia de Datos', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/', tipo: 'pagina' },
+      { texto: 'Tecnicatura en Desarrollo Web', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/', tipo: 'pagina' },
+      { texto: 'Todas las carreras', url: 'https://www.undec.edu.ar/oferta-academica/', tipo: 'pagina' },
+    ] },
+    { grupo: 'Tus apuntes', fuente: 'tuyo', items: [
+      { texto: 'El curso de ingreso, explicado', url: REPO + 'estudios/UNdeC/ingreso/guia-del-ingreso.md', tipo: 'doc' },
+      { texto: 'Temario de los cuadernillos', url: REPO + 'estudios/UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md', tipo: 'doc' },
+      { texto: 'Ciencia de Datos, materia por materia', url: REPO + 'estudios/UNdeC/tec-ciencia-de-datos/README.md', tipo: 'doc' },
+      { texto: 'Desarrollo Web, materia por materia', url: REPO + 'estudios/UNdeC/tec-desarrollo-web/README.md', tipo: 'doc' },
+      { texto: 'Comparación de tus tres carreras', url: REPO + 'estudios/comun/mapa-de-materias.md', tipo: 'doc' },
+    ] },
+  ],
+};

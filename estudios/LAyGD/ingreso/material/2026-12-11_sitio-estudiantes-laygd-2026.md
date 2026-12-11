@@ -3,7 +3,7 @@
 - **Carrera:** LAyGD, Universidad Nacional de San Luis (UNSL).
 - **Fuente:** <https://sites.google.com/view/laygd-unsl-2026/inicio>. Lo pasó la persona el 2026-12-11. Claude leyó el sitio, sus sub-sitios y las carpetas de Drive enlazadas.
 - **Fecha:** 2026-12-11
-- **Estado:** pendiente
+- **Estado:** pendiente. Segunda revisión completa el 2026-12-11: todo quedó listado en Night → Carreras → Documentos
 
 > ⚠️ **No es un sitio oficial de la UNSL.** Lo armó el grupo de estudio de ingresantes y recursantes 2026, que se organiza por WhatsApp. Sirve mucho como material de apoyo, pero:
 > - parte del texto está escrito con inteligencia artificial y puede tener errores;
@@ -34,6 +34,40 @@
 - **El grupo de WhatsApp.** El link está en la página de inicio del sitio. Si querés entrar, lo buscás ahí. No lo guardo porque este repositorio es público.
 - **Los libros de texto completos** (Stewart, Sullivan, Spiegel y otros) que subieron estudiantes a la carpeta "Material para Ingresantes". Tienen derechos de autor. Los podés buscar en la biblioteca de la UNSL o en la de tu ciudad.
 - **Nombres y mails** de docentes y estudiantes.
+- Las carpetas **"Bibliografía"** de cada materia y la carpeta **"CONAMAT"**: también son libros completos (Anton, Aguilar y otros).
+
+## Todo lo que hay: segunda revisión (2026-12-11)
+
+La persona preguntó si se habían abierto todos los archivos o solo se había mirado el sitio "de afuera". En la primera pasada se leyó lo principal. En esta se recorrieron **todas las páginas, los 5 sub-sitios y cada carpeta de Drive**.
+
+**La lista completa, con links y un buscador, está en Night → Carreras → LAyGD → Documentos** (135 documentos en 13 grupos). Los datos están en `app/carreras.js`, en la constante `DOCUMENTOS`.
+
+Lo nuevo que apareció en esta revisión:
+
+- **Exámenes del ingreso de años anteriores.** Hay una carpeta de 2024 y otra de 2025, dentro de "Material para Ingresantes → Ingreso → Exámenes". Traen:
+  - modelos de examen 1 y 2;
+  - exámenes de la Unidad 2, algunos resueltos;
+  - el TPE (trabajo práctico evaluativo) de las dos unidades, resuelto;
+  - la resolución del TPE 2 de 2025.
+  **Las resoluciones son de estudiantes, no respuestas oficiales.**
+- Las **preguntas frecuentes del ingreso**, en un documento de Word.
+- El **plan de estudios con correlativas**, en PDF. Coincide con [`plan-de-estudios.md`](../../carrera/plan-de-estudios.md).
+- El **material de cursada 2026 de Introducción al Álgebra**: teoría y guías de práctica de las Unidades 1 a 4. **La Unidad 1, "Lógica y razonamiento deductivo", es el tema de la semana 1 de Night.**
+- El material 2026 de **Cálculo I**: 4 unidades, prácticos resueltos, 2 videos y 3 clases grabadas.
+- El material 2026 de **Ciencia, Tecnología y Sociedad**: Unidades 1 a 3.
+- Las carpetas **"Años anteriores (2024/25)"** de cada materia de 1.º y 2.º año, ordenadas por unidad y con exámenes.
+- Un **examen final de Probabilidad Aplicada** (agosto de 2025).
+- Las charlas **"¿Qué es la Ciencia de Datos?"** (7 partes) y **"Ciencia de Datos"** (3 partes).
+
+Lo que no se pudo abrir o no se abrió:
+
+- **Los videos y los audios no los puedo ver ni escuchar.** De esos solo sé el título.
+- Los PDF de las carpetas por materia (los de 2026 y los de años anteriores) están **listados por su nombre, pero no se leyeron uno por uno**. Sí se leyó el comienzo de la teoría de Lógica (Unidad 1 de Introducción al Álgebra).
+- Algunos sitios de práctica (por ejemplo, "Prueba sobre Contenido") existen solo dentro de Drive y no tienen una dirección pública. Se llega a ellos desde la carpeta de prácticas.
+- El campus virtual (evirtual) y el grupo de WhatsApp quedan afuera: piden usuario o invitación.
+- No se listan dos cosas que no sirven para estudiar:
+  - un formulario del sitio oficial para anotarse en las materias del 2.º cuatrimestre de 2026, que ya venció;
+  - un documento con instrucciones de estilo para una IA.
 
 ## Cómo es el examen del ingreso, según las autoevaluaciones 2026
 
@@ -111,4 +145,4 @@ Esto lo escribieron estudiantes: tomalo como **por confirmar**.
 
 - "Crédito horario", "Estimación de horas de estudio", "LAyGD vs IA" y "Lenguajes": son textos generales escritos con IA. La estimación que hacen da unas 3 horas de estudio por día.
 - "Grupo de WhatsApp": un resumen de consejos del grupo, como técnicas de estudio y libros de precálculo.
-- Sub-sitios de 2.º y 3.er año: links a programas y material. Quedan para más adelante.
+- Sub-sitios de 2.º y 3.er año: links a programas y material. Ya están en Night, en Documentos.

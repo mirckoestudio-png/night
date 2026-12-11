@@ -48,7 +48,7 @@ El tablero completo está en `estudios/README.md`.
 5. **Temas que se repiten.** Si un tema aparece en más de una carrera (matemática, lógica, comprensión de textos, vida universitaria), el apunte va a `estudios/comun/apuntes/` y cada carrera lo enlaza. Lo que se repite se estudia una sola vez.
 6. **Actualizar la ficha** (`README.md`) de la carpeta: índice del material, fechas clave, temas y pendientes.
 7. **Anotar en `registro.md`** de la carpeta qué llegó, cuándo y qué se hizo.
-8. **Actualizar el plan** si cambia una fecha o un tema: `estudios/README.md` y, si corresponde, `app/plan.js`, `app/carreras.js` (fechas, pendientes y materias de la pestaña Carreras) y `docs/plan-2027.md`. Si cambia `app/`, hay que republicar el artifact.
+8. **Actualizar el plan** si cambia una fecha o un tema: `estudios/README.md` y, si corresponde, `app/plan.js`, `app/carreras.js` (fechas, pendientes, materias y documentos de la pestaña Carreras) y `docs/plan-2027.md`. Si llega un link nuevo útil (un PDF, una carpeta, una página), sumalo también a `DOCUMENTOS` en `app/carreras.js`. Si cambia `app/`, hay que republicar el artifact.
 9. **Commit** con mensaje en español y **push** a la rama de trabajo. Lo que no se sube se pierde.
 
 ## Convenciones
@@ -107,6 +107,14 @@ El tablero completo está en `estudios/README.md`.
   - **LAyGD:** formulario guardado en PDF, revisa el mail que puso y terminó el secundario en 2024.
   - **UNdeC:** se preinscribió el 4/9/2026 (aprox.) en **Ciencia de Datos y Desarrollo Web**. Ya tiene acceso al campus. No hizo el ingreso virtual: **le toca el de febrero**. No había hecho el paso 2: lo hace el 2026-12-12.
   - La carpeta `tec-analisis-bases-de-datos/` pasó a llamarse `tec-ciencia-de-datos/`.
+
+- **2026-12-11:** la persona preguntó si se habían abierto todos los archivos del sitio de estudiantes y pidió un acceso fácil a todo.
+  - Se recorrió todo de nuevo: páginas, los 5 sub-sitios y cada carpeta de Drive. Aparecieron los **exámenes del ingreso 2024 y 2025** (modelos, exámenes y TPE resueltos por estudiantes) y el material 2026 de Introducción al Álgebra, Cálculo I y CTS.
+  - **La Unidad 1 de Introducción al Álgebra (Lógica y razonamiento deductivo) tiene teoría y guía de práctica de la cátedra**: sirve para la semana 1.
+  - Night tiene una tarjeta **Documentos** en Carreras, con buscador sin tildes y por varias palabras: 135 documentos de la LAyGD en 13 grupos y 18 de la UNdeC. Los datos están en `DOCUMENTOS`, en `app/carreras.js`.
+  - Cada grupo dice si es oficial o del sitio de estudiantes.
+  - **No se listan** los libros con derechos de autor (carpetas Bibliografía y CONAMAT, Stewart, Sullivan, Spiegel, Anton), el grupo de WhatsApp, ni un prompt con el nombre de una persona.
+  - Los videos no se pueden ver desde acá: solo se sabe su título.
 
 ## Pendientes
 

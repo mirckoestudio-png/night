@@ -110,6 +110,18 @@ Lo que marcás se guarda en una tabla nueva, **`carreras`**, con dos tipos de fi
 
 Pregunta para pensar: si mañana cambiamos el texto de un pendiente en `carreras.js` pero dejamos su id, ¿se pierde lo que ya marcaste? (Respuesta abajo.)
 
+## 8. Documentos, con buscador (2026-12-11)
+
+En Carreras, cada carrera tiene ahora una tarjeta **Documentos**: todos los links de los sitios (exámenes de ingresos anteriores, guías, programas, clases), agrupados y con un buscador.
+
+El buscador hace tres cosas, y las tres existen también en SQL:
+
+1. **No le importan las mayúsculas ni las tildes.** Antes de comparar, pasa todo a minúsculas y le saca las tildes: "LÓGICA" y "logica" quedan iguales. En una base de datos, esa regla se llama **collation** (intercalación): dice cuándo dos textos cuentan como iguales.
+2. **Busca un pedazo del texto**, no el texto entero. Es lo que en SQL hace `LIKE '%examen%'`: el `%` significa "cualquier cosa antes o después".
+3. **Con varias palabras, pide que estén todas.** "calculo video" muestra solo lo que tiene las dos palabras. En SQL sería `WHERE texto LIKE '%calculo%' AND texto LIKE '%video%'`.
+
+Pregunta para pensar: si buscaras con `OR` en vez de `AND`, ¿te aparecerían más documentos o menos? (Respuesta abajo.)
+
 ## Glosario
 
 | Palabra | Qué significa |
@@ -123,6 +135,8 @@ Pregunta para pensar: si mañana cambiamos el texto de un pendiente en `carreras
 | **API** | La forma en que un programa le pide algo a otro |
 
 ---
+
+*Respuesta de la sección 8:* más. Con `OR` alcanza con que aparezca una de las palabras: entrarían todos los de cálculo y todos los videos.
 
 *Respuesta de la sección 7:* no. La fila guarda el id y si está hecha, no el texto. Por eso el id no se cambia nunca y el texto sí.
 

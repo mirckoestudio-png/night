@@ -90,9 +90,11 @@ Teléfono: (0266) 4520300, interno 5131.
 
 ## Índice del material
 
+**Para abrir cualquier documento de los dos sitios (el oficial y el de estudiantes), usá Night → Carreras → LAyGD → Documentos.** Tiene 135 documentos en 13 grupos, con un buscador: exámenes de ingresos anteriores, guías, programas, clases grabadas y el material de 1.er año.
+
 ### Ingreso: material (`ingreso/material/`)
 - [2026-12-11: Cuadernillo de Matemática 2027 y Herramientas del entorno virtual](ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md) (links y temario)
-- [2026-12-11: Sitio de estudiantes "LAyGD (2026)"](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md): autoevaluaciones y clases del ingreso 2026, y programas 2025 de las materias de 1.er año. **No es oficial**
+- [2026-12-11: Sitio de estudiantes "LAyGD (2026)"](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md): autoevaluaciones y clases del ingreso 2026, exámenes de ingresos anteriores, y programas y material de las materias. **No es oficial**
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
 Todavía nada.
@@ -115,3 +117,4 @@ Todavía nada.
 - [ ] Instalar GeoGebra o usarlo en el navegador: el cuadernillo lo usa todo el tiempo.
 - [ ] Conseguir una **webcam** o preparar el celular como cámara: los exámenes son virtuales con cámara, micrófono y pantalla compartida, y varios encuentros piden la cámara prendida.
 - [ ] Cuando llegues a las semanas 5 a 8 de Night, hacer la [práctica con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md) y mirar las autoevaluaciones 2026.
+- [ ] En el simulacro (semana 9 de Night), resolver un **modelo de examen** de ingresos anteriores sin mirar la resolución. Están en Documentos → "Ingreso: exámenes de años anteriores".

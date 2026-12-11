@@ -4,6 +4,7 @@ Bitácora de lo que fue llegando y lo que se hizo con eso. Lo más nuevo va arri
 
 | Fecha | Qué llegó | Qué se hizo |
 |---|---|---|
+| 2026-12-11 | La persona pidió un acceso fácil a todos los documentos | Se agregó la tarjeta **Documentos** en Night (Carreras → UNdeC), con buscador: los tres cuadernillos 2027, los planes, las ordenanzas, las páginas de la universidad y tus apuntes (18 en total) |
 | 2026-12-11 | La persona confirma que no mandó la documentación (paso 2) y la manda el 2026-12-12 | Se releyó la página oficial de preinscripción: la lista de documentos es la misma. Se le pasó la lista y consejos para armar el mail. El formato digital de las fotos y de la copia autenticada sigue por confirmar |
 | 2026-12-11 | La persona contó su situación: se preinscribió el 4/9/2026 (aprox.) en Ciencia de Datos y en Desarrollo Web, le dieron acceso al campus, no hizo el ingreso virtual y tiene que hacer el de febrero | Se confirmó que la tecnicatura de datos es la de Ciencia de Datos y la carpeta pasó a `tec-ciencia-de-datos/`. Falta confirmar el paso 2 (documentación) y si el ingreso de febrero es virtual para las carreras a distancia. Se le explicó el paso 2 |
 | 2026-12-11 | La persona avisa que hizo la preinscripción | Se anotó. Falta saber en qué carreras, en qué fecha, si mandó la documentación (paso 2) y si recibió alguna confirmación, sobre todo por los cupos completos |

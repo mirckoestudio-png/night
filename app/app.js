@@ -608,7 +608,57 @@ function tarjetaMaterias(c) {
   return card;
 }
 
+// Documentos: todos los links de los sitios de la carrera, con un buscador.
+// Busca sin importar tildes ni mayúsculas, y con varias palabras a la vez.
+const sinTildes = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+function itemDocumento(d, g) {
+  const li = el('li', null,
+    el('div', { className: 'm-cab' },
+      el('a', { href: d.url, target: '_blank', rel: 'noopener', textContent: d.texto }),
+      el('span', { className: 'tipo', textContent: TIPOS[d.tipo] || '' })),
+    d.fuente && d.fuente !== g.fuente && el('span', { className: 'tipo otra-fuente', textContent: FUENTES[d.fuente] }),
+    d.nota && el('span', { className: 'nota bloque', textContent: d.nota }));
+  li.dataset.buscar = sinTildes([d.texto, d.nota || '', TIPOS[d.tipo] || '', g.grupo].join(' '));
+  return li;
+}
+function tarjetaDocumentos(docs) {
+  const total = docs.reduce((n, g) => n + g.items.length, 0);
+  const buscar = el('input', { type: 'search', id: 'car-buscar', placeholder: 'Buscar: examen, lógica, programa…', autocomplete: 'off' });
+  buscar.setAttribute('aria-label', 'Buscar un documento');
+  const cuenta = el('p', { className: 'nota', id: 'car-docs-cuenta', textContent: total + ' documentos en ' + docs.length + ' grupos.' });
+  cuenta.setAttribute('aria-live', 'polite');
+  const grupos = docs.map((g, i) => el('details', { className: 'anio', open: i === 0 },
+    el('summary', { textContent: g.grupo + ' · ' + g.items.length }),
+    el('p', { className: 'nota', textContent: FUENTES[g.fuente] + (g.nota ? '. ' + g.nota : '') }),
+    el('ul', { className: 'materias docs' }, ...g.items.map(d => itemDocumento(d, g)))));
+  buscar.oninput = () => {
+    const texto = buscar.value.trim(), palabras = sinTildes(texto).split(/\s+/).filter(Boolean);
+    let vistos = 0;
+    grupos.forEach((d, i) => {
+      let n = 0;
+      for (const li of d.querySelectorAll('li')) {
+        const sirve = palabras.every(p => li.dataset.buscar.includes(p));
+        li.hidden = !sirve;
+        if (sirve) n++;
+      }
+      const g = docs[i];
+      d.querySelector('summary').textContent = g.grupo + ' · ' + (n < g.items.length ? n + ' de ' + g.items.length : n);
+      d.hidden = n === 0;
+      d.open = palabras.length ? n > 0 : i === 0;
+      vistos += n;
+    });
+    cuenta.textContent = !palabras.length ? total + ' documentos en ' + docs.length + ' grupos.'
+      : vistos ? vistos + (vistos === 1 ? ' documento' : ' documentos') + ' con «' + texto + '».'
+      : 'No encontré nada con «' + texto + '». Probá con otra palabra.';
+  };
+  return el('article', { className: 'card', id: 'car-docs' },
+    el('h2', { textContent: 'Documentos' }),
+    el('p', { textContent: 'Todo lo que hay en los sitios de la carrera, en un solo lugar. Tocá un grupo para abrirlo o buscá por palabra.' }),
+    buscar, cuenta, ...grupos);
+}
+
 function vistaCarrera(c) {
+  const docs = DOCUMENTOS[Car.vista] || [];
   const nueva = el('input', { id: 'car-nueva', placeholder: 'Agregar algo tuyo para esta carrera', maxLength: 140 });
   nueva.setAttribute('aria-label', 'Nueva tarea para esta carrera');
   const i = c.ingreso;
@@ -619,7 +669,9 @@ function vistaCarrera(c) {
       el('p', { textContent: c.resumen }),
       c.alerta && el('p', { className: 'alerta', textContent: c.alerta }),
       el('p', { className: 'nota', textContent: c.estado }),
-      el('div', { className: 'fila' }, ...c.links.map(enlaceBoton))),
+      el('div', { className: 'fila' },
+        docs.length > 0 && el('button', { type: 'button', className: 'btn', textContent: 'Documentos (' + docs.reduce((n, g) => n + g.items.length, 0) + ')', onclick: () => $('car-docs').scrollIntoView({ block: 'start' }) }),
+        ...c.links.map(enlaceBoton))),
     el('article', { className: 'card' },
       el('h2', { textContent: 'Fechas' }),
       el('ul', { className: 'lista fechas' }, ...c.fechas.map(itemFecha))),
@@ -634,6 +686,7 @@ function vistaCarrera(c) {
       ...i.parrafos.map(t => el('p', { textContent: t })),
       ...i.bloques.map(b => el('div', null, el('h3', { textContent: b.titulo }), listaSimple(b.items))),
       el('div', { className: 'fila' }, ...i.links.map(enlaceBoton))),
+    docs.length > 0 && tarjetaDocumentos(docs),
     tarjetaMaterias(c),
     el('article', { className: 'card' },
       el('h2', { textContent: 'Contacto' }),
@@ -641,7 +694,7 @@ function vistaCarrera(c) {
         el('span', { className: 'nota bloque', textContent: m.para }),
         el('a', { href: 'mailto:' + m.mail, textContent: m.mail })))),
       ...c.contacto.notas.map(t => el('p', { className: 'nota', textContent: t }))),
-  ];
+  ].filter(Boolean);
 }
 
 function vistaComparar() {

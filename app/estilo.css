@@ -212,6 +212,11 @@ details.anio[open] > summary { margin-bottom: 4px; }
 .m-cab { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
 .m-cab b { overflow-wrap: anywhere; }
 #car-plan { margin-bottom: 10px; }
+#car-buscar { margin-top: 4px; }
+.materias li[hidden], details.anio[hidden] { display: none; }
+.docs .m-cab a { font-weight: 500; text-decoration: none; padding: 4px 0; }
+.docs .m-cab a:hover { text-decoration: underline; }
+.tipo.otra-fuente { justify-self: start; color: var(--acc); }
 .contactos { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 10px; }
 
 /* ---------- Mensaje flotante ---------- */
