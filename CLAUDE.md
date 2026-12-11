@@ -19,7 +19,7 @@ El tablero completo está en `estudios/README.md`.
 | Carpeta | Qué es | Estado |
 |---|---|---|
 | `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos, **Universidad Nacional de San Luis (UNSL)**, a distancia. Sitio oficial: https://sites.google.com/view/laygd/. Sitio de estudiantes (no oficial): https://sites.google.com/view/laygd-unsl-2026/inicio | Confirmado el 2026-12-11. **Ingreso virtual del 10/2 al 15/3/2027**, obligatorio y eliminatorio, con Excel y GeoGebra. Es el "ingreso de febrero" |
-| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) y tecnicatura de datos (¿Ciencia de Datos, Plan 014/24?). Las dos son a distancia | Datos oficiales confirmados el 2026-12-11. **Cupos 2027 completos** en las dos. Falta saber si la persona está preinscripta y a qué ingreso va |
+| `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) y tecnicatura de datos (¿Ciencia de Datos, Plan 014/24?). Las dos son a distancia | Datos oficiales confirmados el 2026-12-11. **Cupos 2027 completos** en las dos. La persona se preinscribió (2026-12-11). Falta saber en qué carreras, si mandó la documentación y a qué ingreso va |
 | `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Lista de temas compartidos, sin apuntes todavía |
 
 ## Mapa del repositorio
@@ -101,11 +101,13 @@ El tablero completo está en `estudios/README.md`.
   - Los datos están en `app/carreras.js`. **Si cambia una fecha o un dato de una carrera, hay que actualizarlo ahí también** y republicar.
   - Lo que se marca se guarda en la tabla `carreras` de la base de Night. No cambies los `id` de los pendientes: perderías lo marcado.
 
+- **2026-12-11:** la persona contó que hizo la preinscripción en la UNSL y en la UNdeC. Se le explicó qué falta saber. **No guardar en el repo** el DNI, el número de trámite ni el formulario: solo "hecha" y la fecha.
+
 ## Pendientes
 
-- [ ] **LAyGD, urgente:** preguntar si la persona ya hizo la preinscripción en el SIU Guaraní (abierta desde el 2/11/2026; el cierre no figura en el sitio).
+- [ ] LAyGD: la preinscripción está **hecha** (2026-12-11). Falta confirmar que guardó el formulario en PDF y que el mail que puso lo revisa.
 - [ ] Hacer los apuntes del cuadernillo de la LAyGD. Ecuaciones y sistemas van a `comun/apuntes/`, porque también están en el ingreso de la UNdeC.
-- [ ] **UNdeC, urgente:** preguntar si la persona está preinscripta (los cupos 2027 están completos), si hizo el ingreso virtual de sep-oct 2026 y cuál es el ingreso de febrero que tiene que rendir.
+- [ ] **UNdeC, urgente:** la persona está preinscripta (2026-12-11). Falta saber en qué carreras, cuándo se preinscribió (los cupos 2027 están completos), si mandó la documentación a docdigital@undec.edu.ar, si hizo el ingreso virtual de sep-oct 2026 y qué ingreso tiene que rendir.
 - [ ] UNdeC: confirmar que la "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos. Si lo es, renombrar la carpeta a `tec-ciencia-de-datos/`.
 - [ ] UNdeC: preguntar (a infoingreso o al coordinador, tecsistemas@undec.edu.ar) si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos. La explicación completa para la persona está en `estudios/UNdeC/ingreso/guia-del-ingreso.md`.
 - [ ] Si el ingreso de febrero es el presencial de la UNdeC: hacer los apuntes de Matemática y Lógica en `comun/apuntes/` y cargarlos en las semanas 5 a 8 de `app/plan.js`.

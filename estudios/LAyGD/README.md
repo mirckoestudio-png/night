@@ -25,7 +25,7 @@ El plan completo, con las 30 materias y lo que pide cada una para cursarla, est�
 
 | Paso | Qué | Cuándo |
 |---|---|---|
-| 1 | **Preinscripción** online, en el SIU Guaraní de la UNSL ([sistema de preinscripción](https://preins3vz.unsl.edu.ar/unsl)) | Desde el 2 de noviembre de 2026. **La fecha de cierre no figura en el sitio: por confirmar** |
+| 1 | **Preinscripción** online, en el SIU Guaraní de la UNSL ([sistema de preinscripción](https://preins3vz.unsl.edu.ar/unsl)) | Desde el 2 de noviembre de 2026. **Hecha:** lo contó la persona el 2026-12-11 |
 | 2 | **Curso de ingreso** "Apoyo en matemática y herramientas del entorno virtual". Es a distancia, **obligatorio y eliminatorio**, y no se puede pedir equivalencia | **Del 10 de febrero al 15 de marzo de 2027** |
 | 3 | **Documentación**, solo para quien aprobó el curso. Se lleva en persona o se manda por correo postal a San Luis. **No se acepta por mail** | Del 6 al 30 de abril de 2027 |
 | 4 | Empiezan las clases de 1.er año: Ciencia, Tecnología y Sociedad, Cálculo I e Introducción al Álgebra. La facultad te inscribe sola | 22 de marzo de 2027 |
@@ -107,7 +107,8 @@ Todavía nada.
 
 ## Pendientes
 
-- [ ] **¿Ya hiciste la preinscripción en el SIU Guaraní?** Si no, hacela cuanto antes: está abierta desde el 2 de noviembre y la fecha de cierre no figura en el sitio.
+- [x] Preinscripción en el SIU Guaraní: hecha (lo contó la persona el 2026-12-11).
+- [ ] Confirmar que el formulario de preinscripción quedó guardado en PDF o impreso: se manda firmado con la documentación en abril. Y que el mail que pusiste es uno que revisás, porque por ahí llega el acceso al aula virtual.
 - [ ] ¿Terminás el secundario en 2026? ¿Debés alguna materia? En abril de 2027 no podés deber ninguna.
 - [ ] Conseguir el analítico o la constancia de finalización, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
 - [ ] Hacer los apuntes del cuadernillo de Matemática, empezando por la Unidad 1 (modelos funcionales).

@@ -28,7 +28,7 @@ const CARRERAS = {
     universidad: 'Universidad Nacional de San Luis (UNSL)',
     nombre: 'Licenciatura en Análisis y Gestión de Datos',
     resumen: 'A distancia, con actividades y exámenes sincrónicos obligatorios, con cámara y micrófono. Son 4 años y medio y 30 materias. Al aprobar 3.er año te dan el título intermedio de Analista Universitario/a en Datos.',
-    estado: 'Datos confirmados en el sitio oficial el 11/12/2026. Es tu ingreso de febrero.',
+    estado: 'Preinscripción hecha (11/12/2026). Es tu ingreso de febrero.',
     links: [
       { texto: 'Sitio oficial', url: 'https://sites.google.com/view/laygd/' },
       { texto: 'Preinscripción (SIU Guaraní)', url: 'https://preins3vz.unsl.edu.ar/unsl' },
@@ -37,14 +37,14 @@ const CARRERAS = {
       { texto: 'Tus apuntes', url: 'https://github.com/mirckoestudio-png/night/tree/HEAD/estudios/LAyGD' },
     ],
     fechas: [
-      { desde: '2026-11-02', que: 'Preinscripción en el SIU Guaraní', nota: 'El cierre no figura en el sitio: por confirmar. Hacela cuanto antes.' },
+      { desde: '2026-11-02', que: 'Preinscripción en el SIU Guaraní', nota: 'Ya la hiciste. Guardá el formulario en PDF: en abril va firmado con la documentación.', estado: 'hecha', clase: 'ahora' },
       { desde: '2027-02-10', hasta: '2027-03-15', que: 'Curso de ingreso, a distancia', nota: 'Obligatorio y eliminatorio.' },
       { desde: '2027-03-22', hasta: '2027-03-22', que: 'Empiezan las clases: CTS, Cálculo I e Introducción al Álgebra', nota: 'La facultad te inscribe sola.' },
       { desde: '2027-04-06', hasta: '2027-04-30', que: 'Documentación, en persona o por correo postal a San Luis', nota: 'Solo si aprobaste el curso. No se acepta por mail.' },
     ],
     // "id" es el nombre con el que se guarda si ya lo hiciste. No lo cambies.
     pendientes: [
-      { id: 'laygd-preinscripcion', texto: 'Hacer o confirmar la preinscripción en el SIU Guaraní, y guardar el formulario en PDF' },
+      { id: 'laygd-preinscripcion', texto: 'Guardar el formulario de preinscripción en PDF (la preinscripción ya está hecha)' },
       { id: 'laygd-secundario', texto: 'Confirmar que en abril de 2027 no vas a deber materias del secundario' },
       { id: 'laygd-analitico', texto: 'Conseguir el analítico legalizado o la constancia de finalización' },
       { id: 'laygd-libros', texto: 'Bajar los dos libros del curso de ingreso' },
@@ -152,7 +152,7 @@ const CARRERAS = {
     nombre: 'Tecnicaturas en Ciencia de Datos y en Desarrollo Web',
     resumen: 'Dos tecnicaturas universitarias 100 % a distancia, de 2 años y 16 materias cada una. Comparten 5 materias, entre ellas Bases de Datos I (SQL) y II (NoSQL).',
     alerta: 'Cupos 2027 completos en las dos tecnicaturas, según sus páginas oficiales. Falta saber si tenés lugar y qué ingreso te corresponde.',
-    estado: 'Que tu "tecnicatura en análisis y bases de datos" sea la de Ciencia de Datos está por confirmar.',
+    estado: 'Te preinscribiste (11/12/2026). Falta confirmar en qué carreras, si mandaste la documentación y si tu "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos.',
     links: [
       { texto: 'Curso de ingreso', url: 'https://www.undec.edu.ar/curso-de-ingreso/' },
       { texto: 'Ciencia de Datos', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/' },

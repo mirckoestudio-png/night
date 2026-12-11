@@ -543,7 +543,7 @@ function rangoTexto(f) {
   return 'Del ' + inicio + ' al ' + fechaTexto(f.hasta, true);
 }
 function estadoFecha(f) {
-  if (f.estado) return { texto: f.estado, clase: 'ojo' };
+  if (f.estado) return { texto: f.estado, clase: f.clase || 'ojo' };
   const ini = diasHasta(f.desde), fin = f.hasta ? diasHasta(f.hasta) : Infinity;
   if (fin < 0) return { texto: 'ya pasó', clase: 'pasado' };
   if (ini <= 0) return { texto: f.hasta === f.desde ? 'hoy' : (f.hasta ? 'en curso' : 'abierta'), clase: 'ahora' };

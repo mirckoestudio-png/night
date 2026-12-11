@@ -4,6 +4,7 @@ Bitácora de lo que fue llegando y lo que se hizo con eso. Lo más nuevo va arri
 
 | Fecha | Qué llegó | Qué se hizo |
 |---|---|---|
+| 2026-12-11 | La persona avisa que hizo la preinscripción | Se anotó. Falta saber en qué carreras, en qué fecha, si mandó la documentación (paso 2) y si recibió alguna confirmación, sobre todo por los cupos completos |
 | 2026-12-11 | La persona pidió que le expliquen completo el ingreso y las materias | Se bajaron las Ordenanzas 013/24 y 014/24 (escaneadas, pasadas a texto con OCR) y se leyó el índice del cuadernillo de Vida Universitaria. Se escribió `ingreso/guia-del-ingreso.md` con el ingreso, las 32 materias explicadas y los pasos a seguir. Apareció el contacto del coordinador de las tecnicaturas |
 | 2026-12-11 | La persona avisa que no puede viajar a Chilecito en febrero | Quedó anotado en la ficha y en la memoria. Lo próximo es consultar a infoingreso@undec.edu.ar |
 | 2026-12-11 | Pregunta de la persona: ¿dónde dice que el curso es presencial en febrero? | Se volvió a revisar la página oficial. Dice las dos fechas, pero no qué modalidad le toca a cada carrera. Se corrigió la ficha: esa parte quedó marcada por confirmar |

@@ -7,7 +7,7 @@ Acá se organiza todo lo que estudiás para cada carrera y cada ingreso. Cada ca
 | Carpeta | Qué es | Ingreso | Estado |
 |---|---|---|---|
 | [`LAyGD/`](LAyGD/README.md) | Licenciatura en Análisis y Gestión de Datos, Universidad Nacional de San Luis (UNSL), a distancia | **Virtual, del 10/2 al 15/3/2027.** Obligatorio y eliminatorio | Datos, plan de estudios y temario del ingreso confirmados |
-| [`UNdeC/`](UNdeC/README.md) | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web y tecnicatura de datos (¿Ciencia de Datos?), las dos a distancia | Virtual: 28 sep al 30 oct 2026 (ya pasó). Presencial: 1 al 26 feb 2027. Falta saber cuál te toca | Datos confirmados y cuadernillos encontrados. **Alerta: cupos 2027 completos** |
+| [`UNdeC/`](UNdeC/README.md) | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web y tecnicatura de datos (¿Ciencia de Datos?), las dos a distancia | Virtual: 28 sep al 30 oct 2026 (ya pasó). Presencial: 1 al 26 feb 2027. Falta saber cuál te toca | Preinscripción hecha (falta saber en qué carreras y si mandaste la documentación). **Alerta: cupos 2027 completos** |
 | [`comun/`](comun/README.md) | Temas que sirven para más de una carrera | No aplica | Lista de temas compartidos, sin apuntes todavía |
 
 ## Dentro de cada carrera
@@ -29,7 +29,7 @@ Acá se organiza todo lo que estudiás para cada carrera y cada ingreso. Cada ca
 | Fecha | Qué | Carrera | Confirmado |
 |---|---|---|---|
 | 1 al 26 feb 2027 | Curso de ingreso presencial | UNdeC | Sí, en la [web oficial](https://www.undec.edu.ar/curso-de-ingreso/) (2026-12-11). Falta saber si es el tuyo |
-| Desde el 2 nov 2026 | Preinscripción en el SIU Guaraní (cierre por confirmar) | LAyGD (UNSL) | Sí, en el [sitio de la carrera](https://sites.google.com/view/laygd/inscripciones) |
+| Desde el 2 nov 2026 | Preinscripción en el SIU Guaraní: **hecha** | LAyGD (UNSL) | Sí, en el [sitio de la carrera](https://sites.google.com/view/laygd/inscripciones) |
 | 10 feb al 15 mar 2027 | **Curso de ingreso virtual**, obligatorio y eliminatorio | LAyGD (UNSL) | Sí, en el [sitio de la carrera](https://sites.google.com/view/laygd/curso-de-ingreso) |
 | 22 mar 2027 | Empiezan las clases de 1.er año | LAyGD (UNSL) | Sí |
 | 6 al 30 abr 2027 | Entrega de la documentación: en persona o por correo postal a San Luis, no por mail | LAyGD (UNSL) | Sí |

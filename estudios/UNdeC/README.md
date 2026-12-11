@@ -94,7 +94,7 @@ Todavía nada.
 ## Pendientes
 
 - [ ] **No podés viajar a Chilecito en febrero.** Hay que preguntarle a la UNdeC si las carreras a distancia tienen un ingreso virtual, y si hay otra instancia además de la de septiembre y octubre.
-- [ ] **Urgente:** ¿ya hiciste la preinscripción? ¿En qué carreras? ¿Completaste los dos pasos?
+- [ ] Preinscripción: **hecha** (lo contó la persona el 2026-12-11). Falta saber **en qué carreras**, **cuándo** (¿antes de que se llenaran los cupos?) y si se completó el **paso 2**: mandar la documentación digital a docdigital@undec.edu.ar.
 - [ ] ¿Hiciste el ingreso virtual de septiembre y octubre de 2026? ¿Lo aprobaste?
 - [ ] Confirmar si la "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos.
 - [ ] Preguntar si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos.
