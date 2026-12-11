@@ -20,6 +20,8 @@
 
 En negrita, las materias que van directo a tu meta de especializarte en bases de datos.
 
+De qué trata cada materia, según la [Ordenanza 013/24](https://www.undec.edu.ar/wp-content/uploads/2025/06/Ord.-N%C2%B0-013-24-Tec.-Univ.-en-Desarrollo-Web-Nueva-Carrera-7.pdf), explicado simple: [guía del ingreso y de las carreras](../ingreso/guia-del-ingreso.md). Dos datos de la ordenanza: los contenidos de "Sistemas I" son de ingeniería de software, y la ordenanza pone Tecnología de Comunicaciones en el 1.er cuatrimestre del 2.º año.
+
 ## Materias (`materias/`)
 
 Todavía nada. Cuando empiece la cursada, va una carpeta por materia.

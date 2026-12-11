@@ -91,7 +91,7 @@ El tablero completo está en `estudios/README.md`.
 - [ ] Hacer los apuntes del cuadernillo de la LAyGD. Ecuaciones y sistemas van a `comun/apuntes/`, porque también están en el ingreso de la UNdeC.
 - [ ] **UNdeC, urgente:** preguntar si la persona está preinscripta (los cupos 2027 están completos), si hizo el ingreso virtual de sep-oct 2026 y cuál es el ingreso de febrero que tiene que rendir.
 - [ ] UNdeC: confirmar que la "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos. Si lo es, renombrar la carpeta a `tec-ciencia-de-datos/`.
-- [ ] UNdeC: leer el cuadernillo de Introducción a la Vida Universitaria 2027.
+- [ ] UNdeC: preguntar (a infoingreso o al coordinador, tecsistemas@undec.edu.ar) si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos. La explicación completa para la persona está en `estudios/UNdeC/ingreso/guia-del-ingreso.md`.
 - [ ] Si el ingreso de febrero es el presencial de la UNdeC: hacer los apuntes de Matemática y Lógica en `comun/apuntes/` y cargarlos en las semanas 5 a 8 de `app/plan.js`.
 - [ ] Decidir si el repositorio pasa a privado, para poder guardar material de las facultades.
 - [ ] Cuando la UNdeC confirme la situación, actualizar en `app/ia.js` el texto `QUIEN_SOS` y el calendario, y republicar la app.

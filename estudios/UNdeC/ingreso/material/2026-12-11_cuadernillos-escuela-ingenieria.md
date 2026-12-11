@@ -11,7 +11,7 @@
 |---|---|---|---|
 | Curso de Ingreso: Matemática | 36 | 2026-09-17 | [Abrir en Drive](https://drive.google.com/file/d/1o7X_kMkdw4lMEDInC9K7J3uf5fWhsVik/view) |
 | Curso de Ingreso: Lógica | 26 | 2026-09-17 | [Abrir en Drive](https://drive.google.com/file/d/167SxUCRNyFJwFHTAEHCaSY_5nGGnBUKq/view) |
-| Introducción a la Vida Universitaria 2027 | Sin leer todavía | 2026-09-25 | [Abrir en Drive](https://drive.google.com/file/d/1s01hn_huJtbp9SFoTAsQGA0-ZAVtSqdb/view) |
+| Introducción a la Vida Universitaria 2027 | 4 unidades: UNdeC y reglamento; aula virtual, plan de estudios y SIU Guaraní; ser estudiante; técnicas de estudio | 2026-09-25 | [Abrir en Drive](https://drive.google.com/file/d/1s01hn_huJtbp9SFoTAsQGA0-ZAVtSqdb/view) |
 
 Carpeta completa: <https://drive.google.com/drive/folders/1DeSAHFztEsDa1X71yIunGYm3patA5pIH>
 

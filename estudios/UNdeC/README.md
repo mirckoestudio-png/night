@@ -44,7 +44,7 @@ Son públicos y están en una [carpeta de Google Drive de la UNdeC](https://driv
 
 - **Matemática** (36 páginas): números naturales, enteros y racionales; potencias, raíces, divisibilidad, MCD y mcm, operaciones combinadas y racionalización.
 - **Lógica** (26 páginas): en realidad es resolución de problemas. Trae pensamiento computacional, sucesiones, razonamiento abstracto, ecuaciones, problemas de edades, sistemas de dos ecuaciones y acertijos.
-- **Introducción a la Vida Universitaria 2027**: todavía no lo leí.
+- **Introducción a la Vida Universitaria 2027**: tiene cuatro unidades. La UNdeC y su reglamento; aula virtual, plan de estudios y SIU Guaraní; ser estudiante universitario; y técnicas de estudio.
 
 No encontré cuadernillo propio para Ciencia de Datos ni para Desarrollo Web a distancia. Puede que su material esté solo en el campus virtual, pero eso está **por confirmar**.
 
@@ -65,6 +65,7 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
 
 - Mail: infoingreso@undec.edu.ar
 - Teléfono: 03825-427205, interno 2113
+- **Coordinador de las dos tecnicaturas:** Ing. Matías Pérez, tecsistemas@undec.edu.ar, tel. 03825-427205 o 427209, internos 2107 y 2108 (según las páginas de las carreras)
 - En persona: Campus Los Sarmientos, planta baja (Ingreso Nuevo), Ruta "Camino Los Peregrinos s/n". De lunes a viernes, de 8 a 12 y de 16 a 20 h.
 
 ## Fuentes
@@ -77,6 +78,9 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
 - [Cuadernillos de la Escuela de Ingeniería (Google Drive)](https://drive.google.com/drive/folders/1DeSAHFztEsDa1X71yIunGYm3patA5pIH)
 
 ## Índice del material
+
+### Ingreso: guía
+- [**Guía del ingreso y de las dos carreras**](ingreso/guia-del-ingreso.md): qué se estudia en el ingreso, todas las materias explicadas y qué hacer
 
 ### Ingreso: material (`ingreso/material/`)
 - [2026-12-11: Cuadernillos de la Escuela de Ingeniería](ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md) (links y temario)
@@ -93,6 +97,6 @@ Todavía nada.
 - [ ] **Urgente:** ¿ya hiciste la preinscripción? ¿En qué carreras? ¿Completaste los dos pasos?
 - [ ] ¿Hiciste el ingreso virtual de septiembre y octubre de 2026? ¿Lo aprobaste?
 - [ ] Confirmar si la "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos.
-- [ ] Leer el cuadernillo de Introducción a la Vida Universitaria 2027.
-- [ ] Si vas al ingreso presencial de febrero: hacer los apuntes de Matemática y Lógica (resolución de problemas) y sumarlos a las semanas 5 a 8 del plan.
+- [ ] Preguntar si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos.
+- [ ] Si te confirman el lugar: hacer los apuntes de Matemática, Lógica y Vida Universitaria, y sumarlos al plan con la fecha que den.
 - [ ] ¿Vas a hacer las dos tecnicaturas o una sola?

@@ -18,10 +18,10 @@ Cuando confirmes que es esta, la carpeta pasa a llamarse `tec-ciencia-de-datos/`
 | 1.º | 1.º | Cálculo · Álgebra · Algoritmos y Estructuras de Datos · **Probabilidad y Estadística** |
 | 1.º | 2.º | **Bases de Datos I** · Infraestructura para Ciencia de Datos · Ciencia de Datos · Ética y Legislación |
 | 2.º | Anual | **Base de Datos II** |
-| 2.º | 1.º | Aprendizaje Automático · Visualización de Datos |
+| 2.º | 1.º | Aprendizaje Automático · Visualización de Datos · Redes Neuronales |
 | 2.º | 2.º | Procesamiento de Imágenes y Visión por Computadora · Aprendizaje Profundo · Procesamiento del Lenguaje Natural · Taller Integrador |
 
-En el PDF, Visualización de Datos aparece dos veces. Parece un error del documento.
+En el plan de 2026, Visualización de Datos aparece dos veces y falta Redes Neuronales. La [Ordenanza 014/24](https://www.undec.edu.ar/wp-content/uploads/2025/06/Ord.-N%C2%B0-014-24-Tec.-en-Ciencia-de-Datos-Nueva-Carrera-2.pdf) confirma que la cuarta materia es Redes Neuronales. De qué trata cada materia, explicado simple: [guía del ingreso y de las carreras](../ingreso/guia-del-ingreso.md).
 
 ## Materias (`materias/`)
 
