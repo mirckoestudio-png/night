@@ -1,42 +1,102 @@
-# LAyGD: Licenciatura en Análisis y Gestión de Datos
+# LAyGD: Licenciatura en Análisis y Gestión de Datos (UNSL)
 
-**Estado:** esperando material.
+**Estado:** datos confirmados en el sitio oficial de la carrera el 2026-12-11. **El ingreso es virtual: del 10 de febrero al 15 de marzo de 2027.** Es obligatorio y eliminatorio.
+
+Sitio oficial: <https://sites.google.com/view/laygd/> (lo pasó la persona el 2026-12-11).
 
 ## Datos de la carrera
 
-| Dato | Valor | Fuente |
-|---|---|---|
-| Institución | Por confirmar | No aplica |
-| Modalidad (presencial o virtual) | Por confirmar | No aplica |
-| Duración | Por confirmar | No aplica |
-| Plan de estudios | Pendiente: mandámelo cuando lo tengas | No aplica |
+| Dato | Valor |
+|---|---|
+| Universidad | **Universidad Nacional de San Luis (UNSL)**. La carrera la gestionan en conjunto la Facultad de Ciencias Económicas, Jurídicas y Sociales (FCEJS) y la Facultad de Ciencias Físico Matemáticas y Naturales (FCFMyN) |
+| Modalidad | **Completamente a distancia.** Tiene muchas actividades y exámenes virtuales **sincrónicos y obligatorios**, en horarios fijos |
+| Título | Licenciado/a en Análisis y Gestión de Datos. 4 años y medio, 2985 horas |
+| Título intermedio | Analista Universitario/a en Datos, al aprobar 3.er año. 1965 horas |
+| Plan de estudios | OCS N.° 27/22. En la facultad: OCD 1/22 (FCFMyN) y OCD 9/22 (FCEJS) |
+| Correlatividades | OCD 6/22 (FCFMyN) y OCD 10/22 (FCEJS), modificadas por OCD 14/23 (FCFMyN) |
+| Validez nacional | RESOL-2022-3490-APN-ME |
+| Para tener en cuenta | La entrega del diploma es presencial, sin excepción: en los actos de julio o diciembre, en San Luis |
 
-## Ingreso
+El plan completo, con las 30 materias y lo que pide cada una para cursarla, está en [`carrera/plan-de-estudios.md`](carrera/plan-de-estudios.md).
 
-| Dato | Valor | Fuente |
+## Ingreso 2027
+
+| Paso | Qué | Cuándo |
 |---|---|---|
-| Tipo (curso, examen, nivelación) | Por confirmar | No aplica |
-| Fechas | Por confirmar | No aplica |
-| Temas | Por confirmar | No aplica |
-| Inscripción o preinscripción | Por confirmar | No aplica |
+| 1 | **Preinscripción** online, en el SIU Guaraní de la UNSL ([sistema de preinscripción](https://preins3vz.unsl.edu.ar/unsl)) | Desde el 2 de noviembre de 2026. **La fecha de cierre no figura en el sitio: por confirmar** |
+| 2 | **Curso de ingreso** "Apoyo en matemática y herramientas del entorno virtual". Es a distancia, **obligatorio y eliminatorio**, y no se puede pedir equivalencia | **Del 10 de febrero al 15 de marzo de 2027** |
+| 3 | **Documentación**, solo para quien aprobó el curso. Se lleva en persona o se manda por correo postal a San Luis. **No se acepta por mail** | Del 6 al 30 de abril de 2027 |
+| 4 | Empiezan las clases de 1.er año: Ciencia, Tecnología y Sociedad, Cálculo I e Introducción al Álgebra. La facultad te inscribe sola | 22 de marzo de 2027 |
+
+### Preinscripción: lo que pide el sitio
+
+- Es solo para residentes en Argentina con título secundario argentino, o convalidado en Argentina.
+- Completá **todos** los datos del formulario y asegurate de poder imprimirlo o guardarlo en PDF. Si no, la preinscripción no queda cerrada.
+- Escribí bien tu nombre, tu DNI y sobre todo **tu mail**: por ahí te van a escribir y te van a dar acceso a las aulas virtuales.
+
+### Documentación (abril de 2027)
+
+1. El formulario de preinscripción del SIU Guaraní, completo, impreso y firmado.
+2. Una copia del **certificado analítico** del secundario, legalizada por la escuela o por un escribano. Si egresás en 2026 y todavía no tenés el analítico, sirve la **constancia de finalización original** de la escuela, que diga cuántas materias debés. **En abril de 2027 no podés deber ninguna.**
+3. Si el título es extranjero: la convalidación del Ministerio de Educación. Si sos extranjero o extranjera: el certificado de residencia.
+4. No hace falta certificado de salud.
+
+**Dónde:** Departamento de Estudiantes de la FCFMyN, Ejército de los Andes 950, 2.° piso, D5700HHW, ciudad de San Luis. Va en persona o por correo postal.
+
+## El curso de ingreso: qué se estudia
+
+Hay dos libros, los dos en el sitio ([sección Curso de Ingreso](https://sites.google.com/view/laygd/curso-de-ingreso)). El temario de cada uno está en [`ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md`](ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md).
+
+- **Matemática para ingresantes**, el cuadernillo 2027.
+  - Unidad 1: modelos funcionales (lineales, exponenciales y cuadráticos, oferta y demanda).
+  - Unidad 2: ecuaciones, inecuaciones, proporcionalidad y sistemas de ecuaciones.
+  - **Se trabaja con Excel y GeoGebra.**
+- **Herramientas del entorno virtual:** cómo usar el aula virtual y cómo estudiar a distancia.
+
+Durante el curso hay videos, una tutoría sincrónica por semana (no obligatoria) y **foros de consulta** por unidad.
+
+## Campus virtual y foros
+
+- Aulas virtuales: <https://evirtual.unsl.edu.ar/>. Se entra con usuario y contraseña.
+- Los foros, y lo que suben los demás, están **adentro del campus**. No los puedo leer: hacen falta tu usuario y contraseña. Si querés que trabaje con algo de ahí, copiá el texto o sacá una captura y mandámelo. Como el repositorio es público, guardo solo un resumen, sin nombres de otras personas.
+
+## Contacto
+
+| Para qué | Mail |
+|---|---|
+| Consultas generales, preinscripción e ingreso. Hay que poner nombre completo, DNI y fecha de nacimiento | laygd.unsl@gmail.com |
+| Documentación del ingreso | ingreso.fmn@gmail.com |
+| Acceso al aula virtual (usuario y contraseña) | evirtual.unsl@gmail.com |
+| Estudiantes, incluido el uso del SIU Guaraní | alumnos.fmn@gmail.com |
+| Consultas específicas de la cursada | diracademicafmn@gmail.com |
+| Equivalencias | equivalencia.fmn@gmail.com |
+
+Teléfono: (0266) 4520300, interno 5131.
+
+## Otras secciones del sitio (para más adelante)
+
+- **Exámenes finales:** son a distancia. Te inscribís en el SIU Guaraní hasta 48 horas hábiles antes y acordás el horario con el profesor o la profesora.
+- **Equivalencias:** solo para las materias 1 a 13. Si todavía no sos estudiante, se piden en agosto, y la admisión depende igual de aprobar el ingreso.
+- **Certificados:** el de alumno regular se saca del SIU Guaraní.
 
 ## Índice del material
 
-### Material recibido (`ingreso/material/`)
+### Ingreso: material (`ingreso/material/`)
+- [2026-12-11: Cuadernillo de Matemática 2027 y Herramientas del entorno virtual](ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md) (links y temario)
+
+### Ingreso: apuntes (`ingreso/apuntes/`)
 Todavía nada.
 
-### Apuntes (`ingreso/apuntes/`)
+### Ingreso: práctica (`ingreso/practica/`)
 Todavía nada.
 
-### Práctica (`ingreso/practica/`)
-Todavía nada.
-
-### Plan de estudios y materias (`carrera/`)
-Todavía nada.
+### Carrera (`carrera/`)
+- [Plan de estudios y correlatividades](carrera/plan-de-estudios.md)
 
 ## Pendientes
 
-- [ ] ¿En qué universidad es la licenciatura?
-- [ ] ¿Tiene ingreso propio? ¿Cuándo es y qué temas entran?
-- [ ] ¿Ya estás inscripto o inscripta? ¿Falta algún trámite?
-- [ ] Conseguir el plan de estudios (las materias del primer año).
+- [ ] **¿Ya hiciste la preinscripción en el SIU Guaraní?** Si no, hacela cuanto antes: está abierta desde el 2 de noviembre y la fecha de cierre no figura en el sitio.
+- [ ] ¿Terminás el secundario en 2026? ¿Debés alguna materia? En abril de 2027 no podés deber ninguna.
+- [ ] Conseguir el analítico o la constancia de finalización, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
+- [ ] Hacer los apuntes del cuadernillo de Matemática, empezando por la Unidad 1 (modelos funcionales).
+- [ ] Instalar GeoGebra o usarlo en el navegador: el cuadernillo lo usa todo el tiempo.

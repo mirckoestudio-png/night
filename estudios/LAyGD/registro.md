@@ -4,4 +4,5 @@ Bitácora de lo que fue llegando y lo que se hizo con eso. Lo más nuevo va arri
 
 | Fecha | Qué llegó | Qué se hizo |
 |---|---|---|
+| 2026-12-11 | La persona pasó el sitio de la carrera: <https://sites.google.com/view/laygd/> | Se habilitó `sites.google.com` en el entorno "night" y se leyeron las 13 secciones. Se confirmó que es de la UNSL, a distancia, con ingreso virtual del 10/2 al 15/3/2027. Se pasaron a texto el plan de estudios y las correlatividades (estaban en imágenes). Se leyó el temario del cuadernillo de Matemática 2027 (solo links y resumen propio). Los foros están dentro del campus virtual, con usuario y contraseña: no se pueden leer desde acá |
 | 2026-12-11 | Nada todavía | Se creó la carpeta con su ficha |
