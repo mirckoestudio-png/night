@@ -38,4 +38,10 @@ if [ -n "$problemas" ]; then
   printf 'Sacalo del commit (git restore --staged <archivo>) o borrá el dato.\nSi revisaste y es un falso positivo: git commit --no-verify\n' >&2
   exit 1
 fi
+
+# 5. Mapa del código: si cambió algo en app/, se rehace docs/mapa-del-codigo.md
+#    (así Claude sabe dónde está cada cosa sin leer los archivos enteros).
+if git diff --cached --name-only | grep -q '^app/' && command -v node >/dev/null 2>&1; then
+  node .claude/hooks/mapa.js > docs/mapa-del-codigo.md && git add docs/mapa-del-codigo.md
+fi
 exit 0

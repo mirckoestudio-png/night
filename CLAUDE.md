@@ -33,6 +33,8 @@ El tablero completo está en `estudios/README.md`.
 - `docs/hoja-de-ruta.md`: lo que se puede sumar a Night en tres fases, más las habilidades, los agentes, el plugin propio y los conectores. Leelo antes de proponer funciones nuevas.
 - `docs/diario/`: un diario por semana que explica lo que se construyó.
 - `docs/historial.md`: lo que pasó en el proyecto, día por día.
+- `docs/proximo-paso.md`: la nota que cada sesión de construcción le deja a la siguiente. El gancho de inicio la muestra. **Al terminar una sesión de construcción, reescribila** (máximo 12 líneas con guion).
+- `docs/mapa-del-codigo.md`: qué función o sección está en qué línea de cada archivo de `app/`. Se rehace solo en cada commit que toca `app/`. **Leelo antes de abrir un archivo de `app/`.**
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
 - `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push.
 - `estudios/sql/`: la base de práctica de SQL (`datos.sql`, con datos reales de las carreras y sesiones inventadas) y 20 ejercicios.
@@ -103,7 +105,7 @@ El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, 
 ## Cuidar el uso de Claude
 
 La persona tiene un límite de uso de 5 horas, más un tope semanal, y quiere aprovecharlo para construir mucho.
-- **Leé solo lo necesario.** `app/app.js` y `app/carreras.js` son largos: buscá con Grep y leé solo esa parte, con offset y limit.
+- **Leé solo lo necesario.** `app/app.js` y `app/carreras.js` son largos. Mirá primero `docs/mapa-del-codigo.md` y leé solo esa parte, con offset y limit.
 - **Probá con texto.** Usá scripts que devuelvan resultados en texto. Sacá capturas de pantalla solo para cambios visuales, en escala 1.
 - **Sin extras que no se pidieron:** no lances agentes ni búsquedas web extendidas, salvo que la persona los pida.
 - **Respuestas cortas.** Cuando una tarea termina, sugerí empezar una sesión nueva para la siguiente: la memoria está en este archivo.

@@ -69,3 +69,11 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-11:** la persona pidió gastar menos uso de Claude, para que su único límite sea la ventana de 5 horas. Se le explicó que también hay un tope semanal, y que el chat, Claude Code y Night usan el mismo uso.
   - `CLAUDE.md` bajó de unos 16 000 a unos 11 000 caracteres: el historial pasó a este archivo.
   - Se sumó a `CLAUDE.md` la sección "Cuidar el uso de Claude", con reglas para que Claude gaste menos.
+
+- **2026-12-11:** la persona pidió una memoria para que Claude no tenga que releer todo (mencionó Graphify, Obsidian o un "cerebro" propio).
+  - Se evaluaron Graphify y claude-mem: no conviene instalarlos ahora (ver `docs/skills-y-plugins.md`).
+  - Se armó una memoria por capas sin instalar nada:
+    - `docs/mapa-del-codigo.md`, que se rehace solo en cada commit que toca `app/`;
+    - `docs/proximo-paso.md`, que el gancho de inicio muestra al empezar cada sesión.
+  - El "cerebro" en una app quedó en la hoja de ruta como la pestaña "Cerebro" de Night.
+  - Se sumó `.gitignore` con `.obsidian/`, por si la persona abre el repositorio con Obsidian.

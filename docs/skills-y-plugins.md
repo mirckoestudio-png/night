@@ -76,6 +76,20 @@ Están anotados en `.claude/settings.json`, del catálogo oficial [`anthropics/c
 - **No anda en la nube:** la barra de costos sobre el chat (el autor avisa que no se ve en sesiones en la nube) y su tablero local (se guarda en una carpeta que se borra).
 - Los números del autor (53 % menos de código) salen de sus propias pruebas: tomalos como una idea, no como una garantía.
 
+## La memoria entre sesiones (2026-12-11)
+
+Claude no recuerda nada de una sesión a otra: todo lo que sabe al empezar es lo que lee. Para que lea poco y sepa mucho, la memoria está repartida en capas, de la más chica a la más grande:
+
+| Capa | Qué guarda | Cuándo se lee |
+|---|---|---|
+| Gancho de inicio | La agenda de hoy y el próximo paso | Siempre, solo (son unas 15 líneas) |
+| `CLAUDE.md` | Quién sos, las reglas y el resumen del estado | Siempre, solo |
+| `docs/proximo-paso.md` | Qué quedó a medias y por dónde seguir | Lo muestra el gancho de inicio |
+| `docs/mapa-del-codigo.md` | Dónde está cada cosa en el código de Night | Antes de tocar `app/` |
+| `docs/historial.md`, `docs/hoja-de-ruta.md`, `estudios/` | Todo lo demás | Solo cuando hace falta |
+
+Así funcionan Graphify y otras "memorias", pero sin instalar nada: todo es texto en el repositorio. Además, si alguna vez querés **ver** tus notas conectadas como una red, podés abrir la carpeta del repositorio con [Obsidian](https://obsidian.md): los links entre archivos aparecen en su vista de grafo. Es opcional, y su configuración local ya está ignorada en `.gitignore`.
+
 ## Lo que se revisó y no se instaló
 
 Un plugin puede correr comandos en tu sesión y leer todo el repositorio. Por eso no se instaló nada de la comunidad sin revisarlo, y de lo revisado se tomaron **ideas**, no el código.
@@ -91,6 +105,8 @@ Un plugin puede correr comandos en tu sesión y leer todo el repositorio. Por es
 | `learning-output-style` y `explanatory-output-style` (oficiales) | Claude explica más y te pide escribir partes del código | Cambian **todas** las respuestas, también las de mantenimiento, y gastan más uso | Si los querés probar, se activan con `/plugin` y se sacan igual |
 | `duckdb-skills` (oficial) | Analizar archivos de datos grandes | DuckDB no está instalado en este entorno, y para el ingreso no hace falta | Queda para la Fase 2, para estadística |
 | [OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Un "puente" que manda los pedidos de Claude Code a otros modelos de IA, muchos gratis, y salta de uno a otro cuando se termina el uso | 1) Es un servidor que tiene que estar prendido en tu computadora o en un servidor propio: en las sesiones en la nube no se usa, y Night no lo necesita, porque usa la IA de claude.ai con tu plan. 2) Tus preguntas y tus apuntes pasarían por otras empresas, y algunos planes gratis usan lo que les mandás para entrenar. 3) Otros modelos no conocen tus reglas y pueden explicar peor: si empezás de cero, una explicación equivocada se aprende mal. 4) Algunas funciones (compartir una suscripción entre varias personas, disfrazar el tráfico para que no lo bloqueen) pueden ir contra los términos de los proveedores y hacer que te suspendan la cuenta | Nada |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | Convierte una carpeta en un mapa de conexiones (un grafo) para que Claude busque ahí en vez de leer archivos. Lee el código gratis, sin IA | El ahorro grande que promete (71 veces menos) es para proyectos enormes. Night tiene unas 2200 líneas de código. Para tus apuntes, armar el grafo **gasta uso**, porque usa IA para leer cada texto. En la nube habría que reinstalarlo en cada sesión, y suma instrucciones fijas a cada mensaje | La idea del mapa: `docs/mapa-del-codigo.md`, que se arma solo y gratis. Si Night pasa de unas 10 000 líneas, se vuelve a evaluar |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | Recuerda automáticamente lo que pasó en cada sesión | Para resumir, usa Claude **después de cada acción**, así que gasta uso todo el tiempo. Además, guarda la memoria en una carpeta que se borra al cerrar cada sesión en la nube | La idea del resumen de sesión: `docs/proximo-paso.md` y `docs/historial.md` |
 | [anthropics/skills](https://github.com/anthropics/skills) (Excel, PDF, Word, PowerPoint) | Leer y crear esos archivos | Ya están disponibles en tu cuenta | La de Excel sirve para las semanas 1 a 4 del plan |
 
 ## Cómo probar cada cosa sin Claude

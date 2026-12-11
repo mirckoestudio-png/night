@@ -32,5 +32,12 @@ try {
   lineas.push(`- Repaso espaciado: ${n} tarjeta(s) para hoy, de ${mazo.tarjetas.length} en el mazo (habilidad /repaso).`);
 } catch (e) { /* sin mazo todavía */ }
 
+try {
+  // La nota que deja cada sesión de construcción para la siguiente (máximo 12 líneas).
+  const nota = fs.readFileSync(path.join(raiz, 'docs', 'proximo-paso.md'), 'utf8')
+    .split('\n').filter(l => l.startsWith('- ')).slice(0, 12);
+  if (nota.length) lineas.push('Próximo paso de construcción (docs/proximo-paso.md):', ...nota.map(l => '  ' + l));
+} catch (e) { /* sin nota */ }
+
 lineas.push('Si la persona pregunta qué le toca, usá esto. Si viene a otra cosa, no la interrumpas con la agenda.');
 if (lineas.length > 2) console.log(lineas.join('\n'));
