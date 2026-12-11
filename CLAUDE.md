@@ -30,6 +30,7 @@ El tablero completo está en `estudios/README.md`.
   - capacidades declaradas: db, user, sample, dictation y ui
   - para republicarla, usá publish_files con los 7 archivos de `app/` (desde el 2026-12-11 está `carreras.js`)
 - `docs/plan-2027.md`: la estrategia y el calendario de diciembre a febrero.
+- `docs/hoja-de-ruta.md`: lo que se puede sumar a Night en tres fases, más las habilidades, los agentes, el plugin propio y los conectores. Leelo antes de proponer funciones nuevas.
 - `docs/diario/`: un diario por semana que explica lo que se construyó.
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
 - Rama de trabajo: `claude/wonderful-curie-mfzlml`, que también es la rama por defecto en GitHub.
@@ -115,6 +116,8 @@ El tablero completo está en `estudios/README.md`.
   - Cada grupo dice si es oficial o del sitio de estudiantes.
   - **No se listan** los libros con derechos de autor (carpetas Bibliografía y CONAMAT, Stewart, Sullivan, Spiegel, Anton), el grupo de WhatsApp, ni un prompt con el nombre de una persona.
   - Los videos no se pueden ver desde acá: solo se sabe su título.
+
+- **2026-12-11:** la persona quiere un "proyecto gigantesco" con plugins, agentes y conectores. Se armó `docs/hoja-de-ruta.md`, en 3 fases y con la regla de que construir nunca reemplaza horas de estudio. Se verificó que Night puede declarar `mcp` (usar conectores), `tts`, `assets`, `downloads`, `desktop` y `room`. Se le mostraron tres plugins de la comunidad: Study Desk, Ágora Learning y learning-framework. Falta que elija por dónde empezar.
 
 ## Pendientes
 
