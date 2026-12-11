@@ -4,6 +4,8 @@
 
 Sitio oficial: <https://sites.google.com/view/laygd/> (lo pasó la persona el 2026-12-11).
 
+Sitio **hecho por estudiantes** (no oficial), con material de apoyo: <https://sites.google.com/view/laygd-unsl-2026/inicio>. El resumen está en [`ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md`](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md).
+
 ## Datos de la carrera
 
 | Dato | Valor |
@@ -55,6 +57,13 @@ Hay dos libros, los dos en el sitio ([sección Curso de Ingreso](https://sites.g
 
 Durante el curso hay videos, una tutoría sincrónica por semana (no obligatoria) y **foros de consulta** por unidad.
 
+**Cómo se evalúa** (según las autoevaluaciones 2026 que compartieron estudiantes):
+- cuestionarios del aula virtual con opción múltiple, verdadero o falso, completar huecos y menús para clasificar gráficos;
+- en la Unidad 2 pesa mucho saber **si dos ecuaciones son equivalentes** y **pasar un enunciado a ecuación**;
+- además hay un **problema a desarrollar**: describir datos que cambian en el tiempo, hacer un pronóstico y justificarlo.
+
+El detalle está en la [ficha del sitio de estudiantes](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md).
+
 ## Campus virtual y foros
 
 - Aulas virtuales: <https://evirtual.unsl.edu.ar/>. Se entra con usuario y contraseña.
@@ -83,15 +92,17 @@ Teléfono: (0266) 4520300, interno 5131.
 
 ### Ingreso: material (`ingreso/material/`)
 - [2026-12-11: Cuadernillo de Matemática 2027 y Herramientas del entorno virtual](ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md) (links y temario)
+- [2026-12-11: Sitio de estudiantes "LAyGD (2026)"](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md): autoevaluaciones y clases del ingreso 2026, y programas 2025 de las materias de 1.er año. **No es oficial**
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
 Todavía nada.
 
 ### Ingreso: práctica (`ingreso/practica/`)
-Todavía nada.
+- [Preguntas con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md): 13 preguntas inventadas, con pistas y respuestas
 
 ### Carrera (`carrera/`)
 - [Plan de estudios y correlatividades](carrera/plan-de-estudios.md)
+- Qué se ve en cada materia de 1.er año (programas 2025): en la [ficha del sitio de estudiantes](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md#las-materias-de-1er-año-programas-2025)
 
 ## Pendientes
 
@@ -100,3 +111,5 @@ Todavía nada.
 - [ ] Conseguir el analítico o la constancia de finalización, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
 - [ ] Hacer los apuntes del cuadernillo de Matemática, empezando por la Unidad 1 (modelos funcionales).
 - [ ] Instalar GeoGebra o usarlo en el navegador: el cuadernillo lo usa todo el tiempo.
+- [ ] Conseguir una **webcam** o preparar el celular como cámara: los exámenes son virtuales con cámara, micrófono y pantalla compartida, y varios encuentros piden la cámara prendida.
+- [ ] Cuando llegues a las semanas 5 a 8 de Night, hacer la [práctica con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md) y mirar las autoevaluaciones 2026.

@@ -18,7 +18,7 @@ El tablero completo está en `estudios/README.md`.
 
 | Carpeta | Qué es | Estado |
 |---|---|---|
-| `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos, **Universidad Nacional de San Luis (UNSL)**, a distancia. Sitio: https://sites.google.com/view/laygd/ | Confirmado el 2026-12-11. **Ingreso virtual del 10/2 al 15/3/2027**, obligatorio y eliminatorio, con Excel y GeoGebra. Es el "ingreso de febrero" |
+| `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos, **Universidad Nacional de San Luis (UNSL)**, a distancia. Sitio oficial: https://sites.google.com/view/laygd/. Sitio de estudiantes (no oficial): https://sites.google.com/view/laygd-unsl-2026/inicio | Confirmado el 2026-12-11. **Ingreso virtual del 10/2 al 15/3/2027**, obligatorio y eliminatorio, con Excel y GeoGebra. Es el "ingreso de febrero" |
 | `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicatura Universitaria en Desarrollo Web (Plan 013/24) y tecnicatura de datos (¿Ciencia de Datos, Plan 014/24?). Las dos son a distancia | Datos oficiales confirmados el 2026-12-11. **Cupos 2027 completos** en las dos. Falta saber si la persona está preinscripta y a qué ingreso va |
 | `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Lista de temas compartidos, sin apuntes todavía |
 
@@ -84,6 +84,12 @@ El tablero completo está en `estudios/README.md`.
   - el temario del cuadernillo de Matemática (funciones, ecuaciones, proporcionalidad y sistemas) quedó en `estudios/LAyGD/ingreso/material/`.
 - **2026-12-11:** el plan pasó a tener 15 semanas, hasta el 21/3/2027. Las semanas 5 a 8 son del cuadernillo de la LAyGD, la 9 es un simulacro, de la 10 a la 14 va el curso de ingreso y la 15 es de transición. `QUIEN_SOS` ya nombra la UNSL y la UNdeC. Night se republicó.
 - **Ojo:** el módulo de "Lógica" del ingreso UNdeC es resolución de problemas, no lógica proposicional. La lógica proposicional de la semana 1 sigue igual, porque es la base de SQL.
+- **2026-12-11:** se revisó el sitio de estudiantes de la LAyGD. **No es oficial** y parte del texto está hecho con IA. Lo que aportó:
+  - el estilo del examen del ingreso: cuestionarios del aula virtual y un "problema a desarrollar" con datos y pronóstico. En la Unidad 2 pesan mucho las ecuaciones equivalentes y pasar enunciados a ecuación;
+  - los programas 2025 de las 6 materias de 1.er año. **La Unidad 1 de Introducción al Álgebra es lógica proposicional**: confirma la semana 1 de Night. Elementos de Programación es Python desde cero, en el 2.º cuatrimestre. Introducción al AyGD es estadística descriptiva;
+  - exámenes virtuales con cámara, micrófono y pantalla compartida, y mucho trabajo en grupo;
+  - la ficha está en `estudios/LAyGD/ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md` y una práctica de 13 preguntas en `estudios/LAyGD/ingreso/practica/`.
+  - No se guardan en el repo: el link del grupo de WhatsApp, nombres, ni los libros completos con derechos de autor que hay en su Drive.
 
 ## Pendientes
 
