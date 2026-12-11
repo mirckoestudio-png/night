@@ -2,7 +2,9 @@
    IDEA: un almanaque lunar: cada día es una luna que se ilumina con lo que hacés.
    PICTURE: la luna del encabezado (su fase es tu progreso del día) y las tarjetas de trabajo.
    COLOUR and TYPE: noche azul profunda, luz de luna crema y un acento verde agua; Fraunces para títulos y DM Sans para el resto.
-   LAYOUT: una sola columna de hasta 760px; pestañas arriba en la computadora y abajo en el celular. */
+   LAYOUT: encabezado, pestañas y contenido comparten el mismo ancho (--ancho) y quedan alineados.
+   Una columna de hasta 760px; desde 1000px de ancho, dos columnas de hasta 1120px (las vistas con clase "dos").
+   Pestañas con ícono: arriba en la computadora y abajo en el celular. */
 
 /* ---------- Colores y medidas que se repiten (variables) ---------- */
 :root {
@@ -18,6 +20,8 @@
   --moon: #f1e9d2;    /* luz de luna */
   --warn: #f3a493;    /* avisos y micrófono activo */
   --r: 14px;          /* redondeo de esquinas */
+  --ancho: 760px;     /* ancho del contenido (en la compu crece, ver "Dos columnas") */
+  --borde: max(5vw, 16px); /* margen mínimo a los costados */
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 72px; }
@@ -28,7 +32,7 @@ body {
 
 /* ---------- Encabezado con la luna ---------- */
 .cab {
-  padding: 28px max(5vw, 16px) 12px;
+  padding: 28px 0 16px;
   background:
     radial-gradient(2px 2px at 12% 30%, #cfd6ea 50%, transparent 51%),
     radial-gradient(1.5px 1.5px at 38% 70%, #8f9bbb 50%, transparent 51%),
@@ -36,28 +40,36 @@ body {
     radial-gradient(2px 2px at 88% 58%, #cfd6ea 50%, transparent 51%),
     radial-gradient(900px 260px at 75% -80px, #1f2c52, transparent);
 }
-.cab-in { max-width: 760px; margin: 0 auto; display: flex; gap: 16px; align-items: center; }
-.luna { width: 68px; height: 68px; flex: none; filter: drop-shadow(0 0 14px rgba(241, 233, 210, .22)); }
-.luna-sombra { fill: #1d2746; }
+/* Encabezado, avisos y contenido usan el mismo ancho, así quedan alineados */
+.cab-in, main, .aviso { width: min(var(--ancho), 100% - 2 * var(--borde)); margin-inline: auto; }
+.cab-in { display: flex; gap: 18px; align-items: center; }
+.luna { width: 88px; height: 88px; flex: none; }
+.luna-halo { fill: rgba(241, 233, 210, .07); }
+.luna-sombra { fill: #28335c; }
 .luna-luz { fill: var(--moon); transition: d .7s ease; }
-.luna-borde { fill: none; stroke: #3b4772; stroke-width: 1; }
+.luna-borde { fill: none; stroke: #7887bd; stroke-width: 1.2; }
+.pct { margin: 0 0 0 auto; text-align: right; }
+.pct b { display: block; font: 600 40px/1 Fraunces, Georgia, serif; color: var(--moon); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pct span { color: var(--muted); font-size: 14px; }
 h1 { font: 600 44px/1.05 Fraunces, Georgia, serif; margin: 0; }
 .sub { margin: 2px 0 0; color: var(--muted); }
 
 /* ---------- Pestañas ---------- */
 .tabs {
-  position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; gap: 4px;
-  padding: 6px max(5vw, 8px); overflow-x: auto;
+  position: sticky; top: 0; z-index: 5; display: flex; gap: 4px;
+  padding: 6px max(var(--borde), (100% - var(--ancho)) / 2); overflow-x: auto;
   background: rgba(12, 18, 34, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
 }
 .tabs a {
-  flex: none; display: flex; align-items: center; min-height: 44px; padding: 0 16px;
+  flex: none; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
   border-radius: 999px; color: var(--muted); text-decoration: none; font-weight: 500;
 }
 .tabs a[aria-current="page"] { background: var(--panel2); color: var(--ink); }
+.tabs svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tabs a[aria-current="page"] svg { stroke: var(--acc); }
 
 /* ---------- Estructura general ---------- */
-main { max-width: 760px; margin: 0 auto; padding: 16px max(4vw, 14px) 56px; }
+main { padding: 16px 0 56px; }
 .vista { display: grid; gap: 16px; }
 .vista[hidden] { display: none; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 20px; }
@@ -68,7 +80,7 @@ p { margin: 0 0 10px; }
 .nota { color: var(--muted); font-size: 14px; }
 .bloque { display: block; }
 .lbl { display: block; font-weight: 500; margin: 16px 0 8px; }
-.aviso { max-width: 728px; margin: 12px auto 0; padding: 12px 16px; border-radius: 12px; background: #3a2722; color: var(--ink); }
+.aviso { margin-top: 12px; padding: 12px 16px; border-radius: 12px; background: #3a2722; color: var(--ink); }
 .aviso[hidden] { display: none; }
 
 /* Llamado a hacer el cierre (aparece de noche) */
@@ -230,17 +242,31 @@ details.anio[open] > summary { margin-bottom: 4px; }
 
 pre, .scroll { overflow-x: auto; }
 
+/* ---------- Dos columnas en la computadora ---------- */
+/* Las tarjetas de una vista "dos" van de a pares; lo que no es tarjeta y las tarjetas "ancho" ocupan toda la fila. */
+@media (min-width: 1000px) {
+  :root { --ancho: 1120px; }
+  .dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dos > :not(.card), .dos > .ancho { grid-column: 1 / -1; }
+  #v-estudiar { align-items: start; }
+  .materias { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+}
+
 /* ---------- Celular ---------- */
 @media (max-width: 600px) {
-  h1 { font-size: 36px; }
-  .luna { width: 56px; height: 56px; }
+  h1 { font-size: 34px; }
+  .sub { font-size: 14px; }
+  .cab-in { gap: 14px; }
+  .luna { width: 62px; height: 62px; }
+  .pct b { font-size: 28px; }
+  .pct span { font-size: 13px; }
   .tabs {
-    position: fixed; top: auto; bottom: 0; left: 0; right: 0; justify-content: space-around; gap: 0;
+    position: fixed; top: auto; bottom: 0; left: 0; right: 0; gap: 2px;
     padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); border-bottom: 0; border-top: 1px solid var(--line);
   }
-  .tabs a { padding: 0 7px; font-size: 14px; }
-  body { padding-bottom: 72px; }
-  .toast { bottom: 88px; }
+  .tabs a { flex: 1 1 0; flex-direction: column; justify-content: center; gap: 2px; min-height: 54px; padding: 4px 0; border-radius: 12px; font-size: 13px; }
+  body { padding-bottom: 80px; }
+  .toast { bottom: 96px; }
   .numeros { gap: 6px; }
   .num { padding: 10px; }
   .num b { font-size: 18px; white-space: normal; }

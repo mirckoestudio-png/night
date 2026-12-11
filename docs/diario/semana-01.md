@@ -132,6 +132,17 @@ Claude ahora tiene recetas propias para estudiar con vos: `/tutor`, `/feynman`, 
 
 Pregunta para pensar: si una tarjeta está en la caja 2 (vuelve a los 7 días) y la contestás bien, ¿cuándo vuelve? (Respuesta abajo.)
 
+## 10. Rediseño, parte 1: la base (2026-12-11)
+
+Elegiste mantener la noche y la luna, pero con más orden, y que Night ande igual de bien en el celular y en la computadora. La base cambia las 6 pestañas a la vez:
+
+1. **Todo usa el mismo ancho.** En `estilo.css` hay una **variable**, `--ancho`, que funciona como una celda de Excel a la que otras celdas apuntan: el encabezado, las pestañas, los avisos y las tarjetas leen ese valor. Si cambia, todo se mueve junto y nada queda desalineado.
+2. **Dos columnas en la computadora.** Una **media query** es una regla que solo vale si la pantalla mide cierto ancho o más. Desde 1000 px, `--ancho` pasa de 760 a 1120 px y las vistas con la clase `dos` ponen sus tarjetas de a pares. Las tarjetas con la clase `ancho` (por ejemplo, Documentos) ocupan toda la fila.
+3. **La luna se ve aunque esté vacía,** y al lado aparece el porcentaje del día. Es la misma cuenta de la sección 5.
+4. **Las pestañas tienen ícono.** En el celular el ícono va arriba del nombre, así entran las 6 aunque la pantalla mida 360 px.
+
+Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar de 1120, ¿cuántas líneas de `estilo.css` hay que cambiar? (Respuesta abajo.)
+
 ## Glosario
 
 | Palabra | Qué significa |
@@ -146,8 +157,12 @@ Pregunta para pensar: si una tarjeta está en la caja 2 (vuelve a los 7 días) y
 | **Habilidad (skill)** | Una receta escrita que Claude sigue para una tarea, como `/repaso` |
 | **Gancho (hook)** | Algo que pasa solo en un momento fijo, como antes de cada commit |
 | **Falso positivo** | Cuando un control avisa de un problema que en realidad no existe |
+| **Variable (de CSS)** | Un valor con nombre, como `--ancho`, que muchas reglas usan. Se cambia en un solo lugar |
+| **Media query** | Una regla de estilo que solo vale en pantallas de cierto tamaño |
 
 ---
+
+*Respuesta de la sección 10:* una sola: la línea de `--ancho` dentro de la media query. Para eso sirven las variables.
 
 *Respuesta de la sección 9:* sube a la caja 3, que espera 14 días.
 

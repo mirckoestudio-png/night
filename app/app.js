@@ -139,7 +139,7 @@ function dibujarLuna(f) {
     d = `M${cx} ${cy - r}A${r} ${r} 0 0 1 ${cx} ${cy + r}A${rx} ${r} 0 0 ${barrido} ${cx} ${cy - r}Z`;
   }
   $('luna-luz').setAttribute('d', d);
-  $('luna').setAttribute('aria-label', 'Tu luna de hoy: ' + Math.round(f * 100) + ' % del día cumplido');
+  $('luna-num').textContent = Math.round(f * 100) + ' %';
 }
 
 /* ---------- 7. Pantalla HOY ---------- */
@@ -594,7 +594,7 @@ function itemMateria(m) {
 function tarjetaMaterias(c) {
   const plan = c.planes.find(p => p.id === Car.plan) || c.planes[0];
   const total = plan.bloques.reduce((n, b) => n + b.materias.length, 0);
-  const card = el('article', { className: 'card' },
+  const card = el('article', { className: 'card ancho' },
     el('h2', { textContent: 'Materias' }),
     c.planes.length > 1 && chipsSueltos('car-plan', 'Qué tecnicatura ver', c.planes.map(p => ({ texto: p.texto, valor: p.id })), plan.id, v => {
       Car.plan = v; recordar('night-plan-undec', v); renderCarreras();
@@ -651,7 +651,7 @@ function tarjetaDocumentos(docs) {
       : vistos ? vistos + (vistos === 1 ? ' documento' : ' documentos') + ' con «' + texto + '».'
       : 'No encontré nada con «' + texto + '». Probá con otra palabra.';
   };
-  return el('article', { className: 'card', id: 'car-docs' },
+  return el('article', { className: 'card ancho', id: 'car-docs' },
     el('h2', { textContent: 'Documentos' }),
     el('p', { textContent: 'Todo lo que hay en los sitios de la carrera, en un solo lugar. Tocá un grupo para abrirlo o buscá por palabra.' }),
     buscar, cuenta, ...grupos);
@@ -663,7 +663,7 @@ function vistaCarrera(c) {
   nueva.setAttribute('aria-label', 'Nueva tarea para esta carrera');
   const i = c.ingreso;
   return [
-    el('article', { className: 'card' },
+    el('article', { className: 'card ancho' },
       el('p', { className: 'etiqueta', textContent: c.universidad }),
       el('h2', { textContent: c.nombre }),
       el('p', { textContent: c.resumen }),
@@ -686,14 +686,14 @@ function vistaCarrera(c) {
       ...i.parrafos.map(t => el('p', { textContent: t })),
       ...i.bloques.map(b => el('div', null, el('h3', { textContent: b.titulo }), listaSimple(b.items))),
       el('div', { className: 'fila' }, ...i.links.map(enlaceBoton))),
-    docs.length > 0 && tarjetaDocumentos(docs),
-    tarjetaMaterias(c),
     el('article', { className: 'card' },
       el('h2', { textContent: 'Contacto' }),
       el('ul', { className: 'contactos' }, ...c.contacto.mails.map(m => el('li', null,
         el('span', { className: 'nota bloque', textContent: m.para }),
         el('a', { href: 'mailto:' + m.mail, textContent: m.mail })))),
       ...c.contacto.notas.map(t => el('p', { className: 'nota', textContent: t }))),
+    docs.length > 0 && tarjetaDocumentos(docs),
+    tarjetaMaterias(c),
   ].filter(Boolean);
 }
 
@@ -753,6 +753,7 @@ function renderCarreras() {
   if (Car.dibujo !== clave) {
     Car.dibujo = clave;
     elegir('car-elegir', Car.vista);
+    $('car-contenido').classList.toggle('dos', Car.vista !== 'comparar');
     $('car-contenido').replaceChildren(...(Car.vista === 'comparar' ? vistaComparar() : vistaCarrera(CARRERAS[Car.vista])));
   }
   renderChecks();

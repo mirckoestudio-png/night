@@ -20,6 +20,7 @@
 <header class="cab">
   <div class="cab-in">
     <svg id="luna" class="luna" viewBox="0 0 48 48" role="img" aria-label="Tu luna de hoy">
+      <circle cx="24" cy="24" r="24" class="luna-halo"/>
       <circle cx="24" cy="24" r="20" class="luna-sombra"/>
       <path id="luna-luz" class="luna-luz" d=""/>
       <circle cx="24" cy="24" r="20" class="luna-borde"/>
@@ -28,23 +29,24 @@
       <h1>Night</h1>
       <p id="fecha-larga" class="sub"></p>
     </div>
+    <p class="pct"><b id="luna-num">0 %</b><span>día cumplido</span></p>
   </div>
 </header>
 
 <nav class="tabs" id="tabs" aria-label="Secciones">
-  <a href="#hoy" data-v="hoy">Hoy</a>
-  <a href="#estudiar" data-v="estudiar">Estudiar</a>
-  <a href="#cierre" data-v="cierre">Cierre</a>
-  <a href="#semana" data-v="semana">Semana</a>
-  <a href="#plan" data-v="plan">Plan</a>
-  <a href="#carreras" data-v="carreras">Carreras</a>
+  <a href="#hoy" data-v="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><circle cx="12" cy="15" r="1.5"/></svg>Hoy</a>
+  <a href="#estudiar" data-v="estudiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/></svg>Estudiar</a>
+  <a href="#cierre" data-v="cierre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"/></svg>Cierre</a>
+  <a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20v-8M12 20V5M18 20v-5M3 20h18"/></svg>Semana</a>
+  <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></svg>Plan</a>
+  <a href="#carreras" data-v="carreras"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c3.5 2.5 8.5 2.5 12 0v-4.5M22 9.5V15"/></svg>Carreras</a>
 </nav>
 
 <p id="aviso" class="aviso" hidden></p>
 
 <main>
   <!-- ============ HOY ============ -->
-  <section id="v-hoy" class="vista">
+  <section id="v-hoy" class="vista dos">
     <a id="llamado-cierre" class="llamado" href="#cierre" hidden>
       <b>Es de noche: hacé tu cierre</b>
       <span>Cinco minutos para cerrar el día y elegir las prioridades de mañana.</span>
@@ -78,7 +80,7 @@
       </details>
     </article>
 
-    <article class="card">
+    <article class="card ancho">
       <h2>Captura rápida</h2>
       <form id="form-captura">
         <div class="campo-mic">
@@ -97,7 +99,7 @@
   </section>
 
   <!-- ============ ESTUDIAR ============ -->
-  <section id="v-estudiar" class="vista" hidden>
+  <section id="v-estudiar" class="vista dos" hidden>
     <form class="card" id="form-sesion">
       <p class="etiqueta">Sesión de estudio</p>
       <h2>¿Qué vas a estudiar?</h2>
@@ -144,7 +146,7 @@
       <div class="fila"><button type="button" class="btn sec" id="rehacer">Rehacer el cierre</button></div>
     </article>
 
-    <div id="cierre-flujo" class="vista">
+    <div id="cierre-flujo" class="vista dos">
       <article class="card">
         <p class="etiqueta">Paso 1 de 4</p>
         <h2>Tu día en números</h2>
@@ -198,7 +200,7 @@
   </section>
 
   <!-- ============ SEMANA ============ -->
-  <section id="v-semana" class="vista" hidden>
+  <section id="v-semana" class="vista dos" hidden>
     <div class="numeros cuatro" id="sem-numeros"></div>
     <article class="card">
       <h2>Minutos de estudio, últimos 7 días</h2>
@@ -208,15 +210,15 @@
       <h2>En qué temas pusiste tu tiempo</h2>
       <div id="sem-temas" class="barras"></div>
     </article>
-    <article class="card">
+    <article class="card ancho">
       <h2>Tus cierres</h2>
       <ul id="sem-cierres" class="lista"></ul>
     </article>
   </section>
 
   <!-- ============ PLAN ============ -->
-  <section id="v-plan" class="vista" hidden>
-    <article class="card">
+  <section id="v-plan" class="vista dos" hidden>
+    <article class="card ancho">
       <h2>Tu plan hasta marzo</h2>
       <p>Diciembre y enero: construir Night, aprender las bases y estudiar el cuadernillo del ingreso. Del 10 de febrero al 15 de marzo, el curso de ingreso de la LAyGD es la prioridad: Night se usa, no se construye.</p>
       <div class="scroll">

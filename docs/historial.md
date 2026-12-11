@@ -77,3 +77,11 @@ Las entradas nuevas van al final, con la fecha en negrita.
     - `docs/proximo-paso.md`, que el gancho de inicio muestra al empezar cada sesión.
   - El "cerebro" en una app quedó en la hoja de ruta como la pestaña "Cerebro" de Night.
   - Se sumó `.gitignore` con `.obsidian/`, por si la persona abre el repositorio con Obsidian.
+
+- **2026-12-11:** empezó el rediseño visual de Night. La persona eligió "la misma noche, mejor" y que ande igual en el celular y en la computadora (no dijo qué pantalla le molesta más). Se le propusieron 4 pasos: la base, Hoy, Plan y Carreras. Quedó hecha **la base**:
+  - encabezado, pestañas, avisos y tarjetas comparten el ancho (`--ancho`) y quedan alineados;
+  - desde 1000 px, dos columnas de hasta 1120 px (clases `dos` y `ancho`); Comparar sigue en una columna;
+  - la luna es más grande, se ve aunque esté vacía y muestra el porcentaje del día;
+  - las pestañas tienen ícono (en el celular, arriba del nombre; entran en 360 px);
+  - en Carreras, Contacto pasó arriba de Documentos y Materias.
+  Se probó en 390, 700 y 1280 px: sin errores y sin desplazamiento hacia los costados. `/ponytail-review` no estaba cargado en la sesión.
