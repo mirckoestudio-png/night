@@ -128,7 +128,7 @@ Claude ahora tiene recetas propias para estudiar con vos: `/tutor`, `/feynman`, 
 
 1. **Las tarjetas de repaso son una tabla.** Cada tarjeta es una fila con columnas: `id`, `tema`, `pregunta`, `respuesta`, `caja` y `proxima` (la fecha en que vuelve). "Qué tengo que repasar hoy" es, en SQL, `SELECT * FROM tarjetas WHERE proxima <= '2026-12-12'`. Por eso las fechas van como AAAA-MM-DD: así, ordenar el texto es lo mismo que ordenar las fechas.
 2. **La consola de SQL usa SQLite**, la base de datos que tienen adentro casi todos los celulares. Cada vez que corrés una consulta, arma la base de cero con `estudios/sql/datos.sql`. Así podés borrar todo sin miedo.
-3. **El guardián de privacidad busca patrones**, no entiende el texto. Busca "dos números, punto, tres números, punto, tres números", que es la forma de un DNI. Por eso a veces se equivoca: un precio grande escrito con puntos tiene la misma forma, y también lo frena. A eso se le llama **falso positivo**.
+3. **El guardián de privacidad busca patrones**, no entiende el texto. Busca "uno o dos números, punto, tres números, punto, tres números", que es la forma de un DNI. Por eso a veces se equivoca: un precio grande escrito con puntos tiene la misma forma, y también lo frena. A eso se le llama **falso positivo**.
 
 Pregunta para pensar: si una tarjeta está en la caja 2 (vuelve a los 7 días) y la contestás bien, ¿cuándo vuelve? (Respuesta abajo.)
 
