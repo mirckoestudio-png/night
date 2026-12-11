@@ -72,6 +72,7 @@ El tablero completo está en `estudios/README.md`.
   - los dos planes de estudio;
   - el aviso de cupos completos;
   - los cuadernillos: se leyeron Matemática y Lógica, y el temario está en `estudios/UNdeC/ingreso/material/`.
+- **2026-12-11: la persona no puede viajar a Chilecito en febrero** para cursar un ingreso presencial. Solo le sirven ingresos virtuales o cercanos. Falta que la UNdeC confirme qué ingreso corresponde a sus carreras a distancia.
 - **Ojo:** el módulo de "Lógica" del ingreso UNdeC es resolución de problemas, no lógica proposicional. La lógica proposicional de la semana 1 sigue igual, porque es la base de SQL.
 
 ## Pendientes

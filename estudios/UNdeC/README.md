@@ -89,6 +89,7 @@ Todavía nada.
 
 ## Pendientes
 
+- [ ] **No podés viajar a Chilecito en febrero.** Hay que preguntarle a la UNdeC si las carreras a distancia tienen un ingreso virtual, y si hay otra instancia además de la de septiembre y octubre.
 - [ ] **Urgente:** ¿ya hiciste la preinscripción? ¿En qué carreras? ¿Completaste los dos pasos?
 - [ ] ¿Hiciste el ingreso virtual de septiembre y octubre de 2026? ¿Lo aprobaste?
 - [ ] Confirmar si la "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos.
