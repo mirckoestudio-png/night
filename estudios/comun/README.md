@@ -4,6 +4,8 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 
 **Para ver todas las materias de las tres carreras comparadas, por familia:** [`mapa-de-materias.md`](mapa-de-materias.md).
 
+**Qué apuntes buscar, en orden:** [`apuntes-a-buscar.md`](apuntes-a-buscar.md). Lo que mandes se usa de referencia para escribir un apunte propio; el original no se sube.
+
 ## Temas que se comparten
 
 | Tema | Dónde aparece | Estado | Apunte |

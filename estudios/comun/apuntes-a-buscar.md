@@ -1,0 +1,85 @@
+# Apuntes para buscar: la lista
+
+- **Carreras:** las tres.
+- **Fuente:** el plan de Night (`docs/plan-2027.md`), el temario del cuadernillo del ingreso LAyGD, los cuadernillos de la UNdeC y los planes de estudio de `estudios/`. Armada el 2026-12-12.
+- **Estado:** en curso. Tildá cada tema cuando le pases material a Claude.
+
+## Cómo funciona
+
+1. Buscás apuntes de universidades sobre un tema de esta lista (teóricos, guías de trabajos prácticos, ejercicios resueltos).
+2. Se los pasás a Claude: **un link de Google Drive** o del sitio de una universidad, **el texto pegado** o **el PDF subido al chat**. Algunas webs no se pueden abrir desde la sesión de Claude: si pasa, pegá el texto o subí el PDF.
+3. Claude los usa **de referencia** y escribe un apunte propio con el formato de Night, más sus tarjetas. **El material de la universidad no se sube** (el repositorio es público): solo queda el link como fuente.
+
+Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UBA, UNLP, UNC, UTN, UNQ y otras), los repositorios abiertos como SEDICI (UNLP), y Khan Academy en español para estadística. Lo ideal: 2 fuentes por tema, una con teoría y otra con ejercicios resueltos.
+
+## 1. Enero: lo que viene en el plan (semanas 4 a 8)
+
+Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
+
+| Semana | Tema | Qué buscar | Para qué |
+|---|---|---|---|
+| 4 | [ ] **SQL II: contar y agrupar** | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
+| 4 | [ ] **Excel: tablas dinámicas y gráficos** | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
+| 4 | [ ] **GeoGebra: primeros pasos** | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
+| 5 | [ ] **SQL III: JOIN y NULL** | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
+| 5 | [ ] **Estadística descriptiva I** | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
+| 6 | [ ] **Normalización** | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
+| 6 | [ ] **Estadística descriptiva II** | Rango, varianza y desvío estándar, cuartiles y percentiles, diagrama de caja (boxplot), valores atípicos | Lo mismo que Estadística I |
+| 7 | [ ] **Subconsultas y CTE** | Una consulta dentro de otra (en el WHERE y en el FROM), WITH (CTE), IN y EXISTS | SQL de nivel intermedio |
+| 7 | [ ] **Probabilidad básica** | Experimento aleatorio, espacio muestral, regla de Laplace, probabilidad de la unión y de la intersección, complemento y probabilidad condicional | Probabilidad Aplicada (LAyGD) y Probabilidad y Estadística (UNdeC) |
+
+## 2. El ingreso de la LAyGD (semanas 5 a 9): es eliminatorio
+
+Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontrás apuntes que usen **Excel o GeoGebra** para estos temas, mejor: el curso trabaja así.
+
+### Unidad 1: modelos funcionales
+
+| Semana | Tema | Qué buscar |
+|---|---|---|
+| 5 | [ ] **Funciones y modelos** | Qué es una función, variable independiente y dependiente, dominio e imagen, cómo leer una tabla y un gráfico |
+| 5 | [ ] **Función lineal** | Pendiente y ordenada al origen, la recta, la ecuación de la recta que pasa por dos puntos, rectas paralelas y perpendiculares, problemas con costo fijo y variable |
+| 6 | [ ] **Función exponencial** | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
+| 6 | [ ] **Función cuadrática** | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
+| 7 | [ ] **Oferta y demanda** | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
+
+### Unidad 2: ecuaciones e inecuaciones
+
+| Semana | Tema | Qué buscar |
+|---|---|---|
+| 7 | [ ] **Del enunciado a la ecuación** | Pasar del lenguaje coloquial al simbólico, problemas con contexto. **También está en el ingreso de la UNdeC** (Lógica, clase 3) |
+| 7 | [ ] **Ecuaciones de primer grado** | Ecuaciones equivalentes, despejar, qué operaciones pueden "romper" una ecuación (dividir por cero, elevar al cuadrado) |
+| 8 | [ ] **Proporcionalidad** | Directa e inversa, regla de tres simple y compuesta, porcentajes y puntos porcentuales |
+| 8 | [ ] **Inecuaciones** | Resolver inecuaciones de primer grado, el cambio de sentido al multiplicar por un negativo, intervalos en la recta |
+| 8 | [ ] **Sistemas de ecuaciones** | Sistemas de 2 ecuaciones con 2 incógnitas: sustitución, igualación, reducción y gráfico, y cuándo no tienen solución o tienen infinitas. **También está en la UNdeC** |
+
+## 3. El ingreso de la UNdeC: solo si te confirman que lo podés hacer a distancia
+
+Hasta que la UNdeC confirme, buscá esto **después** de lo de arriba. La parte de Matemática sirve igual como repaso de base para la LAyGD.
+
+### Matemática: el campo numérico
+
+- [ ] **Los conjuntos numéricos:** naturales, enteros, racionales, irracionales y reales, y para qué existe cada uno.
+- [ ] **Propiedades de las operaciones**, potencias y raíces con sus propiedades.
+- [ ] **Enteros:** valor absoluto, regla de los signos, criterios de divisibilidad, primos y coprimos, MCD y mcm por factorización (con problemas).
+- [ ] **Operaciones combinadas:** el orden en que se resuelven.
+- [ ] **Racionales:** fracciones y sus operaciones, potencias con exponente negativo y fraccionario, simplificar radicales y racionalizar denominadores.
+
+### Lógica: resolución de problemas (no es lógica proposicional)
+
+- [ ] **Pensamiento computacional y sucesiones** de números y de letras.
+- [ ] **Razonamiento abstracto y numérico:** matrices de figuras, porcentajes y cuadros numéricos.
+- [ ] **Acertijos de ingenio:** de trasvasar líquidos, de cruzar un río y cuadrados o triángulos mágicos.
+
+## 4. El 1.er cuatrimestre de la LAyGD (desde el 22/3): para la semana 15
+
+Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace falta antes de marzo.
+
+- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte.
+- [ ] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva).
+- [ ] **Ciencia, Tecnología y Sociedad:** qué es la ciencia y el método científico, y el uso ético de los datos (privacidad).
+
+## Para más adelante (todavía no)
+
+- **LAyGD, 2.º cuatrimestre:** Álgebra Matricial (matrices y determinantes), Elementos de Programación (Python desde cero) e Introducción al AyGD (estadística descriptiva, distribución normal, muestreo y regresión).
+- **UNdeC, 1.er año** (si cursás): Cálculo, Álgebra o Matemática I, Algoritmos y Estructuras de Datos, Probabilidad y Estadística, Sistemas I e Inglés.
+- **Ya tienen apunte** (no hace falta buscar): lógica proposicional, conjuntos, Excel básico, BUSCARX y SUMAR.SI.CONJUNTO, modelado de datos y SQL I. Si encontrás algo mejor de estos temas, pasalo igual y se mejora el apunte.

@@ -50,6 +50,7 @@ El tablero completo está en `estudios/README.md`.
 1. **Ubicarlo.** ¿De qué carrera o ingreso es? Si no está claro, hacé una pregunta corta.
 2. **Guardar el original** en `<carpeta>/ingreso/material/`, o en la materia que corresponda. Usá el nombre `AAAA-MM-DD_tema-corto.ext`. El texto pegado va como `.md`; de un link, anotá la URL y la fecha en la ficha.
    - **El repositorio es PÚBLICO.** Mientras lo sea, no subas PDFs ni material con derechos de autor, ni datos personales (DNI, notas, mails, legajos). Guardá solo el link y tu propio resumen, y avisale a la persona.
+   - **Apuntes de otras universidades** (la persona los busca con la lista `estudios/comun/apuntes-a-buscar.md`): son solo de referencia. Escribí un apunte propio con el formato de Night, anotá el link como fuente, no subas el original y tildá el tema en la lista.
 3. **Preparar el estudio** en `apuntes/`. Cada tema va en un `.md` con:
    - encabezado: carrera o carreras, fuente, fecha y estado (pendiente, estudiado o repasado);
    - un resumen en palabras simples y los conceptos clave;
