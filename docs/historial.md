@@ -127,3 +127,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se revisó la biblioteca de El Tío Tech (se permitió `eltiotech.com` en el entorno "night"). Sirve su base de datos de ejemplo 04 (239 ventas) para las tablas dinámicas y el `GROUP BY` de la semana 4; no se sube al repositorio. Sus libros en PDF no se usan como fuente.
 
 - **2026-12-12:** la persona pasó un curso en video (7 cursos de una plataforma paga, por lo que parece revendidos). Se comparó la lista de módulos con el plan: no agrega temas para el ingreso ni para el 1.er cuatrimestre. No se usa como fuente ni se guarda el link.
+
+- **2026-12-12:** se revisó una biblioteca de programación en Drive (92 carpetas). Lo único abierto y útil para el plan son los módulos de bases de datos de la UOC, que se anotaron con su repositorio oficial en `apuntes-a-buscar.md`. El resto son libros comerciales o temas fuera del plan; el link no se guarda.
