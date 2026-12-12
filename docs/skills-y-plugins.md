@@ -75,6 +75,14 @@ Están anotados en `.claude/settings.json`, del catálogo oficial [`anthropics/c
 - **Por confirmar:** que "apagado por defecto" funcione en la nube. Si en una sesión de estudio ves que está activo, escribí `/ponytail off`.
 - **No anda en la nube:** la barra de costos sobre el chat (el autor avisa que no se ve en sesiones en la nube) y su tablero local (se guarda en una carpeta que se borra).
 - Los números del autor (53 % menos de código) salen de sus propias pruebas: tomalos como una idea, no como una garantía.
+- **Instalado el 2026-12-12** (versión 5.3.3, para este proyecto). Se carga recién en la **sesión siguiente**: ahí `/ponytail-help` lista los comandos.
+
+**Valor y costo** (lo que mide cada comando):
+- `/ponytail-gain` muestra los números de las pruebas del autor (39 tareas): 53 % menos código y 26 % menos costo. No mide este repositorio.
+- `/ponytail-audit` sí mira este repositorio: errores, seguridad, lo que falta probar y lo que sobra. Es un informe largo (gasta bastante del límite); conviene en una sesión dedicada.
+- `/ponytail-debt` lista los atajos que quedaron para después.
+- El **registro de costos** (opción `ledger`, prendida de fábrica) anota costo y tokens de cada sesión en `~/.config/ponytail/band/`, fuera del repositorio. En la nube esa carpeta se borra con el contenedor, así que para ver el costo real de Night conviene mirar el uso en la configuración de tu cuenta de Claude.
+- No se configuró ningún webhook (sus opciones `webhookUrl` y `webhookToken` quedan vacías): nada sale hacia afuera.
 
 ## La memoria entre sesiones (2026-12-11)
 
