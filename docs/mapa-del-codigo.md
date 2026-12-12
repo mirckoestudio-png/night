@@ -77,6 +77,6 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L256 <section> #v-plan
 - L283 <section> #v-carreras
 
-## app/plan.js (98 líneas)
+## app/plan.js (144 líneas)
 
-- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 PLAN_DIAS, L86 semanaDe, L92 promptEstudio
+- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 PLAN_DIAS, L132 semanaDe, L138 promptEstudio

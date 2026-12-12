@@ -36,7 +36,7 @@ const PLAN_ETAPAS = [
   { desde: 15, nombre: 'Transición a la cursada' },
 ];
 
-// La semana 1, día por día. "area" es el tema que se elige solo en Estudiar.
+// Las semanas 1 y 2, día por día. "area" es el tema que se elige solo en Estudiar.
 const PLAN_DIAS = {
   '2026-12-11': {
     area: 'Lógica',
@@ -79,6 +79,52 @@ const PLAN_DIAS = {
     area: 'Excel',
     tema: 'Excel II: tablas, filtros, SI y formato condicional',
     hacer: 'Convertí la planilla del lunes en una tabla (Ctrl+T). Ordená y filtrá. Agregá una columna con =SI(C2>=60;"Bien";"Corto") y pintá en color los días largos con formato condicional.',
+  },
+
+  // Semana 2: modelado de datos y Excel (BUSCARX y SUMAR.SI.CONJUNTO).
+  '2026-12-18': {
+    area: 'Modelado',
+    tema: 'Modelado I: entidades, atributos y qué representa una fila',
+    hacer: 'Hacé una lista de las "cosas" de tu estudio que querrías guardar: carreras, materias, sesiones, trámites. Cada una es una entidad. Para cada una, anotá 4 datos (sus atributos) y completá la frase "cada fila es una ___".',
+    pista: 'Explicame qué es una entidad y un atributo con el ejemplo de una biblioteca, y por qué "¿qué representa una fila?" es la pregunta más importante.',
+  },
+  '2026-12-19': {
+    area: 'Modelado',
+    tema: 'Modelado II: claves primarias y foráneas',
+    hacer: 'A cada entidad de ayer ponele una clave primaria: un dato que nunca se repite. Probá con el nombre y buscá por qué falla. Después agregale a "sesiones" la columna que dice de qué materia es cada una: esa es una clave foránea.',
+    pista: 'Explicame clave primaria y clave foránea con el ejemplo de los pedidos de un negocio, y qué pasa si una clave foránea apunta a algo que no existe.',
+  },
+  '2026-12-20': {
+    area: 'Modelado',
+    tema: 'Repaso con la técnica Feynman (día liviano)',
+    hacer: 'Sin mirar nada, explicale a Claude qué es una entidad, una clave primaria y una clave foránea, como si fuera para un chico de 12 años. Pedile que te marque los errores. Después hacé tus tarjetas en la pestaña Cerebro.',
+    pista: 'En vez de explicarme vos, pedime que yo te explique entidades y claves, y marcame los errores y huecos de mi explicación.',
+  },
+  '2026-12-21': {
+    area: 'Excel',
+    tema: 'Excel III: BUSCARX, la clave foránea de Excel',
+    hacer: 'Hacé una hoja "Materias" con código, nombre y carrera de 5 materias. En tu planilla de sesiones sumá una columna con el código de la materia y traé el nombre con =BUSCARX(código;Materias!A:A;Materias!B:B). Probá con un código que no existe y mirá qué pasa.',
+    extra: 'BUSCARX anda en Google Sheets y en Excel 2021 o más nuevo. Si tu Excel es anterior, usá BUSCARV.',
+    pista: 'Explicame BUSCARX con un ejemplo y qué tiene que ver con las claves foráneas de una base de datos.',
+  },
+  '2026-12-22': {
+    area: 'Modelado',
+    tema: 'Modelado III: relaciones 1 a 1, 1 a muchos y muchos a muchos',
+    hacer: 'Clasificá estos pares: carrera y materias; materia y sesiones; persona y DNI; estudiantes y materias. Para el de muchos a muchos, inventá la tabla del medio. Después dibujá el diagrama entidad-relación de tu estudio.',
+    pista: 'Explicame los tres tipos de relaciones con ejemplos de un club de fútbol, para que después yo clasifique los míos.',
+  },
+  '2026-12-23': {
+    area: 'Excel',
+    tema: 'Excel IV: SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO',
+    hacer: 'En tu planilla de sesiones, sumá los minutos de una materia con =SUMAR.SI.CONJUNTO(columna de minutos;columna de materia;"Lógica"). Después contá las sesiones de 60 minutos o más con CONTAR.SI.CONJUNTO. Al final, sumá una segunda condición, por ejemplo la fecha.',
+    pista: 'Explicame SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO, y mostrame cómo se haría lo mismo en SQL con WHERE y GROUP BY, solo para mirar.',
+  },
+  '2026-12-24': {
+    area: 'Modelado',
+    tema: 'Tu primer diseño: la base de datos de tu estudio (día liviano)',
+    hacer: 'Pasá en limpio tu diseño: entidades, atributos, claves y relaciones. Después pedile a Claude que te muestre las tablas de la base de práctica de SQL (carreras, materias y sesiones) y compará qué hiciste igual y qué distinto. Esa base la usás la semana que viene.',
+    extra: 'Es Nochebuena: con 45 minutos alcanza.',
+    pista: 'Revisá mi diseño de base de datos: si cada tabla tiene clave primaria, si las relaciones están bien y qué representa una fila de cada tabla. Dame pistas primero, no me lo corrijas entero.',
   },
 };
 
