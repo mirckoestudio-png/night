@@ -3,7 +3,7 @@
 - **Carreras:** LAyGD (UNSL). Las de ecuaciones también sirven para el ingreso de la UNdeC.
 - **Fuente:** preguntas **inventadas por Claude**, imitando el estilo de las autoevaluaciones del curso de ingreso 2026 que están en el [sitio de estudiantes](../material/2026-12-11_sitio-estudiantes-laygd-2026.md). No son copias de las preguntas reales.
 - **Fecha:** 2026-12-11
-- **Estado:** pendiente. Hacela cuando llegues a las semanas 5 a 8 de Night, o antes si querés ver qué te espera.
+- **Cuándo:** en las semanas 5 a 8 de Night, o antes si querés ver qué te espera.
 
 **Cómo usarla:** intentá cada pregunta sola. Si te trabás, mirá la pista. Las respuestas están al final: no las mires hasta haber intentado todo.
 

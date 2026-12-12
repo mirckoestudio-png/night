@@ -24,9 +24,9 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - **14. Dictado por voz** (desde L1092): L1095 unir, L1097 prepararMic, L1110 alternarMic
 - **15. Arranque** (desde L1120): L1122 suscribir, L1140 iniciar
 
-## app/carreras.js (529 líneas)
+## app/carreras.js (530 líneas)
 
-- **(inicio)** (desde L1): L11 REPO, L14 FAMILIAS, L26 CARRERAS, L285 COMPARAR, L336 archivo, L337 carpeta, L338 OFICIAL_LAYGD, L339 ESTUDIANTES, L340 sitio, L342 FUENTES, L346 TIPOS, L351 DOCUMENTOS
+- **(inicio)** (desde L1): L11 REPO, L14 FAMILIAS, L26 CARRERAS, L286 COMPARAR, L337 archivo, L338 carpeta, L339 OFICIAL_LAYGD, L340 ESTUDIANTES, L341 sitio, L343 FUENTES, L347 TIPOS, L352 DOCUMENTOS
 
 ## app/cerebro.js (123 líneas)
 

@@ -17,7 +17,7 @@ El protocolo completo está en `CLAUDE.md` ("Protocolo: cuando llega material").
 4. **Leerlo de verdad.** Si es un Drive público, usá el conector de Google Drive. Si es un sitio de la UNdeC o de sites.google.com, se puede abrir desde el entorno "night". Si no lo podés abrir, decilo claro: no resumas lo que no leíste.
 5. **Preparar el estudio** con la habilidad `apunte`. Si el tema está en más de una carrera, va a `estudios/comun/apuntes/` y cada carrera lo enlaza.
 6. **Ejercicios** en `practica/`.
-7. **Actualizar** la ficha `README.md` de la carpeta y su `registro.md`.
+7. **Actualizar** la ficha `README.md` de la carpeta y su `registro.md`. Si hiciste un apunte, va al índice único de `estudios/comun/README.md`; los pendientes de la persona van a `app/carreras.js` (Night → Carreras), no a la ficha.
 8. **Plan y app:** si cambia una fecha o un tema, actualizá `estudios/README.md`, `app/plan.js`, `app/carreras.js` (fechas, pendientes, materias y `DOCUMENTOS`) y `docs/plan-2027.md`. Si tocaste `app/`, republicá Night (ver `CLAUDE.md`).
 9. **No inventar.** Lo que la fuente no confirma se marca **por confirmar**, con su fuente.
 10. **Commit** en español y **push** a la rama de trabajo. Lo que no se sube se pierde.

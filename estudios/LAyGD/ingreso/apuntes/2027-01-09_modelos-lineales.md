@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.2). Vuelve en Cálculo I y en las materias de estadística, como regresión lineal.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.2 y Trabajo Práctico 1, consultado el 2026-12-12. Apoyo: la función lineal del capítulo 2 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP). Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 5 (del 8 al 14 de enero de 2027). Antes: [funciones y modelos](2027-01-08_funciones-y-modelos.md). Para la parte de Excel: [fórmulas y tablas](../../../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md).
 
 ## En palabras simples

@@ -3,7 +3,6 @@
 - **Carreras:** las tres. Es la matemática de las bases de datos: una tabla es un conjunto de filas. LAyGD: que se vea en Introducción al Álgebra está **por confirmar** (el programa 2026 del sitio de estudiantes, que no es oficial, nombra lógica, relaciones y combinatoria, vectores y sistemas).
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más (consultado el 2026-12-12): [Lógica y conjuntos, Facultad de Ingeniería de la Universidad de la República (Uruguay)](https://www.fing.edu.uy/tecnoinf/mvd/cursos/mdl1/material/teo/buceo_noct/mdl1-logicaConjuntos.pdf).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** 15 (Conjuntos I) y 16 de diciembre (Conjuntos II)
 
 ## En palabras simples

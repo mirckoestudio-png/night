@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.3). UNdeC: su ingreso también trabaja ecuaciones (Lógica, clase 3, según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Es base para todas las materias de matemática.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), secciones 2.3.1 a 2.3.3, consultado el 2026-12-12. Apoyo: los capítulos de ecuaciones de [Matemática básica para Ingeniería Agronómica y Forestal](https://sedici.unlp.edu.ar/handle/10915/32437) (UNLP).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 7 (del 22 al 28 de enero de 2027). Antes: [del enunciado a la ecuación](2027-01-24_del-enunciado-a-la-ecuacion.md).
 
 ## En palabras simples

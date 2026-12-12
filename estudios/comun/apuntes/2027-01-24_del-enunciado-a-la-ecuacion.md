@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, secciones 2.1 y 2.2). UNdeC: el módulo Lógica de su ingreso (clase 3) también trabaja problemas con enunciado, entre ellos de edades (según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Sirve para cualquier problema de matemática con texto.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), secciones 2.1 y 2.2, consultado el 2026-12-12. Apoyo: el informe de prácticas [Experiencia de enseñanza en ecuaciones de primer grado y lenguaje coloquial y simbólico](http://hdl.handle.net/11086/550182) (UNC, 2023).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 7 (del 22 al 28 de enero de 2027). Después: [ecuaciones](2027-01-26_ecuaciones.md).
 
 ## En palabras simples

@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.5). UNdeC: su ingreso también los trabaja (Lógica, clase 3, según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Vuelven en Introducción al Álgebra (LAyGD), con el método de Gauss, según el [programa 2025](../../LAyGD/carrera/plan-de-estudios.md) (lo compartieron estudiantes; no es oficial).
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 2.5, consultado el 2026-12-12. Apoyo: el capítulo de sistemas de [Matemática en las Ciencias Naturales](https://sedici.unlp.edu.ar/handle/10915/85078) (UNLP).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 8 (del 29 de enero al 4 de febrero de 2027). Antes: [ecuaciones](2027-01-26_ecuaciones.md).
 
 ## En palabras simples

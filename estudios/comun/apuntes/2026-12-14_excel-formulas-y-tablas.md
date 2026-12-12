@@ -3,7 +3,6 @@
 - **Carreras:** las tres. LAyGD: Excel se usa en el ingreso y en las materias de estadística. Sirve igual en Google Sheets.
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más, la ayuda oficial de Microsoft (consultada el 2026-12-12): [Información general sobre fórmulas en Excel](https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** 14 (Excel I) y 17 de diciembre (Excel II)
 
 ## En palabras simples

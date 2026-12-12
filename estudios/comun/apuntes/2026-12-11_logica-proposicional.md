@@ -3,7 +3,6 @@
 - **Carreras:** las tres. LAyGD: es la Unidad 1 de Introducción al Álgebra (1.er cuatrimestre), según el programa 2026 del sitio de estudiantes, que no es oficial. Para las tecnicaturas de la UNdeC es la base de SQL y de programación.
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más, material público de universidades (consultado el 2026-12-12): [Lógica para Computación, UNSL: semántica proposicional](https://logica.dirinfo.unsl.edu.ar/teorias/logica-prop-2-26.pdf) y [práctica de tablas de verdad, UNQ](https://elementosdeprogramacionylogica.web.unq.edu.ar/wp-content/uploads/2026/03/1.2_Tablas-de-verdad-y-razonamientos_PRACTICA.pdf).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** 11 (Lógica I), 12 (Lógica II) y 13 de diciembre (repaso)
 
 ## En palabras simples

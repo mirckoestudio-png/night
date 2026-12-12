@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.5, y un problema resuelto de la Unidad 2). Es donde se juntan los tres modelos de la unidad.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.5.1 y el problema de utilidad máxima de la sección 2.5, consultado el 2026-12-12. Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 7 (del 22 al 28 de enero de 2027). Antes: los modelos [lineales](2027-01-09_modelos-lineales.md), [exponenciales](2027-01-15_modelos-exponenciales.md) y [cuadráticos](2027-01-17_modelos-cuadraticos.md).
 
 ## En palabras simples

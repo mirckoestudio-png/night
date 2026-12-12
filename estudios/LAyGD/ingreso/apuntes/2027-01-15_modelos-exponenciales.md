@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.3). Vuelve en Cálculo I y en estadística.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.3, el ejemplo de la sección 1.5.2 y las respuestas del Trabajo Práctico 1, consultado el 2026-12-12. Apoyo: la función exponencial del capítulo 2 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP). Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 6 (del 15 al 21 de enero de 2027). Antes: [modelos lineales](2027-01-09_modelos-lineales.md), sobre todo su pregunta 5.
 
 ## En palabras simples

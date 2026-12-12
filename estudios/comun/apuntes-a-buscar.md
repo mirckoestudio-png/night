@@ -2,7 +2,7 @@
 
 - **Carreras:** las tres.
 - **Fuente:** el plan de Night (`docs/plan-2027.md`), el temario del cuadernillo del ingreso LAyGD, los cuadernillos de la UNdeC y los planes de estudio de `estudios/`. Armada el 2026-12-12.
-- **Estado:** en curso. Tildá cada tema cuando le pases material a Claude.
+- **Estado:** en curso. Tildá cada tema cuando le pases material a Claude. Un tema tildado ya tiene apunte: está en el [índice de todos los apuntes](README.md).
 
 ## Cómo funciona
 
@@ -35,8 +35,8 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 | Semana | Tema | Qué buscar | Para qué |
 |---|---|---|---|
 | 4 | [x] **SQL II: contar y agrupar** (ya tiene [apunte](apuntes/2027-01-01_sql-group-by-having.md), con The SQL Booklet) | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
-| 4 | [x] **Excel: tablas dinámicas y gráficos** (ya tiene [apunte](apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md)) | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
-| 4 | [x] **GeoGebra: primeros pasos** (ya tiene [apunte](apuntes/2027-01-07_geogebra-primeros-pasos.md)) | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
+| 4 | [x] **Excel: tablas dinámicas y gráficos** | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
+| 4 | [x] **GeoGebra: primeros pasos** | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
 | 5 | [ ] **SQL III: JOIN y NULL** | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
 | 5 | [ ] **Estadística descriptiva I** | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
 | 6 | [ ] **Normalización** | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
@@ -64,21 +64,21 @@ Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontr�
 
 | Semana | Tema | Qué buscar |
 |---|---|---|
-| 5 | [x] **Funciones y modelos** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md)) | Qué es una función, variable independiente y dependiente, dominio e imagen, cómo leer una tabla y un gráfico |
-| 5 | [x] **Función lineal** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md)) | Pendiente y ordenada al origen, la recta, la ecuación de la recta que pasa por dos puntos, problemas con costo fijo y variable. Las rectas paralelas y perpendiculares no están en el cuadernillo 2027: quedan para Introducción al Álgebra |
-| 6 | [x] **Función exponencial** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md)) | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
-| 6 | [x] **Función cuadrática** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md)) | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
-| 7 | [x] **Oferta y demanda** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md)) | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
+| 5 | [x] **Funciones y modelos** | Qué es una función, variable independiente y dependiente, dominio e imagen, cómo leer una tabla y un gráfico |
+| 5 | [x] **Función lineal** | Pendiente y ordenada al origen, la recta, la ecuación de la recta que pasa por dos puntos, problemas con costo fijo y variable. Las rectas paralelas y perpendiculares no están en el cuadernillo 2027: quedan para Introducción al Álgebra |
+| 6 | [x] **Función exponencial** | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
+| 6 | [x] **Función cuadrática** | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
+| 7 | [x] **Oferta y demanda** | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
 
 ### Unidad 2: ecuaciones e inecuaciones
 
 | Semana | Tema | Qué buscar |
 |---|---|---|
-| 7 | [x] **Del enunciado a la ecuación** (ya tiene [apunte](apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md)) | Pasar del lenguaje coloquial al simbólico, problemas con contexto. **También está en el ingreso de la UNdeC** (Lógica, clase 3) |
-| 7 | [x] **Ecuaciones de primer grado** (ya tiene [apunte](apuntes/2027-01-26_ecuaciones.md)) | Ecuaciones equivalentes, despejar, qué operaciones pueden "romper" una ecuación (dividir por cero, elevar al cuadrado) |
-| 8 | [x] **Proporcionalidad** (ya tiene [apunte](apuntes/2027-01-29_proporcionalidad.md)) | Directa e inversa, regla de tres simple y compuesta, porcentajes y puntos porcentuales |
-| 8 | [x] **Inecuaciones** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md)) | Resolver inecuaciones de primer grado, el cambio de sentido al multiplicar por un negativo, intervalos en la recta |
-| 8 | [x] **Sistemas de ecuaciones** (ya tiene [apunte](apuntes/2027-02-02_sistemas-de-ecuaciones.md)) | Sistemas de 2 ecuaciones con 2 incógnitas: sustitución, igualación, reducción y gráfico, y cuándo no tienen solución o tienen infinitas. **También está en la UNdeC** |
+| 7 | [x] **Del enunciado a la ecuación** | Pasar del lenguaje coloquial al simbólico, problemas con contexto. **También está en el ingreso de la UNdeC** (Lógica, clase 3) |
+| 7 | [x] **Ecuaciones de primer grado** | Ecuaciones equivalentes, despejar, qué operaciones pueden "romper" una ecuación (dividir por cero, elevar al cuadrado) |
+| 8 | [x] **Proporcionalidad** | Directa e inversa, regla de tres simple y compuesta, porcentajes y puntos porcentuales |
+| 8 | [x] **Inecuaciones** | Resolver inecuaciones de primer grado, el cambio de sentido al multiplicar por un negativo, intervalos en la recta |
+| 8 | [x] **Sistemas de ecuaciones** | Sistemas de 2 ecuaciones con 2 incógnitas: sustitución, igualación, reducción y gráfico, y cuándo no tienen solución o tienen infinitas. **También está en la UNdeC** |
 
 ## 3. El ingreso de la UNdeC: solo si te confirman que lo podés hacer a distancia
 

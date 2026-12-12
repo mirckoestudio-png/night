@@ -10,7 +10,7 @@ Recibís uno o más archivos de `estudios/`. Para cada uno:
 
 1. **Contenido.** Resolvé vos cada ejercicio y cada pregunta de práctica, de cero, sin mirar la respuesta del archivo. Después comparalas. Si es SQL, corré las consultas con `python3 .claude/skills/sql/consultar.py "<consulta>"` y compará el resultado real con el que dice el archivo.
 2. **Explicaciones.** Marcá lo que esté mal, lo que sea confuso o lo que use tecnicismos sin explicar.
-3. **Formato** (ver `.claude/skills/apunte/SKILL.md`): encabezado con carreras, fuente, fecha y estado; resumen simple; ejemplo; 5 preguntas; las respuestas al final, después de `---`.
+3. **Formato** (ver `.claude/skills/apunte/SKILL.md`): encabezado con carreras, fuente y fecha (sin "Estado": lo estudiado se marca en Night → Temas); resumen simple; ejemplo; 5 preguntas; las respuestas al final, después de `---`.
 4. **Privacidad.** Nada de DNI, mails personales, nombres de estudiantes ni texto copiado de libros.
 5. **Fuentes.** Los datos de las instituciones tienen que tener fuente; lo no confirmado, **por confirmar**.
 

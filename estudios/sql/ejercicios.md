@@ -3,7 +3,7 @@
 - **Carreras:** las tres. SQL está en Laboratorio de Datos (LAyGD) y en Bases de Datos I de las dos tecnicaturas.
 - **Fuente:** los datos están en [`datos.sql`](datos.sql). Las carreras y las materias son reales, de los planes de estudio. Las sesiones de estudio son **inventadas** para practicar.
 - **Fecha:** 2026-12-11
-- **Estado:** pendiente. Se usan en las semanas 3 (niveles 1 y 2), 4 (nivel 3) y 5 (niveles 4 y 5) del plan.
+- **Días del plan:** semanas 3 (niveles 1 y 2), 4 (nivel 3) y 5 (niveles 4 y 5). Lo que ya hiciste se marca en Night → Temas.
 
 ## Cómo practicar
 

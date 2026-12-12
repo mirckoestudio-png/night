@@ -3,7 +3,6 @@
 - **Carreras:** las tres. LAyGD: Laboratorio de Datos (2.º año) y las materias de estadística. UNdeC: Bases de Datos I (1.er año de las dos tecnicaturas).
 - **Fuente:** elaboración propia para Night. Base: las fichas 07 ([funciones de agregación](https://thesqlbooklet.com/es/referencia/aggregate-functions/)) y 08 ([GROUP BY y HAVING](https://thesqlbooklet.com/es/referencia/group-by-having/)) de The SQL Booklet, en español, consultadas el 2026-12-12 (el sitio lo pasó la persona ese día). The SQL Booklet usa SQL Server; acá todo está adaptado a SQLite, y las consultas se probaron en la base de práctica de `estudios/sql/` el 2026-12-12.
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 4 (del 1 al 7 de enero). Ejercicios: nivel 3 de [`ejercicios.md`](../../sql/ejercicios.md) (del 10 al 15). Antes conviene repasar el [apunte de SQL I](2026-12-25_sql-select-where-order-by.md).
 
 ## En palabras simples

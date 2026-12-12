@@ -3,7 +3,6 @@
 - **Carreras:** las tres. LAyGD: Laboratorio de Datos (2.º año). UNdeC: Bases de Datos I (1.er año de las dos tecnicaturas).
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 3) y de la base de práctica de `estudios/sql/` (las consultas de este apunte se probaron ahí el 2026-12-12). Para leer más: [la documentación de SELECT de SQLite](https://www.sqlite.org/lang_select.html) (en inglés) y [SQLBolt](https://sqlbolt.com/), ejercicios interactivos (en inglés).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** del 25 al 30 de diciembre. Ejercicios: niveles 1 y 2 de [`ejercicios.md`](../../sql/ejercicios.md)
 
 ## En palabras simples

@@ -95,20 +95,13 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
 Del ingreso, todavía nada: primero hay que confirmar a qué ingreso vas.
-- Apuntes de base, en `comun/` (sirven para las tres carreras): [lógica](../comun/apuntes/2026-12-11_logica-proposicional.md), [conjuntos](../comun/apuntes/2026-12-15_conjuntos.md), [Excel básico](../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md), [BUSCARX y SUMAR.SI.CONJUNTO](../comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md), [modelado de datos](../comun/apuntes/2026-12-18_modelado-de-datos.md), [SQL I](../comun/apuntes/2026-12-25_sql-select-where-order-by.md) y [SQL II](../comun/apuntes/2027-01-01_sql-group-by-having.md). Modelado y SQL son la base de Bases de Datos I.
-- Para el módulo de Lógica del ingreso (clase 3, ecuaciones y sistemas), también en `comun/`: [del enunciado a la ecuación](../comun/apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md), [ecuaciones](../comun/apuntes/2027-01-26_ecuaciones.md), [proporcionalidad](../comun/apuntes/2027-01-29_proporcionalidad.md) y [sistemas de ecuaciones](../comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md). Se escribieron con el cuadernillo de la LAyGD.
+- Apuntes: están todos en el [índice de apuntes](../comun/README.md). Para estas carreras sirven lógica, conjuntos, Excel, modelado y SQL (la base de Bases de Datos I), y para la clase 3 del módulo de Lógica del ingreso, los de ecuaciones y sistemas.
 
 ### Ingreso: práctica (`ingreso/practica/`)
 Todavía nada.
 
 ## Pendientes
 
-- [ ] **Te toca el ingreso de febrero (1 al 26/2) y no podés viajar a Chilecito.** Hay que confirmar con la UNdeC si para las carreras a distancia se hace por el campus. Mientras tanto, revisá si en el campus ya aparece un aula del curso de ingreso 2027.
-- [ ] Ojo: el ingreso de febrero de la UNdeC **se superpone** con el de la LAyGD (10/2 al 15/3). Cuando se confirme la modalidad, hay que ajustar el plan de Night.
-- [x] Preinscripción (paso 1): hecha el 4/9/2026, fecha aproximada, en Ciencia de Datos y en Desarrollo Web. Ya tenés acceso al campus.
-- [ ] **Paso 2:** mandar la documentación digital a docdigital@undec.edu.ar. No se había mandado; la persona la manda el 2026-12-12.
-- [x] Ingreso virtual de septiembre y octubre de 2026: no lo hiciste.
-- [x] La "tecnicatura en análisis y bases de datos" es la Tecnicatura Universitaria en Ciencia de Datos (confirmado el 2026-12-11).
-- [ ] Preguntar si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos.
-- [ ] Si te confirman el lugar: hacer los apuntes de Matemática, Lógica y Vida Universitaria, y sumarlos al plan con la fecha que den.
-- [ ] ¿Vas a hacer las dos tecnicaturas o una sola?
+Lo que tenés que hacer está en un solo lugar: **Night → Carreras → UNdeC → Qué tenés que hacer**. Ahí lo tildás y queda guardado. (Para Claude: los datos están en `pendientes`, en `app/carreras.js`.)
+
+Ya está hecho: la preinscripción (paso 1, el 4/9/2026, fecha aproximada) en las dos tecnicaturas, con acceso al campus. El ingreso virtual de septiembre y octubre de 2026 no lo hiciste. La "tecnicatura en análisis y bases de datos" es la de Ciencia de Datos (confirmado el 2026-12-11). Ojo: el ingreso de febrero (1 al 26/2) **se superpone** con el de la LAyGD (10/2 al 15/3) y no podés viajar a Chilecito.

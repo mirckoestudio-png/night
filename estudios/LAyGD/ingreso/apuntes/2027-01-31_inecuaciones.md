@@ -3,7 +3,6 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.5, y varios problemas del Trabajo Práctico 2). Vuelve en Cálculo I.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 2.5 y Trabajo Práctico 2, consultado el 2026-12-12. Apoyo: las inecuaciones del capítulo 1 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** semana 8 (del 29 de enero al 4 de febrero de 2027). Antes: [ecuaciones](../../../comun/apuntes/2027-01-26_ecuaciones.md) y [oferta y demanda](2027-01-22_oferta-y-demanda.md).
 
 ## En palabras simples

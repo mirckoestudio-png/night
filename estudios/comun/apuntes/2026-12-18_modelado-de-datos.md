@@ -3,7 +3,6 @@
 - **Carreras:** las tres. Es la base de Bases de Datos I (las dos tecnicaturas de la UNdeC) y de Laboratorio de Datos (LAyGD).
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 2) y de `docs/plan-2027.md`. Para leer más, material público de universidades (consultado el 2026-12-12): [Teórico de Entidad-Relación, Universidad Nacional de Río Cuarto](https://www.evelia.unrc.edu.ar/evelia/archivos/idAula5086375488/materiales/teoricos/Teorico_2_Entidad-Relacion_.pdf) y [Introducción al diseño de bases de datos, UOC (acceso abierto)](https://openaccess.uoc.edu/bitstream/10609/200/6/Bases%20de%20datos_M%c3%b3dulo4_Introducci%c3%b3n%20al%20dise%c3%b1o%20de%20bases%20de%20datos.pdf).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** 18 (Modelado I), 19 (Modelado II), 20 (repaso), 22 (Modelado III) y 24 de diciembre (tu primer diseño)
 
 ## En palabras simples

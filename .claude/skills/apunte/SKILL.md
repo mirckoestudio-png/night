@@ -8,7 +8,8 @@ description: Escribe un apunte de estudio con el formato de Night (encabezado, r
 ## Dónde va
 
 - En `estudios/<carpeta>/.../apuntes/AAAA-MM-DD_tema-corto.md` (minúsculas, guiones, sin tildes).
-- Si el tema sirve para más de una carrera o ingreso (matemática, lógica, estadística, SQL, comprensión de textos), va en `estudios/comun/apuntes/` y desde cada carrera se pone un link. Lo que se repite se estudia una sola vez.
+- Si el tema sirve para más de una carrera o ingreso (matemática, lógica, estadística, SQL, comprensión de textos), va en `estudios/comun/apuntes/`. Lo que se repite se estudia una sola vez.
+- **Sumalo al índice de todos los apuntes**, en `estudios/comun/README.md`, y a ningún otro lado: las fichas de las carreras solo enlazan ese índice. Si el tema está en `estudios/comun/apuntes-a-buscar.md`, tildalo ahí.
 
 ## Plantilla
 
@@ -18,7 +19,7 @@ description: Escribe un apunte de estudio con el formato de Night (encabezado, r
 - **Carreras:** <LAyGD / Ciencia de Datos / Desarrollo Web / ingreso…>
 - **Fuente:** <link y fecha de consulta, o "lo mandó la persona el AAAA-MM-DD">
 - **Fecha:** AAAA-MM-DD
-- **Estado:** pendiente | estudiado | repasado
+- **Días del plan:** <semana y días de PLAN_DIAS, si ya los tiene>
 
 ## En palabras simples
 <3 a 6 oraciones, como para alguien que nunca lo vio. Sin tecnicismos sin explicar.>
@@ -46,6 +47,8 @@ description: Escribe un apunte de estudio con el formato de Night (encabezado, r
 ```
 
 ## Reglas
+
+- No lleva "Estado": lo que la persona ya estudió se marca en Night → Temas, que es el único lugar.
 
 - Escribilo en español rioplatense, con vos, y con formas neutras.
 - Explicá con tus palabras: **no copies** párrafos del material (el repositorio es público y el material tiene derechos de autor).

@@ -3,7 +3,6 @@
 - **Carreras:** las tres. LAyGD: Excel se usa en el ingreso y en las materias de estadística. Son el puente entre Excel y las bases de datos.
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 2). Ayuda oficial de Microsoft (consultada el 2026-12-12): [Función BUSCARX](https://support.microsoft.com/es-es/Excel/functions/xlookup-function) y [Sumar valores con varias condiciones](https://support.microsoft.com/es-es/excel/sum-values-based-on-multiple-conditions).
 - **Fecha:** 2026-12-12
-- **Estado:** pendiente
 - **Días del plan:** 21 (Excel III) y 23 de diciembre (Excel IV)
 
 ## En palabras simples
