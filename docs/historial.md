@@ -139,3 +139,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se revisó el Repositorio Digital de la UNC (se permitió `rdu.unc.edu.ar` en el entorno "night"). Se anotó en `apuntes-a-buscar.md` la Guía de Probabilidad y Estadística 2026 de la FCEFyN para las semanas 5 a 7 (sus unidades 1 y 2), 4 informes de prácticas docentes sobre funciones y ecuaciones como apoyo, y un libro abierto de álgebra lineal para más adelante. La DLMF del NIST se descartó: es de nivel de posgrado.
 
 - **2026-12-12:** se revisaron los Libros de Cátedra de SEDICI (UNLP), con `sedici.unlp.edu.ar` permitido en el entorno "night" y leídos por OAI. Se anotaron en `apuntes-a-buscar.md` tres libros de matemática con el nivel del ingreso (funciones, inecuaciones, ecuaciones y sistemas), uno de probabilidad con resoluciones y, para el 1.er cuatrimestre, libros de lógica, álgebra y análisis.
+
+- **2026-12-12:** la persona pasó 5 links de la LAyGD. Ya estaban todos en Night desde el 11/12, salvo la página oficial del plan (planesestudio.unsl.edu.ar), que no se puede leer desde acá porque solo anda por http.
