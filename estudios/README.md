@@ -6,9 +6,9 @@ Acá se organiza todo lo que estudiás para cada carrera y cada ingreso. Cada ca
 
 | Carpeta | Qué es | Ingreso | Estado |
 |---|---|---|---|
-| [`LAyGD/`](LAyGD/README.md) | Licenciatura en Análisis y Gestión de Datos, Universidad Nacional de San Luis (UNSL), a distancia | **Virtual, del 10/2 al 15/3/2027.** Obligatorio y eliminatorio | Datos, plan de estudios y temario del ingreso confirmados |
+| [`LAyGD/`](LAyGD/README.md) | Licenciatura en Análisis y Gestión de Datos, Universidad Nacional de San Luis (UNSL), a distancia | **Virtual, del 10/2 al 15/3/2027.** Obligatorio y eliminatorio | Datos, plan de estudios y temario del ingreso confirmados. Apuntes del cuadernillo completos |
 | [`UNdeC/`](UNdeC/README.md) | Universidad Nacional de Chilecito: Tecnicaturas Universitarias en Desarrollo Web y en Ciencia de Datos, las dos a distancia | **Te toca el de febrero: del 1 al 26/2/2027.** Falta saber si para las carreras a distancia es virtual (no podés viajar) | Preinscripción hecha el 4/9/2026 en las dos tecnicaturas, con acceso al campus. Falta confirmar la documentación (paso 2) |
-| [`comun/`](comun/README.md) | Temas que sirven para más de una carrera | No aplica | Lista de temas compartidos, sin apuntes todavía |
+| [`comun/`](comun/README.md) | Temas que sirven para más de una carrera | No aplica | 15 apuntes: lógica, conjuntos, Excel, GeoGebra, modelado, SQL I y II, y la Unidad 2 del cuadernillo de la LAyGD. El índice de **todos** los apuntes está en su [ficha](comun/README.md) |
 
 ## Dentro de cada carrera
 

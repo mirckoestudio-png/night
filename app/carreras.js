@@ -326,7 +326,8 @@ const COMPARAR = {
 // DOCUMENTOS: acceso directo a todo lo que hay en los sitios de
 // cada carrera (revisado el 2026-12-11).
 // - fuente: 'oficial' (de la universidad), 'estudiantes' (del sitio de
-//   estudiantes de la LAyGD, que NO es oficial) o 'tuyo' (tus apuntes).
+//   estudiantes de la LAyGD, que NO es oficial). Tus apuntes no van acá:
+//   están en la pestaña Cerebro, que los arma solos desde estudios/.
 // - tipo: pdf, video, carpeta, pagina, doc, presentacion.
 // - Un documento puede tener su propia fuente, distinta de la del grupo.
 // Los libros con derechos de autor que hay en esas carpetas
@@ -341,7 +342,6 @@ const sitio = nombre => 'https://sites.google.com/view/' + nombre + '/p%C3%A1gin
 const FUENTES = {
   oficial: 'Oficial',
   estudiantes: 'Sitio de estudiantes (no oficial)',
-  tuyo: 'Tus apuntes',
 };
 const TIPOS = {
   pdf: 'PDF', video: 'Video', carpeta: 'Carpeta', pagina: 'Página',
@@ -504,13 +504,6 @@ const DOCUMENTOS = {
       { texto: 'Segundo año', url: sitio('segundo-anio-laygd'), tipo: 'pagina' },
       { texto: 'Tercer año', url: sitio('tercer-anio-laygd'), tipo: 'pagina' },
     ] },
-    { grupo: 'Tus apuntes y prácticas', fuente: 'tuyo', items: [
-      { texto: 'Práctica con el estilo del ingreso (13 preguntas)', url: REPO + 'estudios/LAyGD/ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md', tipo: 'doc' },
-      { texto: 'Qué trae el libro de Matemática 2027', url: REPO + 'estudios/LAyGD/ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md', tipo: 'doc' },
-      { texto: 'Resumen del sitio de estudiantes', url: REPO + 'estudios/LAyGD/ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md', tipo: 'doc' },
-      { texto: 'El plan de estudios, materia por materia', url: REPO + 'estudios/LAyGD/carrera/plan-de-estudios.md', tipo: 'doc' },
-      { texto: 'Comparación de tus tres carreras', url: REPO + 'estudios/comun/mapa-de-materias.md', tipo: 'doc' },
-    ] },
   ],
   undec: [
     { grupo: 'Cuadernillos del curso de ingreso 2027', fuente: 'oficial', items: [
@@ -531,13 +524,6 @@ const DOCUMENTOS = {
       { texto: 'Tecnicatura en Ciencia de Datos', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/', tipo: 'pagina' },
       { texto: 'Tecnicatura en Desarrollo Web', url: 'https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/', tipo: 'pagina' },
       { texto: 'Todas las carreras', url: 'https://www.undec.edu.ar/oferta-academica/', tipo: 'pagina' },
-    ] },
-    { grupo: 'Tus apuntes', fuente: 'tuyo', items: [
-      { texto: 'El curso de ingreso, explicado', url: REPO + 'estudios/UNdeC/ingreso/guia-del-ingreso.md', tipo: 'doc' },
-      { texto: 'Temario de los cuadernillos', url: REPO + 'estudios/UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md', tipo: 'doc' },
-      { texto: 'Ciencia de Datos, materia por materia', url: REPO + 'estudios/UNdeC/tec-ciencia-de-datos/README.md', tipo: 'doc' },
-      { texto: 'Desarrollo Web, materia por materia', url: REPO + 'estudios/UNdeC/tec-desarrollo-web/README.md', tipo: 'doc' },
-      { texto: 'Comparación de tus tres carreras', url: REPO + 'estudios/comun/mapa-de-materias.md', tipo: 'doc' },
     ] },
   ],
 };

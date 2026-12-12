@@ -5,7 +5,7 @@
 Para qué sirve: antes de cambiar algo, mirá acá en qué archivo y en qué líneas está, y abrí solo esa parte.
 Los números son líneas. "L82 agregarFila" quiere decir que la función `agregarFila` empieza en la línea 82.
 
-## app/app.js (1203 líneas)
+## app/app.js (1211 líneas)
 
 - **1. Herramientas chicas** (desde L10): L12 $, L16 el, L23 dos, L25 fechaISO, L26 aFecha, L27 sumarDias, L28 fechaLarga, L29 diaCorto, L30 hoy, L33 suma, L34 promedio, L35 minutosTexto, L43 avisar, L51 mostrarAviso, L52 ocultarAviso
 - **2. El estado: lo que Night sabe ahora** (desde L54): L56 E, L57 TEMAS, L60 filasDe, L61 porCreado, L62 porOrden
@@ -18,23 +18,23 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - **9. Pantalla CIERRE** (desde L300): L305 renderCierre, L323 renderCharla, L327 renderModoIA, L336 errorIA, L342 contextoDelDia, L376 enviarCharla, L406 textoCharla, L413 proponer, L429 guardarCierre, L465 rehacerCierre
 - **10. Pantalla CEREBRO: tu progreso (antes era la pestaña Semana)** (desde L478): L480 barra, L489 racha, L497 renderSemana
 - **10b. Pantalla CEREBRO: repaso, lo que te cuesta y documentos** (desde L534): L540 INTERVALOS, L541 MAZO, L545 estadoTarjetas, L565 despertar, L576 responderTarjeta, L581 renderCerebro, L627 rutaDocumento, L636 abrirDocumento, L644 mdANodos, L715 armarDocumentos
-- **11. Pantalla PLAN** (desde L743): L748 renderPlan, L773 renderTemas
-- **12. Pantalla CARRERAS** (desde L797): L809 recordar, L812 diasHasta, L813 fechaTexto, L814 rangoTexto, L821 estadoFecha, L829 enlaceBoton, L830 chipsSueltos, L842 tablaSimple, L851 listaSimple, L855 seccion, L862 proximaFecha, L878 itemFecha, L888 itemMateria, L898 tarjetaMaterias, L916 sinTildes, L917 itemDocumento, L927 tarjetaDocumentos, L963 vistaCarrera, L1005 vistaComparar, L1029 renderChecks, L1044 marcarPendiente, L1049 agregarTareaCarrera, L1056 renderCarreras
-- **13. Dibujar todo y navegar** (desde L1067): L1069 renderTodo, L1075 VISTAS, L1076 mostrarVista
-- **14. Dictado por voz** (desde L1084): L1087 unir, L1089 prepararMic, L1102 alternarMic
-- **15. Arranque** (desde L1112): L1114 suscribir, L1132 iniciar
+- **11. Pantalla PLAN** (desde L743): L748 renderPlan, L772 diasDeSemana, L780 renderTemas
+- **12. Pantalla CARRERAS** (desde L804): L816 recordar, L819 diasHasta, L820 fechaTexto, L821 rangoTexto, L828 estadoFecha, L836 enlaceBoton, L837 chipsSueltos, L849 tablaSimple, L858 listaSimple, L862 seccion, L869 proximaFecha, L885 itemFecha, L895 itemMateria, L905 tarjetaMaterias, L923 sinTildes, L924 itemDocumento, L934 tarjetaDocumentos, L971 vistaCarrera, L1013 vistaComparar, L1037 renderChecks, L1052 marcarPendiente, L1057 agregarTareaCarrera, L1064 renderCarreras
+- **13. Dibujar todo y navegar** (desde L1075): L1077 renderTodo, L1083 VISTAS, L1084 mostrarVista
+- **14. Dictado por voz** (desde L1092): L1095 unir, L1097 prepararMic, L1110 alternarMic
+- **15. Arranque** (desde L1120): L1122 suscribir, L1140 iniciar
 
-## app/carreras.js (543 líneas)
+## app/carreras.js (529 líneas)
 
-- **(inicio)** (desde L1): L11 REPO, L14 FAMILIAS, L26 CARRERAS, L285 COMPARAR, L335 archivo, L336 carpeta, L337 OFICIAL_LAYGD, L338 ESTUDIANTES, L339 sitio, L341 FUENTES, L346 TIPOS, L351 DOCUMENTOS
+- **(inicio)** (desde L1): L11 REPO, L14 FAMILIAS, L26 CARRERAS, L285 COMPARAR, L336 archivo, L337 carpeta, L338 OFICIAL_LAYGD, L339 ESTUDIANTES, L340 sitio, L342 FUENTES, L346 TIPOS, L351 DOCUMENTOS
 
 ## app/cerebro.js (123 líneas)
 
 - **(inicio)** (desde L1): L3 CEREBRO
 
-## app/datos.js (97 líneas)
+## app/datos.js (100 líneas)
 
-- **(inicio)** (desde L1): L29 usar, L91 enCola
+- **(inicio)** (desde L1): L32 usar, L94 enCola
 
 ## app/estilo.css (350 líneas)
 

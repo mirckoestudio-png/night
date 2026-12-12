@@ -765,7 +765,14 @@ function renderPlan() {
           el('b', { textContent: 'Semana ' + s.n + ' · ' + fechaCorta(s.desde) + ' – ' + fechaCorta(s.hasta) }),
           s.n === abierta && actual && el('span', { className: 'tipo', textContent: 'esta semana' }),
           el('span', { className: 'resumen', textContent: s.foco })),
-        el('p', { className: 'nota', textContent: 'En Night: ' + s.night })))]).filter(Boolean));
+        diasDeSemana(s)))]).filter(Boolean));
+}
+
+// Los días cargados de una semana, con su tema. Si todavía no hay, lo avisa.
+function diasDeSemana(s) {
+  const dias = Object.keys(PLAN_DIAS).filter(d => d >= s.desde && d <= s.hasta).sort();
+  if (!dias.length) return el('p', { className: 'nota', textContent: 'El detalle día por día se carga antes de que empiece la semana.' });
+  return el('ul', { className: 'nota' }, ...dias.map(d => el('li', { textContent: diaCorto(d) + ': ' + PLAN_DIAS[d].tema })));
 }
 
 // Pestaña Temas: cada día del plan con un casillero.
@@ -957,6 +964,7 @@ function tarjetaDocumentos(docs) {
   return el('article', { className: 'card ancho', id: 'car-docs' },
     seccion('docs', [el('h2', { textContent: 'Documentos' }), el('span', { className: 'nota', textContent: total + ' documentos, con buscador' })],
       el('p', { textContent: 'Todo lo que hay en los sitios de la carrera, en un solo lugar. Tocá un grupo para abrirlo o buscá por palabra.' }),
+      el('p', { className: 'nota' }, 'Tus apuntes y las fichas de cada carrera están en ', el('a', { href: '#cerebro', textContent: 'Cerebro → Tus documentos' }), ', donde se leen sin salir de Night.'),
       buscar, cuenta, ...grupos));
 }
 

@@ -43,6 +43,8 @@ La base 04 es un archivo de texto con 239 ventas inventadas del año 2012, separ
 4. Con las dos columnas seleccionadas, clic derecho → **Cambiar tipo → Usar configuración regional** → Número decimal, **Inglés (Estados Unidos)**. Así entiende que el punto es la coma decimal.
 5. Si *Fecha Venta* quedó como texto, hacé lo mismo con Fecha y **Español (Argentina)**. Después, **Cerrar y cargar**.
 
+La ventana de los pasos 3 a 5 es **Power Query**, la herramienta de Excel para traer y limpiar datos. Por ahora alcanza con estos pasos: el resto queda para después del ingreso.
+
 ### 2. La primera tabla dinámica
 
 Clic en la tabla → **Insertar → Tabla dinámica** → Aceptar. Arrastrá *País Destinatario* a **Filas** e *Importe* a **Valores**:

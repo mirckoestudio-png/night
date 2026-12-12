@@ -17,10 +17,13 @@
 //                sueno_horas, relato, conversacion, resumen, prioridades_ids, guardado
 //   carreras     lo que marcás en la pestaña Carreras: carrera (laygd | undec), hecha.
 //                Las tareas que agregás vos llevan además texto, propia y creado
+//   temas        lo que marcás en la pestaña Temas: fecha (el día del plan, que es
+//                también su id), hecho, cambiado
+//   repasos      lo que contestás en Cerebro: tarjeta, fecha, resultado (bien | duda | mal),
+//                creado, sync (false hasta que Claude lo pasa al mazo del repositorio)
 //
-// "creado" y "guardado" son la hora exacta en milisegundos desde 1970
+// "creado", "cambiado" y "guardado" son la hora exacta en milisegundos desde 1970
 // (así guardan el tiempo casi todas las computadoras).
-// En la semana 2 vamos a pasar todo esto a una base SQL de verdad.
 // ============================================================
 
 // Pide una "capacidad" a Claude: db (guardar), user (quién sos),

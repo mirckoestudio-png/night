@@ -20,7 +20,7 @@ El tablero completo está en `estudios/README.md`.
 |---|---|---|
 | `estudios/LAyGD/` | Licenciatura en Análisis y Gestión de Datos, **Universidad Nacional de San Luis (UNSL)**, a distancia. Sitio oficial: https://sites.google.com/view/laygd/. Sitio de estudiantes (no oficial): https://sites.google.com/view/laygd-unsl-2026/inicio | Confirmado el 2026-12-11. **Ingreso virtual del 10/2 al 15/3/2027**, obligatorio y eliminatorio, con Excel y GeoGebra. Es el "ingreso de febrero" |
 | `estudios/UNdeC/` | Universidad Nacional de Chilecito: Tecnicaturas Universitarias en Desarrollo Web (Plan 013/24) y en Ciencia de Datos (Plan 014/24), las dos a distancia | Preinscripción hecha el 4/9/2026 (aprox.) en las dos, con acceso al campus. **Le toca el ingreso de febrero (1 al 26/2/2027)**; falta saber si es virtual para las carreras a distancia. **No mandó la documentación (paso 2): la manda el 2026-12-12** |
-| `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Lista de temas compartidos, sin apuntes todavía |
+| `estudios/comun/` | Temas que sirven para más de una carrera o ingreso | Tiene el índice de todos los apuntes |
 
 ## Mapa del repositorio
 

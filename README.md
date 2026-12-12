@@ -4,11 +4,12 @@ Tu sistema personal para 2027: productividad, estudio y laboratorio de datos, to
 
 Night te acompaña cada día:
 
-- **Hoy:** tus prioridades, el tema que toca estudiar y una captura rápida para ideas y tareas.
+- **Hoy:** el tema que toca estudiar, con su apunte, tus prioridades y una captura rápida para ideas y tareas.
 - **Estudiar:** un cronómetro y un registro de cada sesión: tema, minutos, concentración y qué aprendiste.
 - **Cierre:** un ritual de 5 minutos cada noche con Night, tu coach, que te ayuda a elegir las 3 prioridades de mañana.
-- **Semana:** tus minutos de estudio, temas, racha de cierres, energía y sueño.
-- **Plan:** la ruta de preparación de diciembre a febrero.
+- **Cerebro:** tus tarjetas de repaso, lo que te cuesta, todos tus apuntes con buscador y tu progreso.
+- **Temas:** cada día del plan con un casillero, lo que te quedó pendiente y la línea de tiempo hasta marzo.
+- **Carreras:** fechas, trámites pendientes, materias y los documentos de cada carrera.
 
 Todo lo que registrás se guarda en tu cuenta de Claude, en un espacio privado. Más adelante esos datos van a ser tu propia base de datos para practicar SQL, Excel y estadística.
 
@@ -18,13 +19,16 @@ Todo lo que registrás se guarda en tu cuenta de Claude, en un espacio privado. 
 |---|---|
 | `app/index.html` | La estructura: qué hay en cada pantalla |
 | `app/estilo.css` | La apariencia: colores, tamaños y disposición |
-| `app/plan.js` | El plan de estudio (solo datos) |
+| `app/plan.js` | El plan de estudio, semana por semana y día por día (solo datos) |
+| `app/carreras.js` | Fechas, pendientes, materias y documentos de cada carrera (solo datos) |
+| `app/cerebro.js` | Tus tarjetas y tus apuntes. Se arma solo en cada commit: no se edita a mano |
 | `app/datos.js` | Guardar y leer tus datos (la "base de datos") |
 | `app/ia.js` | Las conversaciones con Claude (los prompts) |
 | `app/app.js` | Las pantallas y los botones |
-| `docs/plan-2027.md` | La estrategia completa para convertirte en especialista en bases de datos |
+| `docs/plan-2027.md` | La estrategia completa y el calendario hasta marzo |
+| `docs/hoja-de-ruta.md` | Lo que se puede sumar a Night y cuándo |
 | `docs/diario/` | Un resumen por semana de lo que construimos y aprendiste |
-| `estudios/` | El material de cada carrera e ingreso: LAyGD, UNdeC y temas comunes ([tablero](estudios/README.md)) |
+| `estudios/` | El material de cada carrera e ingreso: LAyGD, UNdeC y temas comunes ([tablero](estudios/README.md)). El índice de todos los apuntes está en [`estudios/comun/README.md`](estudios/comun/README.md) |
 | `CLAUDE.md` | La memoria de trabajo: Claude la lee al empezar cada sesión |
 
 ## Para leer primero
