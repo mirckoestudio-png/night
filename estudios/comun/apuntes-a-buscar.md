@@ -16,6 +16,10 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 
 **Fuente ya encontrada para todo SQL:** [The SQL Booklet, referencia práctica](https://thesqlbooklet.com/es/referencia-practica/) (en español; la pasó la persona el 2026-12-12). Usa **SQL Server**, no SQLite: cambian algunos detalles (`TOP` en vez de `LIMIT`, `ISNULL` en vez de `IFNULL`). Sus temas 07 y 08 son la semana 4; 04, 05 y 10, la semana 5; 15 y 16, la semana 7; 17 y 18, las funciones de ventana de la semana 15.
 
+**Fuente vista para Excel:** [El Tío Tech, biblioteca](https://eltiotech.com/biblioteca/) (la pasó la persona el 2026-12-12). Lo que sirve:
+- La **base de datos de ejemplo 04, de ventas**, para practicar las tablas dinámicas de la semana 4 y, con los mismos datos, el `GROUP BY`. Es un archivo de texto de 239 ventas inventadas del año 2012, con 10 columnas: fecha, cliente, país, ciudad, producto, precio, cantidad, importe y forma de pago. Se baja de la biblioteca y se abre en Excel; **no se sube al repositorio**, porque el sitio la ofrece solo para uso educativo. Trae errores a propósito para aprender a limpiar datos: en 46 filas el importe no da precio por cantidad (el precio está redondeado), y "Córdova" está mal escrito.
+- Lo que no sirve: los libros en PDF. Muchos son libros comerciales (por ejemplo, el de tablas dinámicas y el de los 100 ejercicios) que el sitio comparte sin que quede claro el permiso de sus autores, y varios son de Excel 2007 o 2010, sin BUSCARX. Los apuntes de Night no se basan en ellos.
+
 Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
 
 | Semana | Tema | Qué buscar | Para qué |
