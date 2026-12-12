@@ -145,6 +145,8 @@ Elegiste mantener la noche y la luna, pero con más orden, y que Night ande igua
 
 **Paso 3, Plan.** La tabla pasó a ser una línea de tiempo. Cada semana es un `<details>`: un elemento de HTML que ya sabe abrirse y cerrarse solo, sin programar nada. Las etapas (bases, cuadernillo, simulacro, ingreso y transición) se guardan en `plan.js` con una sola columna útil, `desde`: la etapa termina donde empieza la siguiente. Es la misma idea que en una base de datos: no guardar dos veces un dato que se puede calcular.
 
+**Paso 4, Carreras.** La tarjeta de la próxima fecha no guarda nada nuevo: busca en la lista de fechas la primera que todavía no pasó y cuenta los días. Es como un `SELECT ... WHERE hasta >= hoy ORDER BY desde LIMIT 1`. Y las secciones que abrís se recuerdan en un **conjunto** (`Set`): una lista sin repetidos, donde solo importa si algo está o no está.
+
 Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar de 1120, ¿cuántas líneas de `estilo.css` hay que cambiar? (Respuesta abajo.)
 
 ## Glosario

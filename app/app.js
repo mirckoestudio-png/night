@@ -545,7 +545,7 @@ function renderPlan() {
 // La parte fija se dibuja solo cuando cambiás de carrera (o de día),
 // para que no se cierren los desplegables cada vez que llega un dato.
 
-const Car = { vista: 'laygd', plan: 'datos', dibujo: '' };
+const Car = { vista: 'laygd', plan: 'datos', dibujo: '', abiertas: new Set() };
 try {
   Car.vista = localStorage.getItem('night-carrera') || 'laygd';
   Car.plan = localStorage.getItem('night-plan-undec') || 'datos';
@@ -591,6 +591,31 @@ function tablaSimple(cabeza, filas) {
 }
 const listaSimple = items => el('ul', { className: 'reglas' }, ...items.map(t => el('li', { textContent: t })));
 
+// Una sección que se abre y se cierra. Recuerda cuáles abriste (aunque cambies de carrera),
+// para que no se cierren cada vez que Night redibuja la pestaña.
+function seccion(clave, cabeza, ...hijos) {
+  const d = el('details', { className: 'seccion', open: Car.abiertas.has(clave) }, el('summary', null, ...cabeza), ...hijos);
+  d.ontoggle = () => { if (d.open) Car.abiertas.add(clave); else Car.abiertas.delete(clave); };
+  return d;
+}
+
+// La próxima fecha que todavía no pasó (o la que está en curso), con los días que faltan.
+function proximaFecha(c) {
+  const f = c.fechas.find(x => !x.estado && diasHasta(x.hasta || x.desde) >= 0);
+  if (!f) return null;
+  const enCurso = diasHasta(f.desde) <= 0, n = enCurso ? diasHasta(f.hasta || f.desde) : diasHasta(f.desde);
+  return el('article', { className: 'card foco ancho prox' },
+    el('div', null,
+      el('p', { className: 'etiqueta', textContent: enCurso ? 'Ahora' : 'Próxima fecha' }),
+      el('h2', { textContent: f.que }),
+      el('p', { textContent: rangoTexto(f) }),
+      f.nota && el('p', { className: 'nota', textContent: f.nota })),
+    el('p', { className: 'cuenta' },
+      el('b', { textContent: n === 0 ? 'Hoy' : String(n) }),
+      el('span', { textContent: n === 0 ? (f.hasta && f.hasta !== f.desde ? 'es el último día' : 'es el día')
+        : (n === 1 ? 'día' : 'días') + (enCurso ? ' para que termine' : ' para que empiece') })));
+}
+
 function itemFecha(f) {
   const est = estadoFecha(f);
   return el('li', { className: est.clase === 'pasado' ? 'pasada' : '' },
@@ -614,18 +639,17 @@ function itemMateria(m) {
 function tarjetaMaterias(c) {
   const plan = c.planes.find(p => p.id === Car.plan) || c.planes[0];
   const total = plan.bloques.reduce((n, b) => n + b.materias.length, 0);
-  const card = el('article', { className: 'card ancho' },
-    el('h2', { textContent: 'Materias' }),
+  const sec = seccion('materias', [el('h2', { textContent: 'Materias' }), el('span', { className: 'nota', textContent: 'El plan de estudios, año por año' })],
     c.planes.length > 1 && chipsSueltos('car-plan', 'Qué tecnicatura ver', c.planes.map(p => ({ texto: p.texto, valor: p.id })), plan.id, v => {
       Car.plan = v; recordar('night-plan-undec', v); renderCarreras();
       const b = document.querySelector('#car-plan [aria-checked="true"]');
       if (b) b.focus();
     }),
     el('p', { className: 'nota', textContent: total + ' materias. ' + plan.fuente }));
-  plan.bloques.forEach((b, i) => card.append(el('details', { className: 'anio', open: i === 0 },
+  plan.bloques.forEach((b, i) => sec.append(el('details', { className: 'anio', open: i === 0 },
     el('summary', { textContent: b.titulo + ' · ' + b.materias.length + (b.materias.length === 1 ? ' materia' : ' materias') }),
     el('ul', { className: 'materias' }, ...b.materias.map(itemMateria)))));
-  return card;
+  return el('article', { className: 'card ancho' }, sec);
 }
 
 // Documentos: todos los links de los sitios de la carrera, con un buscador.
@@ -672,9 +696,9 @@ function tarjetaDocumentos(docs) {
       : 'No encontré nada con «' + texto + '». Probá con otra palabra.';
   };
   return el('article', { className: 'card ancho', id: 'car-docs' },
-    el('h2', { textContent: 'Documentos' }),
-    el('p', { textContent: 'Todo lo que hay en los sitios de la carrera, en un solo lugar. Tocá un grupo para abrirlo o buscá por palabra.' }),
-    buscar, cuenta, ...grupos);
+    seccion('docs', [el('h2', { textContent: 'Documentos' }), el('span', { className: 'nota', textContent: total + ' documentos, con buscador' })],
+      el('p', { textContent: 'Todo lo que hay en los sitios de la carrera, en un solo lugar. Tocá un grupo para abrirlo o buscá por palabra.' }),
+      buscar, cuenta, ...grupos));
 }
 
 function vistaCarrera(c) {
@@ -682,7 +706,9 @@ function vistaCarrera(c) {
   const nueva = el('input', { id: 'car-nueva', placeholder: 'Agregar algo tuyo para esta carrera', maxLength: 140 });
   nueva.setAttribute('aria-label', 'Nueva tarea para esta carrera');
   const i = c.ingreso;
+  const abrirDocs = () => { const d = $('car-docs'); d.querySelector('details').open = true; d.scrollIntoView({ block: 'start' }); };
   return [
+    proximaFecha(c),
     el('article', { className: 'card ancho' },
       el('p', { className: 'etiqueta', textContent: c.universidad }),
       el('h2', { textContent: c.nombre }),
@@ -690,7 +716,7 @@ function vistaCarrera(c) {
       c.alerta && el('p', { className: 'alerta', textContent: c.alerta }),
       el('p', { className: 'nota', textContent: c.estado }),
       el('div', { className: 'fila' },
-        docs.length > 0 && el('button', { type: 'button', className: 'btn', textContent: 'Documentos (' + docs.reduce((n, g) => n + g.items.length, 0) + ')', onclick: () => $('car-docs').scrollIntoView({ block: 'start' }) }),
+        docs.length > 0 && el('button', { type: 'button', className: 'btn', textContent: 'Documentos (' + docs.reduce((n, g) => n + g.items.length, 0) + ')', onclick: abrirDocs }),
         ...c.links.map(enlaceBoton))),
     el('article', { className: 'card' },
       el('h2', { textContent: 'Fechas' }),
@@ -700,20 +726,20 @@ function vistaCarrera(c) {
       el('p', { className: 'nota', id: 'car-cuenta' }),
       el('ul', { className: 'lista', id: 'car-checks' }),
       el('form', { className: 'fila', onsubmit: agregarTareaCarrera }, nueva, el('button', { className: 'btn sec', textContent: 'Agregar' }))),
-    el('article', { className: 'card' },
-      el('p', { className: 'etiqueta', textContent: i.etiqueta }),
-      el('h2', { textContent: i.titulo }),
-      ...i.parrafos.map(t => el('p', { textContent: t })),
-      ...i.bloques.map(b => el('div', null, el('h3', { textContent: b.titulo }), listaSimple(b.items))),
-      el('div', { className: 'fila' }, ...i.links.map(enlaceBoton))),
-    el('article', { className: 'card' },
-      el('h2', { textContent: 'Contacto' }),
-      el('ul', { className: 'contactos' }, ...c.contacto.mails.map(m => el('li', null,
-        el('span', { className: 'nota bloque', textContent: m.para }),
-        el('a', { href: 'mailto:' + m.mail, textContent: m.mail })))),
-      ...c.contacto.notas.map(t => el('p', { className: 'nota', textContent: t }))),
+    // Las secciones largas, cerradas hasta que las abras.
+    el('article', { className: 'card ancho' },
+      seccion('ingreso', [el('span', { className: 'etiqueta bloque', textContent: i.etiqueta }), el('h2', { textContent: i.titulo })],
+        ...i.parrafos.map(t => el('p', { textContent: t })),
+        ...i.bloques.map(b => el('div', null, el('h3', { textContent: b.titulo }), listaSimple(b.items))),
+        el('div', { className: 'fila' }, ...i.links.map(enlaceBoton)))),
     docs.length > 0 && tarjetaDocumentos(docs),
     tarjetaMaterias(c),
+    el('article', { className: 'card ancho' },
+      seccion('contacto', [el('h2', { textContent: 'Contacto' }), el('span', { className: 'nota', textContent: 'Mails de la facultad, para cada trámite' })],
+        el('ul', { className: 'contactos' }, ...c.contacto.mails.map(m => el('li', null,
+          el('span', { className: 'nota bloque', textContent: m.para }),
+          el('a', { href: 'mailto:' + m.mail, textContent: m.mail })))),
+        ...c.contacto.notas.map(t => el('p', { className: 'nota', textContent: t })))),
   ].filter(Boolean);
 }
 

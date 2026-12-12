@@ -78,7 +78,7 @@ El tablero completo está en `estudios/README.md`.
 
 El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, sumá una entrada ahí. Acá cambiá solo lo que cambie el resumen.
 
-- **Night** está publicada. Tiene el plan de 15 semanas (del 2026-12-11 al 2027-03-21: semanas 5 a 8, cuadernillo de la LAyGD; 9, simulacro; 10 a 14, curso de ingreso; 15, transición) y la pestaña **Carreras**, con fechas, pendientes y **Documentos** (buscador con 135 documentos de la LAyGD y 18 de la UNdeC).
+- **Night** está publicada y rediseñada (2026-12-12, en 4 pasos: base, Hoy, Plan y Carreras; detalle en `docs/historial.md`). Tiene el plan de 15 semanas (del 2026-12-11 al 2027-03-21: semanas 5 a 8, cuadernillo de la LAyGD; 9, simulacro; 10 a 14, curso de ingreso; 15, transición) y la pestaña **Carreras**, con fechas, pendientes y **Documentos** (buscador con 135 documentos de la LAyGD y 18 de la UNdeC).
 - **LAyGD (UNSL):**
   - a distancia, con actividades sincrónicas obligatorias;
   - ingreso virtual del 10/2 al 15/3/2027 (eliminatorio), documentación del 6 al 30/4 y clases desde el 22/3;

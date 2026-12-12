@@ -5,7 +5,7 @@
 Para qué sirve: antes de cambiar algo, mirá acá en qué archivo y en qué líneas está, y abrí solo esa parte.
 Los números son líneas. "L82 agregarFila" quiere decir que la función `agregarFila` empieza en la línea 82.
 
-## app/app.js (907 líneas)
+## app/app.js (933 líneas)
 
 - **1. Herramientas chicas** (desde L10): L12 $, L16 el, L23 dos, L25 fechaISO, L26 aFecha, L27 sumarDias, L28 fechaLarga, L29 diaCorto, L30 hoy, L33 suma, L34 promedio, L35 minutosTexto, L43 avisar, L51 mostrarAviso, L52 ocultarAviso
 - **2. El estado: lo que Night sabe ahora** (desde L54): L56 E, L57 TEMAS, L60 filasDe, L61 porCreado, L62 porOrden
@@ -18,10 +18,10 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - **9. Pantalla CIERRE** (desde L274): L279 renderCierre, L297 renderCharla, L301 renderModoIA, L310 errorIA, L316 contextoDelDia, L348 enviarCharla, L378 textoCharla, L385 proponer, L401 guardarCierre, L437 rehacerCierre
 - **10. Pantalla SEMANA** (desde L450): L452 barra, L461 racha, L469 renderSemana
 - **11. Pantalla PLAN** (desde L505): L510 renderPlan
-- **12. Pantalla CARRERAS** (desde L542): L554 recordar, L557 diasHasta, L558 fechaTexto, L559 rangoTexto, L566 estadoFecha, L574 enlaceBoton, L575 chipsSueltos, L587 tablaSimple, L592 listaSimple, L594 itemFecha, L604 itemMateria, L614 tarjetaMaterias, L633 sinTildes, L634 itemDocumento, L644 tarjetaDocumentos, L680 vistaCarrera, L720 vistaComparar, L744 renderChecks, L759 marcarPendiente, L764 agregarTareaCarrera, L771 renderCarreras
-- **13. Dibujar todo y navegar** (desde L782): L784 renderTodo, L790 VISTAS, L791 mostrarVista
-- **14. Dictado por voz** (desde L799): L802 unir, L804 prepararMic, L817 alternarMic
-- **15. Arranque** (desde L827): L829 suscribir, L845 iniciar
+- **12. Pantalla CARRERAS** (desde L542): L554 recordar, L557 diasHasta, L558 fechaTexto, L559 rangoTexto, L566 estadoFecha, L574 enlaceBoton, L575 chipsSueltos, L587 tablaSimple, L592 listaSimple, L596 seccion, L603 proximaFecha, L619 itemFecha, L629 itemMateria, L639 tarjetaMaterias, L657 sinTildes, L658 itemDocumento, L668 tarjetaDocumentos, L704 vistaCarrera, L746 vistaComparar, L770 renderChecks, L785 marcarPendiente, L790 agregarTareaCarrera, L797 renderCarreras
+- **13. Dibujar todo y navegar** (desde L808): L810 renderTodo, L816 VISTAS, L817 mostrarVista
+- **14. Dictado por voz** (desde L825): L828 unir, L830 prepararMic, L843 alternarMic
+- **15. Arranque** (desde L853): L855 suscribir, L871 iniciar
 
 ## app/carreras.js (543 líneas)
 
@@ -31,7 +31,7 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L29 usar, L91 enCola
 
-## app/estilo.css (309 líneas)
+## app/estilo.css (330 líneas)
 
 - L9 Colores y medidas que se repiten (variables)
 - L33 Encabezado con la luna
@@ -50,9 +50,10 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L204 Plan
 - L208 Línea de tiempo: un punto por semana sobre una línea vertical
 - L226 Carreras
-- L252 Mensaje flotante
-- L263 Dos columnas en la computadora
-- L282 Celular
+- L252 Próxima fecha, con los días que faltan
+- L271 Mensaje flotante
+- L282 Dos columnas en la computadora
+- L301 Celular
 
 ## app/ia.js (85 líneas)
 
