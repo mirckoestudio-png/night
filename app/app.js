@@ -504,19 +504,39 @@ function renderSemana() {
 
 /* ---------- 11. Pantalla PLAN ---------- */
 
+// La línea de tiempo: una semana por renglón, agrupadas por etapa.
+// La semana actual viene abierta; las demás se abren al tocarlas.
+// Solo depende de la fecha, así que se redibuja una vez por día (y no se cierra lo que abriste).
 function renderPlan() {
-  const h = hoy(), actual = semanaDe(h);
+  const h = hoy();
+  if (renderPlan.dia === h) return;
+  renderPlan.dia = h;
+  const actual = semanaDe(h);
+  const abierta = actual ? actual.n : (h < PLAN_SEMANAS[0].desde ? 1 : 0);
   const fechaCorta = x => aFecha(x).toLocaleDateString('es-AR', { day: 'numeric', month: 'short' });
-  $('plan-tabla').tBodies[0].replaceChildren(...PLAN_SEMANAS.map(s => el('tr', { className: actual && actual.n === s.n ? 'actual' : '' },
-    el('td', { textContent: String(s.n) }),
-    el('td', { textContent: fechaCorta(s.desde) + ' – ' + fechaCorta(s.hasta) }),
-    el('td', { textContent: s.foco }),
-    el('td', { textContent: s.night }))));
-  $('plan-dias').replaceChildren(...Object.entries(PLAN_DIAS).map(([f, d]) => el('li', { className: f === h ? 'actual' : (f < h ? 'pasado' : '') },
-    el('b', { textContent: fechaLarga(f) }),
-    el('span', { className: 'bloque', textContent: d.tema }),
-    el('span', { className: 'nota bloque', textContent: d.hacer }),
-    d.extra && el('span', { className: 'nota bloque', textContent: d.extra }))));
+  const etapa = s => {
+    const i = PLAN_ETAPAS.findIndex(e => e.desde === s.n);
+    if (i < 0) return null;
+    const hasta = (PLAN_ETAPAS[i + 1] ? PLAN_ETAPAS[i + 1].desde : PLAN_SEMANAS.length + 1) - 1;
+    return el('li', { className: 'etapa', textContent: PLAN_ETAPAS[i].nombre + ' · ' + (hasta > s.n ? 'semanas ' + s.n + ' a ' + hasta : 'semana ' + s.n) });
+  };
+  $('plan-linea').replaceChildren(...PLAN_SEMANAS.flatMap(s => [etapa(s),
+    el('li', { className: s.n === abierta ? 'actual' : (s.hasta < h ? 'pasada' : '') },
+      el('details', { open: s.n === abierta },
+        el('summary', null,
+          el('b', { textContent: 'Semana ' + s.n + ' · ' + fechaCorta(s.desde) + ' – ' + fechaCorta(s.hasta) }),
+          s.n === abierta && actual && el('span', { className: 'tipo', textContent: 'esta semana' }),
+          el('span', { className: 'resumen', textContent: s.foco })),
+        el('p', { className: 'nota', textContent: 'En Night: ' + s.night })))]).filter(Boolean));
+  // Los días, con el mismo formato: hoy abierto, los demás cerrados.
+  $('plan-dias').replaceChildren(...Object.entries(PLAN_DIAS).map(([f, d]) => el('li', { className: f === h ? 'actual' : (f < h ? 'pasada' : '') },
+    el('details', { open: f === h },
+      el('summary', null,
+        el('b', { textContent: fechaLarga(f) }),
+        f === h && el('span', { className: 'tipo', textContent: 'hoy' }),
+        el('span', { className: 'resumen', textContent: d.tema })),
+      el('p', { textContent: d.hacer }),
+      d.extra && el('p', { className: 'nota', textContent: d.extra })))));
 }
 
 /* ---------- 12. Pantalla CARRERAS ---------- */

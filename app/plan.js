@@ -26,6 +26,16 @@ const PLAN_SEMANAS = [
   { n: 15, desde: '2027-03-16', hasta: '2027-03-21', foco: 'Descanso y transición: organizar el 1.er cuatrimestre (Cálculo I, Introducción al Álgebra y CTS) · SQL: funciones de ventana', night: 'Solo usarla' },
 ];
 
+// Las etapas del plan: agrupan las semanas en la línea de tiempo de la pestaña Plan.
+// "desde" es la primera semana de cada etapa; la etapa sigue hasta que empieza la próxima.
+const PLAN_ETAPAS = [
+  { desde: 1,  nombre: 'Bases: lógica, Excel, modelado y SQL' },
+  { desde: 5,  nombre: 'Cuadernillo del ingreso LAyGD' },
+  { desde: 9,  nombre: 'Simulacro y preparativos' },
+  { desde: 10, nombre: 'Curso de ingreso LAyGD (del 10/2 al 15/3)' },
+  { desde: 15, nombre: 'Transición a la cursada' },
+];
+
 // La semana 1, día por día. "area" es el tema que se elige solo en Estudiar.
 const PLAN_DIAS = {
   '2026-12-11': {

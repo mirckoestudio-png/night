@@ -5,7 +5,7 @@
 Para qué sirve: antes de cambiar algo, mirá acá en qué archivo y en qué líneas está, y abrí solo esa parte.
 Los números son líneas. "L82 agregarFila" quiere decir que la función `agregarFila` empieza en la línea 82.
 
-## app/app.js (887 líneas)
+## app/app.js (907 líneas)
 
 - **1. Herramientas chicas** (desde L10): L12 $, L16 el, L23 dos, L25 fechaISO, L26 aFecha, L27 sumarDias, L28 fechaLarga, L29 diaCorto, L30 hoy, L33 suma, L34 promedio, L35 minutosTexto, L43 avisar, L51 mostrarAviso, L52 ocultarAviso
 - **2. El estado: lo que Night sabe ahora** (desde L54): L56 E, L57 TEMAS, L60 filasDe, L61 porCreado, L62 porOrden
@@ -17,11 +17,11 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - **8. Pantalla ESTUDIAR** (desde L194): L198 renderEstudiar, L211 renderCrono, L228 temaElegido, L233 alternarCrono, L254 guardarSesion
 - **9. Pantalla CIERRE** (desde L274): L279 renderCierre, L297 renderCharla, L301 renderModoIA, L310 errorIA, L316 contextoDelDia, L348 enviarCharla, L378 textoCharla, L385 proponer, L401 guardarCierre, L437 rehacerCierre
 - **10. Pantalla SEMANA** (desde L450): L452 barra, L461 racha, L469 renderSemana
-- **11. Pantalla PLAN** (desde L505): L507 renderPlan
-- **12. Pantalla CARRERAS** (desde L522): L534 recordar, L537 diasHasta, L538 fechaTexto, L539 rangoTexto, L546 estadoFecha, L554 enlaceBoton, L555 chipsSueltos, L567 tablaSimple, L572 listaSimple, L574 itemFecha, L584 itemMateria, L594 tarjetaMaterias, L613 sinTildes, L614 itemDocumento, L624 tarjetaDocumentos, L660 vistaCarrera, L700 vistaComparar, L724 renderChecks, L739 marcarPendiente, L744 agregarTareaCarrera, L751 renderCarreras
-- **13. Dibujar todo y navegar** (desde L762): L764 renderTodo, L770 VISTAS, L771 mostrarVista
-- **14. Dictado por voz** (desde L779): L782 unir, L784 prepararMic, L797 alternarMic
-- **15. Arranque** (desde L807): L809 suscribir, L825 iniciar
+- **11. Pantalla PLAN** (desde L505): L510 renderPlan
+- **12. Pantalla CARRERAS** (desde L542): L554 recordar, L557 diasHasta, L558 fechaTexto, L559 rangoTexto, L566 estadoFecha, L574 enlaceBoton, L575 chipsSueltos, L587 tablaSimple, L592 listaSimple, L594 itemFecha, L604 itemMateria, L614 tarjetaMaterias, L633 sinTildes, L634 itemDocumento, L644 tarjetaDocumentos, L680 vistaCarrera, L720 vistaComparar, L744 renderChecks, L759 marcarPendiente, L764 agregarTareaCarrera, L771 renderCarreras
+- **13. Dibujar todo y navegar** (desde L782): L784 renderTodo, L790 VISTAS, L791 mostrarVista
+- **14. Dictado por voz** (desde L799): L802 unir, L804 prepararMic, L817 alternarMic
+- **15. Arranque** (desde L827): L829 suscribir, L845 iniciar
 
 ## app/carreras.js (543 líneas)
 
@@ -31,7 +31,7 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L29 usar, L91 enCola
 
-## app/estilo.css (295 líneas)
+## app/estilo.css (309 líneas)
 
 - L9 Colores y medidas que se repiten (variables)
 - L33 Encabezado con la luna
@@ -48,16 +48,17 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L184 Charla del cierre
 - L195 Barras de la semana
 - L204 Plan
-- L215 Carreras
-- L241 Mensaje flotante
-- L252 Dos columnas en la computadora
-- L268 Celular
+- L208 Línea de tiempo: un punto por semana sobre una línea vertical
+- L226 Carreras
+- L252 Mensaje flotante
+- L263 Dos columnas en la computadora
+- L282 Celular
 
 ## app/ia.js (85 líneas)
 
 - **(inicio)** (desde L1): L11 IA, L16 QUIEN_SOS, L25 REGLAS_COACH, L38 responderCoach, L46 proponerPrioridades, L73 ERRORES_PERMANENTES, L76 mensajeErrorIA
 
-## app/index.html (265 líneas)
+## app/index.html (261 líneas)
 
 - L20 <header>
 - L36 <nav> #tabs
@@ -67,8 +68,8 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L143 <section> #v-cierre
 - L206 <section> #v-semana
 - L223 <section> #v-plan
-- L251 <section> #v-carreras
+- L247 <section> #v-carreras
 
-## app/plan.js (88 líneas)
+## app/plan.js (98 líneas)
 
-- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L30 PLAN_DIAS, L76 semanaDe, L82 promptEstudio
+- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 PLAN_DIAS, L86 semanaDe, L92 promptEstudio

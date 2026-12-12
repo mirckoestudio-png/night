@@ -205,11 +205,22 @@ details summary { cursor: pointer; color: var(--acc); font-weight: 500; min-heig
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { color: var(--muted); font-weight: 500; }
-#plan-tabla td:nth-child(2) { white-space: nowrap; }
-tr.actual td { background: #15303a; }
-.dias { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
-.dias li.pasado { opacity: .6; }
-.dias li.actual b { color: var(--acc); }
+/* Línea de tiempo: un punto por semana sobre una línea vertical */
+.linea { list-style: none; margin: 4px 0 0 6px; padding: 0 0 0 20px; border-left: 2px solid var(--line); }
+.linea .etapa { color: var(--acc); font-size: 14px; font-weight: 500; margin: 18px 0 2px; }
+.linea .etapa:first-child { margin-top: 0; }
+.linea summary { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: baseline; padding: 8px 0; color: var(--ink); font-weight: 400; }
+.linea summary::before {
+  content: ""; position: absolute; left: -28px; top: 14px; width: 12px; height: 12px; border-radius: 50%;
+  border: 2px solid var(--line); background: var(--panel);
+}
+.linea .resumen { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
+.linea details:not([open]) .resumen { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.linea details > p { margin: 0 0 10px; }
+.linea .pasada summary { opacity: .6; }
+.linea .pasada summary::before { background: var(--muted); border-color: var(--muted); }
+.linea .actual summary::before { background: var(--acc); border-color: var(--acc); box-shadow: 0 0 0 4px rgba(125, 211, 196, .18); }
+.linea .actual .resumen { color: var(--ink); }
 .reglas { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
 
 /* ---------- Carreras ---------- */
@@ -256,6 +267,9 @@ pre, .scroll { overflow-x: auto; }
   .dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dos > :not(.card), .dos > .ancho { grid-column: 1 / -1; }
   #v-estudiar { align-items: start; }
+  /* Plan: la línea de tiempo a la izquierda; los días y las reglas, uno debajo del otro, a la derecha */
+  #v-plan { grid-template-rows: auto 1fr; align-items: start; }
+  #v-plan > .card:first-child { grid-row: span 2; }
   .materias { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
 }
 

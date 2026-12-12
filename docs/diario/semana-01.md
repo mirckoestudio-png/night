@@ -143,6 +143,8 @@ Elegiste mantener la noche y la luna, pero con más orden, y que Night ande igua
 
 **Paso 2, Hoy.** Lo primero que ves es lo que te toca estudiar. No hizo falta tocar el código que arma la pantalla: solo se movió la tarjeta en `index.html`. Es una ventaja de separar la **estructura** (`index.html`), la **apariencia** (`estilo.css`) y el **comportamiento** (`app.js`): cada cambio toca un solo archivo.
 
+**Paso 3, Plan.** La tabla pasó a ser una línea de tiempo. Cada semana es un `<details>`: un elemento de HTML que ya sabe abrirse y cerrarse solo, sin programar nada. Las etapas (bases, cuadernillo, simulacro, ingreso y transición) se guardan en `plan.js` con una sola columna útil, `desde`: la etapa termina donde empieza la siguiente. Es la misma idea que en una base de datos: no guardar dos veces un dato que se puede calcular.
+
 Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar de 1120, ¿cuántas líneas de `estilo.css` hay que cambiar? (Respuesta abajo.)
 
 ## Glosario
