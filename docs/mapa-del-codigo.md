@@ -31,35 +31,35 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L29 usar, L91 enCola
 
-## app/estilo.css (330 líneas)
+## app/estilo.css (331 líneas)
 
 - L9 Colores y medidas que se repiten (variables)
 - L33 Encabezado con la luna
 - L57 Pestañas
 - L71 Estructura general
-- L86 Llamado a hacer el cierre (aparece de noche)
-- L95 Números grandes
-- L103 Botones y campos
-- L126 Botones de elegir una opción (chips y escala 1-5)
-- L139 Micrófono dentro de un campo de texto
-- L150 Listas
-- L166 Foco del día y pregunta para Claude
-- L178 Cronómetro
-- L184 Charla del cierre
-- L195 Barras de la semana
-- L204 Plan
-- L208 Línea de tiempo: un punto por semana sobre una línea vertical
-- L226 Carreras
-- L252 Próxima fecha, con los días que faltan
-- L271 Mensaje flotante
-- L282 Dos columnas en la computadora
-- L301 Celular
+- L87 Llamado a hacer el cierre (aparece de noche)
+- L96 Números grandes
+- L104 Botones y campos
+- L127 Botones de elegir una opción (chips y escala 1-5)
+- L140 Micrófono dentro de un campo de texto
+- L151 Listas
+- L167 Foco del día y pregunta para Claude
+- L179 Cronómetro
+- L185 Charla del cierre
+- L196 Barras de la semana
+- L205 Plan
+- L209 Línea de tiempo: un punto por semana sobre una línea vertical
+- L227 Carreras
+- L253 Próxima fecha, con los días que faltan
+- L272 Mensaje flotante
+- L283 Dos columnas en la computadora
+- L302 Celular
 
 ## app/ia.js (85 líneas)
 
 - **(inicio)** (desde L1): L11 IA, L16 QUIEN_SOS, L25 REGLAS_COACH, L38 responderCoach, L46 proponerPrioridades, L73 ERRORES_PERMANENTES, L76 mensajeErrorIA
 
-## app/index.html (261 líneas)
+## app/index.html (266 líneas)
 
 - L20 <header>
 - L36 <nav> #tabs
@@ -67,9 +67,9 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L49 <section> #v-hoy
 - L105 <section> #v-estudiar
 - L143 <section> #v-cierre
-- L206 <section> #v-semana
-- L223 <section> #v-plan
-- L247 <section> #v-carreras
+- L211 <section> #v-semana
+- L228 <section> #v-plan
+- L252 <section> #v-carreras
 
 ## app/plan.js (98 líneas)
 

@@ -72,6 +72,7 @@ h1 { font: 600 44px/1.05 Fraunces, Georgia, serif; margin: 0; }
 main { padding: 16px 0 56px; }
 .vista { display: grid; gap: 16px; }
 .vista[hidden] { display: none; }
+.col { display: grid; gap: 16px; align-content: start; } /* una columna de tarjetas apiladas */
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 20px; }
 h2 { font: 500 24px/1.2 Fraunces, Georgia, serif; margin: 0 0 12px; text-wrap: balance; }
 h3 { font-size: 16px; font-weight: 500; color: var(--muted); margin: 20px 0 8px; }
@@ -284,7 +285,7 @@ pre, .scroll { overflow-x: auto; }
 @media (min-width: 1000px) {
   :root { --ancho: 1120px; }
   .dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .dos > :not(.card), .dos > .ancho { grid-column: 1 / -1; }
+  .dos > :not(.card, .col), .dos > .ancho { grid-column: 1 / -1; }
   #v-estudiar { align-items: start; }
   /* Plan: la línea de tiempo a la izquierda; los días y las reglas, uno debajo del otro, a la derecha */
   #v-plan { grid-template-rows: auto 1fr; align-items: start; }
