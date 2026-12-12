@@ -7,7 +7,7 @@
 - `/repaso` ahora tiene un paso 0: pasar al mazo lo que la persona contestó en Night (tabla `repasos`, `sync: false`) y marcarlo `sync: true` después de republicar.
 - `app/cerebro.js` se arma solo (`.claude/hooks/cerebro.js`, desde el guardián). No lo edites a mano.
 - La persona va a mandar apuntes de universidades según `estudios/comun/apuntes-a-buscar.md`: se usan de referencia, se escribe uno propio y no se sube el original. Para SQL ya está The SQL Booklet (adaptar los ejemplos de SQL Server a SQLite).
-- Falta: cargar la semana 4 (1 al 7/1: SQL II con `GROUP BY` y `HAVING`, nivel 3 de `estudios/sql/ejercicios.md`; tablas dinámicas y gráficos en Excel; primeros pasos en GeoGebra) antes del 31/12, con su apunte, sus tarjetas (`--dia`) y sus eventos en el calendario. Fechas nuevas, sin tocar las que pasaron.
+- Falta: cargar la semana 4 (1 al 7/1: SQL II con `GROUP BY` y `HAVING`, que ya tiene apunte en `2027-01-01_sql-group-by-having.md` y le faltan las tarjetas; nivel 3 de `estudios/sql/ejercicios.md`; tablas dinámicas y gráficos en Excel; primeros pasos en GeoGebra) antes del 31/12, con su apunte, sus tarjetas (`--dia`) y sus eventos en el calendario. Fechas nuevas, sin tocar las que pasaron.
 - Piezas para reusar: `.dos`, `.ancho`, `.col`, `.foco`, `.linea`, `seccion()`, `casillero()` y `mdANodos()` (muestra un `.md` como página).
 - Para probar: Playwright abre `app/index.html` directo (sin datos); simulá datos con `E.temas` o `E.repasos` y `renderTodo()`. Medí 360, 700 y 1280 px.
 - Antes de republicar Night: pasar `/ponytail-review` si está cargado.

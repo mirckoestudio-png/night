@@ -20,7 +20,7 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 
 | Semana | Tema | Qué buscar | Para qué |
 |---|---|---|---|
-| 4 | [ ] **SQL II: contar y agrupar** | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
+| 4 | [x] **SQL II: contar y agrupar** (ya tiene [apunte](apuntes/2027-01-01_sql-group-by-having.md), con The SQL Booklet) | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
 | 4 | [ ] **Excel: tablas dinámicas y gráficos** | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
 | 4 | [ ] **GeoGebra: primeros pasos** | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
 | 5 | [ ] **SQL III: JOIN y NULL** | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
@@ -84,4 +84,4 @@ Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace fa
 
 - **LAyGD, 2.º cuatrimestre:** Álgebra Matricial (matrices y determinantes), Elementos de Programación (Python desde cero) e Introducción al AyGD (estadística descriptiva, distribución normal, muestreo y regresión).
 - **UNdeC, 1.er año** (si cursás): Cálculo, Álgebra o Matemática I, Algoritmos y Estructuras de Datos, Probabilidad y Estadística, Sistemas I e Inglés.
-- **Ya tienen apunte** (no hace falta buscar): lógica proposicional, conjuntos, Excel básico, BUSCARX y SUMAR.SI.CONJUNTO, modelado de datos y SQL I. Si encontrás algo mejor de estos temas, pasalo igual y se mejora el apunte.
+- **Ya tienen apunte** (no hace falta buscar): lógica proposicional, conjuntos, Excel básico, BUSCARX y SUMAR.SI.CONJUNTO, modelado de datos, SQL I y SQL II. Si encontrás algo mejor de estos temas, pasalo igual y se mejora el apunte.

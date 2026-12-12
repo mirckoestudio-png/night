@@ -95,7 +95,7 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
 Del ingreso, todavía nada: primero hay que confirmar a qué ingreso vas.
-- Apuntes de base, en `comun/` (sirven para las tres carreras): [lógica](../comun/apuntes/2026-12-11_logica-proposicional.md), [conjuntos](../comun/apuntes/2026-12-15_conjuntos.md), [Excel básico](../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md), [BUSCARX y SUMAR.SI.CONJUNTO](../comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md), [modelado de datos](../comun/apuntes/2026-12-18_modelado-de-datos.md) y [SQL I](../comun/apuntes/2026-12-25_sql-select-where-order-by.md). Modelado y SQL son la base de Bases de Datos I.
+- Apuntes de base, en `comun/` (sirven para las tres carreras): [lógica](../comun/apuntes/2026-12-11_logica-proposicional.md), [conjuntos](../comun/apuntes/2026-12-15_conjuntos.md), [Excel básico](../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md), [BUSCARX y SUMAR.SI.CONJUNTO](../comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md), [modelado de datos](../comun/apuntes/2026-12-18_modelado-de-datos.md), [SQL I](../comun/apuntes/2026-12-25_sql-select-where-order-by.md) y [SQL II](../comun/apuntes/2027-01-01_sql-group-by-having.md). Modelado y SQL son la base de Bases de Datos I.
 
 ### Ingreso: práctica (`ingreso/practica/`)
 Todavía nada.

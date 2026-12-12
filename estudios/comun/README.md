@@ -18,7 +18,7 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 | Resolución de problemas: sucesiones, razonamiento abstracto y acertijos | Cuadernillo de Lógica de la UNdeC (confirmado) | Temario listo | Pendiente |
 | Lógica proposicional y conjuntos | Base de SQL: sirve para todas las carreras (semana 1 del plan). LAyGD: Unidad 1 de Introducción al Álgebra (confirmado) | En curso | [Lógica](apuntes/2026-12-11_logica-proposicional.md) y [conjuntos](apuntes/2026-12-15_conjuntos.md) |
 | Probabilidad y estadística | Ciencia de Datos UNdeC, 1.er cuatrimestre (confirmado). LAyGD: es el centro de la carrera (13 de 30 materias), desde Introducción al AyGD en el 2.º cuatrimestre de 1.er año (confirmado) | Plan, semanas 5 a 7 | Pendiente |
-| Bases de datos relacionales y SQL | Las dos tecnicaturas UNdeC, en el 1.er año (confirmado). LAyGD: Laboratorio de Datos, 1.er cuatrimestre de 2.º año (confirmado por el programa 2025) | Plan, semanas 2 a 7 | [Modelado](apuntes/2026-12-18_modelado-de-datos.md) y [SQL I](apuntes/2026-12-25_sql-select-where-order-by.md). El resto, en `docs/plan-2027.md` |
+| Bases de datos relacionales y SQL | Las dos tecnicaturas UNdeC, en el 1.er año (confirmado). LAyGD: Laboratorio de Datos, 1.er cuatrimestre de 2.º año (confirmado por el programa 2025) | Plan, semanas 2 a 7 | [Modelado](apuntes/2026-12-18_modelado-de-datos.md) , [SQL I](apuntes/2026-12-25_sql-select-where-order-by.md) y [SQL II](apuntes/2027-01-01_sql-group-by-having.md). El resto, en `docs/plan-2027.md` |
 | Algoritmos y estructuras de datos | Las dos tecnicaturas UNdeC (confirmado) | Después del ingreso | Pendiente |
 | Vida universitaria y estudio a distancia | Ingreso UNdeC: Introducción a la Vida Universitaria. Ingreso LAyGD: Herramientas del entorno virtual (los dos confirmados) | Sin leer | Pendiente |
 | Comprensión y producción de textos | Ingresos (hipótesis) | Sin datos | Pendiente |
@@ -33,5 +33,6 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 | [Modelado de datos: entidades, claves y relaciones](apuntes/2026-12-18_modelado-de-datos.md) | 18 al 24/12 | Modelado I (3), II (4) y III (4) |
 | [Excel: BUSCARX, SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO](apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md) | 21 y 23/12 | Excel III (3) y Excel IV (3) |
 | [SQL I: SELECT, FROM, WHERE, ORDER BY, LIMIT y LIKE](apuntes/2026-12-25_sql-select-where-order-by.md) | 25 al 30/12 | SQL I (12) |
+| [SQL II: contar y resumir con COUNT, SUM, AVG, GROUP BY y HAVING](apuntes/2027-01-01_sql-group-by-having.md) | Semana 4 (1 al 7/1) | Todavía no: se cargan con los días de la semana 4 |
 
 Los nombres de archivo llevan la fecha del primer día del plan de cada tema, así quedan en el orden en que se estudian. Todos son de elaboración propia (2026-12-12), con links a material público de universidades para leer más. Las tarjetas de cada tema "duermen" hasta que marcás su día en la pestaña Temas de Night.

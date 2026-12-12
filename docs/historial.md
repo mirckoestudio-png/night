@@ -121,3 +121,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
   Se probó en 360 y 1280 px, sin errores. Se republicó Night (versión 1797058982-bb82).
 
 - **2026-12-12:** el agente corrector revisó los 6 apuntes: cuentas, consultas y formato bien, y 8 errores, todos corregidos (detalle en `estudios/comun/registro.md`). `repaso.py` ganó el comando `editar` (corrige una tarjeta sin perder su caja) y se arreglaron 2 tarjetas. Se armó `estudios/comun/apuntes-a-buscar.md`, la lista de temas para que la persona busque apuntes de universidades, que Claude usa de referencia para escribir los suyos. Se permitió `thesqlbooklet.com` en el entorno "night": es una referencia de SQL en español (en SQL Server) que sirve para todo el SQL del plan. Se republicó Night (versión 1797059718-9e86).
+
+- **2026-12-12:** apunte de SQL II (`estudios/comun/apuntes/2027-01-01_sql-group-by-having.md`): COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING, con las fichas 07 y 08 de The SQL Booklet como base y una tabla de diferencias entre SQL Server y SQLite. Las consultas se probaron en la base de práctica. Sus tarjetas se cargan con los días de la semana 4.
