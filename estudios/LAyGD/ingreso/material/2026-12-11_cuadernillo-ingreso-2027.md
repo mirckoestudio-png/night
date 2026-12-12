@@ -3,7 +3,7 @@
 - **Carrera:** LAyGD, Universidad Nacional de San Luis.
 - **Fuente:** [sección Curso de Ingreso del sitio de la carrera](https://sites.google.com/view/laygd/curso-de-ingreso). La persona pasó el sitio el 2026-12-11 y Claude leyó los libros con el conector de Google Drive.
 - **Fecha:** 2026-12-11
-- **Estado:** en apuntes. Hechos: [1.1, funciones y modelos](../apuntes/2027-01-08_funciones-y-modelos.md) y [1.2, modelos lineales](../apuntes/2027-01-09_modelos-lineales.md) (2026-12-12)
+- **Estado:** en apuntes. Hechos: [1.1, funciones y modelos](../apuntes/2027-01-08_funciones-y-modelos.md) , [1.2, modelos lineales](../apuntes/2027-01-09_modelos-lineales.md) y [1.3, modelos exponenciales](../apuntes/2027-01-15_modelos-exponenciales.md) (2026-12-12)
 - **Por qué no está el PDF acá:** el repositorio es público y los libros son de la UNSL (© 2026). Guardamos solo los links y un temario escrito con nuestras palabras.
 
 ## Los archivos

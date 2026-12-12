@@ -66,7 +66,7 @@ Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontr�
 |---|---|---|
 | 5 | [x] **Funciones y modelos** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md)) | Qué es una función, variable independiente y dependiente, dominio e imagen, cómo leer una tabla y un gráfico |
 | 5 | [x] **Función lineal** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md)) | Pendiente y ordenada al origen, la recta, la ecuación de la recta que pasa por dos puntos, problemas con costo fijo y variable. Las rectas paralelas y perpendiculares no están en el cuadernillo 2027: quedan para Introducción al Álgebra |
-| 6 | [ ] **Función exponencial** | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
+| 6 | [x] **Función exponencial** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md)) | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
 | 6 | [ ] **Función cuadrática** | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
 | 7 | [ ] **Oferta y demanda** | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
 

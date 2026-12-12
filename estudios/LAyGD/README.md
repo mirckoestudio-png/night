@@ -97,9 +97,10 @@ Teléfono: (0266) 4520300, interno 5131.
 - [2026-12-11: Sitio de estudiantes "LAyGD (2026)"](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md): autoevaluaciones y clases del ingreso 2026, exámenes de ingresos anteriores, y programas y material de las materias. **No es oficial**
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
-Del cuadernillo 2027 (Unidad 1, semana 5):
+Del cuadernillo 2027 (Unidad 1, semanas 5 y 6):
 - [Funciones y modelos](ingreso/apuntes/2027-01-08_funciones-y-modelos.md) (sección 1.1)
 - [Modelos lineales](ingreso/apuntes/2027-01-09_modelos-lineales.md) (sección 1.2)
+- [Modelos exponenciales](ingreso/apuntes/2027-01-15_modelos-exponenciales.md) (sección 1.3)
 - Apuntes de base, en `comun/` (sirven para las tres carreras): [lógica](../comun/apuntes/2026-12-11_logica-proposicional.md), [conjuntos](../comun/apuntes/2026-12-15_conjuntos.md), [Excel básico](../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md), [BUSCARX y SUMAR.SI.CONJUNTO](../comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md), [modelado de datos](../comun/apuntes/2026-12-18_modelado-de-datos.md), [SQL I](../comun/apuntes/2026-12-25_sql-select-where-order-by.md) y [SQL II](../comun/apuntes/2027-01-01_sql-group-by-having.md). La lógica es la Unidad 1 de Introducción al Álgebra.
 
 ### Ingreso: práctica (`ingreso/practica/`)
@@ -116,7 +117,7 @@ Del cuadernillo 2027 (Unidad 1, semana 5):
 - [x] El formulario de preinscripción está guardado en PDF, y el mail que pusiste lo revisás (2026-12-11).
 - [x] Terminaste el secundario en 2024 (2026-12-11).
 - [ ] Conseguir una copia del **certificado analítico** legalizada por la escuela o por un escribano, y ver cómo vas a mandar la documentación a San Luis en abril (correo postal).
-- [ ] Hacer los apuntes del cuadernillo de Matemática. Hechos: 1.1 y 1.2 (2026-12-12). Siguen: exponenciales y cuadráticos (semana 6), oferta y demanda (semana 7) y la Unidad 2.
+- [ ] Hacer los apuntes del cuadernillo de Matemática. Hechos: 1.1, 1.2 y 1.3 (2026-12-12). Siguen: cuadráticos (semana 6), oferta y demanda (semana 7) y la Unidad 2.
 - [ ] Instalar GeoGebra o usarlo en el navegador: el cuadernillo lo usa todo el tiempo.
 - [ ] Conseguir una **webcam** o preparar el celular como cámara: los exámenes son virtuales con cámara, micrófono y pantalla compartida, y varios encuentros piden la cámara prendida.
 - [ ] Cuando llegues a las semanas 5 a 8 de Night, hacer la [práctica con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md) y mirar las autoevaluaciones 2026.
