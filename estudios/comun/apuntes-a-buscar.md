@@ -91,5 +91,7 @@ Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace fa
 ## Para más adelante (todavía no)
 
 - **LAyGD, 2.º cuatrimestre:** Álgebra Matricial (matrices y determinantes), Elementos de Programación (Python desde cero) e Introducción al AyGD (estadística descriptiva, distribución normal, muestreo y regresión).
+  - **Python, fuentes ya encontradas (gratis y en español):** ["Python para todos", de Charles Severance](https://es.py4e.com/), con videos y ejercicios, y con un capítulo de bases de datos en SQLite, el mismo motor de la base de práctica; y el [tutorial oficial de Python](https://docs.python.org/es/3/tutorial/), traducido por la comunidad Python Argentina. Aparecieron en versiones viejas en una biblioteca de Drive que pasó la persona el 2026-12-12: conviene usar estas, que están al día.
+- **PostgreSQL** (otro motor de bases de datos, muy usado en el trabajo; para 2.º año): el libro abierto "Administración de bases de datos con PostgreSQL" (3Ciencias, 2017), que se consigue gratis en Dialnet. También apareció en esa biblioteca.
 - **UNdeC, 1.er año** (si cursás): Cálculo, Álgebra o Matemática I, Algoritmos y Estructuras de Datos, Probabilidad y Estadística, Sistemas I e Inglés.
 - **Ya tienen apunte** (no hace falta buscar): lógica proposicional, conjuntos, Excel básico, BUSCARX y SUMAR.SI.CONJUNTO, modelado de datos, SQL I y SQL II. Si encontrás algo mejor de estos temas, pasalo igual y se mejora el apunte.

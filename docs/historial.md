@@ -131,3 +131,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se revisó una biblioteca de programación en Drive (92 carpetas). Lo único abierto y útil para el plan son los módulos de bases de datos de la UOC, que se anotaron con su repositorio oficial en `apuntes-a-buscar.md`. El resto son libros comerciales o temas fuera del plan; el link no se guarda.
 
 - **2026-12-12:** se revisaron un curso de Data Science de Coderhouse, un curso de front-end revendido y un .zip sobre inyección SQL. Lo útil: cuatro sitios gratis para practicar SQL en el navegador (anotados en `apuntes-a-buscar.md`) y el programa del curso de Data Science como hoja de ruta para la Tecnicatura en Ciencia de Datos.
+
+- **2026-12-12:** se revisaron las carpetas Python y PostgreSQL de la biblioteca de programación. Se anotaron para más adelante "Python para todos" (es.py4e.com), el tutorial oficial de Python en español y un libro abierto de PostgreSQL. Nada entra antes del ingreso.
