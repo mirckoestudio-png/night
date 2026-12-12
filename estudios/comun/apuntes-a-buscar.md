@@ -14,6 +14,8 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 
 ## 1. Enero: lo que viene en el plan (semanas 4 a 8)
 
+**Fuente ya encontrada para todo SQL:** [The SQL Booklet, referencia práctica](https://thesqlbooklet.com/es/referencia-practica/) (en español; la pasó la persona el 2026-12-12). Usa **SQL Server**, no SQLite: cambian algunos detalles (`TOP` en vez de `LIMIT`, `ISNULL` en vez de `IFNULL`). Sus temas 07 y 08 son la semana 4; 04, 05 y 10, la semana 5; 15 y 16, la semana 7; 17 y 18, las funciones de ventana de la semana 15.
+
 Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
 
 | Semana | Tema | Qué buscar | Para qué |

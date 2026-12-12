@@ -73,7 +73,7 @@ El tablero completo está en `estudios/README.md`.
 ## Limitaciones conocidas
 
 - La web de la UNdeC se puede leer desde el entorno "night", que permite `www.undec.edu.ar` y `undec.edu.ar` (se creó el 2026-12-11). Si una sesión nueva no puede entrar, revisá que esté en ese entorno.
-- El entorno "night" también permite `sites.google.com`, para el sitio de la LAyGD (desde el 2026-12-11). El campus de la UNSL (evirtual.unsl.edu.ar) y sus foros piden usuario y contraseña: no se pueden leer.
+- El entorno "night" también permite `sites.google.com`, para el sitio de la LAyGD (desde el 2026-12-11), y `thesqlbooklet.com`, una referencia de SQL en español (desde el 2026-12-12). El campus de la UNSL (evirtual.unsl.edu.ar) y sus foros piden usuario y contraseña: no se pueden leer.
 - Los Google Drive públicos de la UNdeC y de la UNSL se leen con el conector de Google Drive. La carpeta de cuadernillos de la Escuela de Ingeniería es `1DeSAHFztEsDa1X71yIunGYm3patA5pIH`.
 - Los campus virtuales con usuario y contraseña no se pueden leer desde acá. La persona tiene que descargar el material o copiar el texto.
 
