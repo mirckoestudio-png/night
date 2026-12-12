@@ -106,4 +106,4 @@ Las entradas nuevas van al final, con la fecha en negrita.
   - **Lo que te cuesta** (las 6 tarjetas con más Mal o Dudé) y **Tus tarjetas, por caja**;
   - **Tus documentos**: los 14 `.md` de `estudios/` (sin los `registro.md`), con buscador sin tildes; cada uno se abre ahí y los links entre documentos funcionan;
   - **Tu progreso**: lo que era Semana, más "temas del plan hechos".
-  Los datos salen de `app/cerebro.js`, que arma `.claude/hooks/cerebro.js`; el guardián lo rehace en cada commit que toca `estudios/`. Ahora `app/` tiene 8 archivos. Se arregló de paso que las tablas en el celular no mostraban el nombre de cada columna. Se probó en 9 anchos, de 360 a 1280 px, sin errores.
+  Los datos salen de `app/cerebro.js`, que arma `.claude/hooks/cerebro.js`; el guardián lo rehace en cada commit que toca `estudios/`. Ahora `app/` tiene 8 archivos. Se arregló de paso que las tablas en el celular no mostraban el nombre de cada columna. Se probó en 9 anchos, de 360 a 1280 px, sin errores. Temas y Cerebro se republicaron juntos el mismo día (versión 1797056608-dd41, con 8 archivos).
