@@ -67,18 +67,18 @@ Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontr�
 | 5 | [x] **Funciones y modelos** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md)) | Qué es una función, variable independiente y dependiente, dominio e imagen, cómo leer una tabla y un gráfico |
 | 5 | [x] **Función lineal** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md)) | Pendiente y ordenada al origen, la recta, la ecuación de la recta que pasa por dos puntos, problemas con costo fijo y variable. Las rectas paralelas y perpendiculares no están en el cuadernillo 2027: quedan para Introducción al Álgebra |
 | 6 | [x] **Función exponencial** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md)) | Crecimiento y decrecimiento exponencial, interés compuesto, población, la diferencia entre crecer sumando (lineal) y multiplicando (exponencial) |
-| 6 | [ ] **Función cuadrática** | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
-| 7 | [ ] **Oferta y demanda** | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
+| 6 | [x] **Función cuadrática** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md)) | La parábola, el vértice (máximo o mínimo), las raíces con la fórmula resolvente, el eje de simetría y problemas de máximos (área, ganancia) |
+| 7 | [x] **Oferta y demanda** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md)) | Funciones de oferta y de demanda, punto de equilibrio, y costo, ingreso y ganancia |
 
 ### Unidad 2: ecuaciones e inecuaciones
 
 | Semana | Tema | Qué buscar |
 |---|---|---|
-| 7 | [ ] **Del enunciado a la ecuación** | Pasar del lenguaje coloquial al simbólico, problemas con contexto. **También está en el ingreso de la UNdeC** (Lógica, clase 3) |
-| 7 | [ ] **Ecuaciones de primer grado** | Ecuaciones equivalentes, despejar, qué operaciones pueden "romper" una ecuación (dividir por cero, elevar al cuadrado) |
-| 8 | [ ] **Proporcionalidad** | Directa e inversa, regla de tres simple y compuesta, porcentajes y puntos porcentuales |
-| 8 | [ ] **Inecuaciones** | Resolver inecuaciones de primer grado, el cambio de sentido al multiplicar por un negativo, intervalos en la recta |
-| 8 | [ ] **Sistemas de ecuaciones** | Sistemas de 2 ecuaciones con 2 incógnitas: sustitución, igualación, reducción y gráfico, y cuándo no tienen solución o tienen infinitas. **También está en la UNdeC** |
+| 7 | [x] **Del enunciado a la ecuación** (ya tiene [apunte](apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md)) | Pasar del lenguaje coloquial al simbólico, problemas con contexto. **También está en el ingreso de la UNdeC** (Lógica, clase 3) |
+| 7 | [x] **Ecuaciones de primer grado** (ya tiene [apunte](apuntes/2027-01-26_ecuaciones.md)) | Ecuaciones equivalentes, despejar, qué operaciones pueden "romper" una ecuación (dividir por cero, elevar al cuadrado) |
+| 8 | [x] **Proporcionalidad** (ya tiene [apunte](apuntes/2027-01-29_proporcionalidad.md)) | Directa e inversa, regla de tres simple y compuesta, porcentajes y puntos porcentuales |
+| 8 | [x] **Inecuaciones** (ya tiene [apunte](../LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md)) | Resolver inecuaciones de primer grado, el cambio de sentido al multiplicar por un negativo, intervalos en la recta |
+| 8 | [x] **Sistemas de ecuaciones** (ya tiene [apunte](apuntes/2027-02-02_sistemas-de-ecuaciones.md)) | Sistemas de 2 ecuaciones con 2 incógnitas: sustitución, igualación, reducción y gráfico, y cuándo no tienen solución o tienen infinitas. **También está en la UNdeC** |
 
 ## 3. El ingreso de la UNdeC: solo si te confirman que lo podés hacer a distancia
 

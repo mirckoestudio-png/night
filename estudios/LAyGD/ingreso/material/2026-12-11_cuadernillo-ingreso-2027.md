@@ -3,7 +3,7 @@
 - **Carrera:** LAyGD, Universidad Nacional de San Luis.
 - **Fuente:** [sección Curso de Ingreso del sitio de la carrera](https://sites.google.com/view/laygd/curso-de-ingreso). La persona pasó el sitio el 2026-12-11 y Claude leyó los libros con el conector de Google Drive.
 - **Fecha:** 2026-12-11
-- **Estado:** en apuntes. Hechos: [1.1, funciones y modelos](../apuntes/2027-01-08_funciones-y-modelos.md) , [1.2, modelos lineales](../apuntes/2027-01-09_modelos-lineales.md) y [1.3, modelos exponenciales](../apuntes/2027-01-15_modelos-exponenciales.md) (2026-12-12)
+- **Estado:** apuntes completos (2026-12-12). Unidad 1: [1.1](../apuntes/2027-01-08_funciones-y-modelos.md), [1.2](../apuntes/2027-01-09_modelos-lineales.md), [1.3](../apuntes/2027-01-15_modelos-exponenciales.md), [1.4](../apuntes/2027-01-17_modelos-cuadraticos.md) y [1.5](../apuntes/2027-01-22_oferta-y-demanda.md). Unidad 2: [2.1 y 2.2](../../../comun/apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md), [2.3](../../../comun/apuntes/2027-01-26_ecuaciones.md), [2.4](../../../comun/apuntes/2027-01-29_proporcionalidad.md), [2.5, inecuaciones](../apuntes/2027-01-31_inecuaciones.md) y [2.5, sistemas](../../../comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md)
 - **Por qué no está el PDF acá:** el repositorio es público y los libros son de la UNSL (© 2026). Guardamos solo los links y un temario escrito con nuestras palabras.
 
 ## Los archivos

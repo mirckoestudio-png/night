@@ -10,7 +10,7 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 
 | Tema | Dónde aparece | Estado | Apunte |
 |---|---|---|---|
-| **Ecuaciones, inecuaciones y sistemas de ecuaciones** | Ingreso LAyGD, Unidad 2 (confirmado). Ingreso UNdeC, Lógica clase 3 (confirmado) | **Es el primer tema compartido de verdad.** Temarios en [LAyGD](../LAyGD/ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md) y [UNdeC](../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md) | Pendiente |
+| **Ecuaciones, inecuaciones y sistemas de ecuaciones** | Ingreso LAyGD, Unidad 2 (confirmado). Ingreso UNdeC, Lógica clase 3 (confirmado) | **Es el primer tema compartido de verdad.** Temarios en [LAyGD](../LAyGD/ingreso/material/2026-12-11_cuadernillo-ingreso-2027.md) y [UNdeC](../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md) | Apuntes hechos (2026-12-12): [del enunciado a la ecuación](apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md), [ecuaciones](apuntes/2027-01-26_ecuaciones.md), [proporcionalidad](apuntes/2027-01-29_proporcionalidad.md) y [sistemas](apuntes/2027-02-02_sistemas-de-ecuaciones.md). Las inecuaciones están en la [carpeta de la LAyGD](../LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md), porque el temario de la UNdeC no las nombra |
 | Funciones: lineales, exponenciales y cuadráticas | Ingreso LAyGD, Unidad 1 (confirmado). Base de Cálculo I (LAyGD) y Cálculo (Ciencia de Datos UNdeC) | Temario listo | Pendiente |
 | Proporcionalidad: directa, inversa y compuesta | Ingreso LAyGD, Unidad 2 (confirmado). Porcentajes en Lógica de la UNdeC | Temario listo | Pendiente |
 | Matemática básica: campo numérico (naturales, enteros, racionales, potencias, raíces, MCD y mcm) | Cuadernillo de Matemática de la UNdeC (confirmado). El de la LAyGD no lo trae como unidad aparte | Temario listo en [UNdeC](../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md) | Pendiente |
@@ -34,5 +34,9 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 | [Excel: BUSCARX, SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO](apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md) | 21 y 23/12 | Excel III (3) y Excel IV (3) |
 | [SQL I: SELECT, FROM, WHERE, ORDER BY, LIMIT y LIKE](apuntes/2026-12-25_sql-select-where-order-by.md) | 25 al 30/12 | SQL I (12) |
 | [SQL II: contar y resumir con COUNT, SUM, AVG, GROUP BY y HAVING](apuntes/2027-01-01_sql-group-by-having.md) | Semana 4 (1 al 7/1) | Todavía no: se cargan con los días de la semana 4 |
+| [Del enunciado a la ecuación: pasar del castellano a la matemática](apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md) | Semana 7 | Todavía no: se cargan con los días de la semana 7 |
+| [Ecuaciones: despejar sin romper nada](apuntes/2027-01-26_ecuaciones.md) | Semana 7 | Todavía no |
+| [Proporcionalidad directa e inversa, regla de tres y porcentajes](apuntes/2027-01-29_proporcionalidad.md) | Semana 8 | Todavía no |
+| [Sistemas de dos ecuaciones con dos incógnitas](apuntes/2027-02-02_sistemas-de-ecuaciones.md) | Semana 8 | Todavía no |
 
 Los nombres de archivo llevan la fecha del primer día del plan de cada tema, así quedan en el orden en que se estudian. Todos son de elaboración propia (2026-12-12), con links a material público de universidades para leer más. Las tarjetas de cada tema "duermen" hasta que marcás su día en la pestaña Temas de Night.

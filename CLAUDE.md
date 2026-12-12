@@ -120,7 +120,7 @@ La persona tiene un límite de uso de 5 horas, más un tope semanal, y quiere ap
 ## Pendientes
 
 - [ ] LAyGD: preinscripción hecha, formulario guardado en PDF y secundario terminado en 2024. Falta conseguir la copia legalizada del analítico para abril.
-- [ ] Hacer los apuntes del cuadernillo de la LAyGD (van a `estudios/LAyGD/ingreso/apuntes/`). Hechos: 1.1, 1.2 y 1.3. Siguen 1.4 (semana 6), 1.5 (semana 7) y la Unidad 2. Ecuaciones y sistemas van a `comun/apuntes/`, porque también están en el ingreso de la UNdeC.
+- [ ] Tarjetas de los 10 apuntes del cuadernillo de la LAyGD (hechos el 2026-12-12: 1.1 a 1.5 e inecuaciones en `estudios/LAyGD/ingreso/apuntes/`; del enunciado a la ecuación, ecuaciones, proporcionalidad y sistemas en `comun/apuntes/`): se crean con `--dia` cuando se carguen las semanas 5 a 8 en `app/plan.js`.
 - [ ] **UNdeC, urgente:** preguntarle si mandó la documentación (paso 2) a docdigital@undec.edu.ar, como dijo que haría el 2026-12-12, y si mandó el mail que pregunta a la UNdeC si el ingreso de febrero (1 al 26/2) es virtual para las carreras a distancia. El borrador del mail se le pasó en el chat el 2026-12-11.
 - [ ] Cuando la UNdeC confirme la modalidad del ingreso de febrero: ajustar `app/plan.js` y `docs/plan-2027.md`, porque se superpone con el ingreso de la LAyGD (10/2 al 15/3).
 - [ ] UNdeC: preguntar (a infoingreso o al coordinador, tecsistemas@undec.edu.ar) si el módulo disciplinar de estas carreras es Matemática, Lógica o los dos. La explicación completa para la persona está en `estudios/UNdeC/ingreso/guia-del-ingreso.md`.

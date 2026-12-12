@@ -145,3 +145,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** empezaron los apuntes del cuadernillo 2027 de la LAyGD: "Funciones y modelos" (1.1) y "Modelos lineales" (1.2), en `estudios/LAyGD/ingreso/apuntes/`, para la semana 5. Tienen ejemplos propios, los pasos en Excel y GeoGebra, y los videos que recomienda el libro. Las tarjetas se crean cuando se cargue la semana 5.
 
 - **2026-12-12:** apunte "Modelos exponenciales" (sección 1.3 del cuadernillo), para la semana 6. El corrector revisó los apuntes 1.1 y 1.2.
+
+- **2026-12-12:** quedaron terminados los apuntes del cuadernillo 2027 de la LAyGD: cuadráticos (1.4), oferta, demanda y utilidad (1.5) e inecuaciones, en `estudios/LAyGD/ingreso/apuntes/`; y del enunciado a la ecuación, ecuaciones, proporcionalidad y sistemas, en `estudios/comun/apuntes/`, porque también sirven para el ingreso de la UNdeC. Son 10 apuntes propios, con ejemplos inventados y los pasos en Excel y GeoGebra; los números se comprobaron con un programa. Las tarjetas se crean cuando se carguen las semanas 5 a 8.
