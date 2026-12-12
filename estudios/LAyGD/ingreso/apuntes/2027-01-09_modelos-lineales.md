@@ -1,6 +1,6 @@
 # Modelos lineales: la recta, la pendiente y los pronósticos
 
-- **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.2). Vuelve en Cálculo I y en todas las materias de estadística, como regresión lineal.
+- **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.2). Vuelve en Cálculo I y en las materias de estadística, como regresión lineal.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.2 y Trabajo Práctico 1, consultado el 2026-12-12. Apoyo: la función lineal del capítulo 2 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP). Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -76,24 +76,27 @@ El cuadernillo trabaja así, y el ingreso también. Ejemplo: un envío cuesta se
 **En Excel:**
 1. Mirá la tabla: cada 5 km, el precio sube $1.000. Es lineal.
 2. Seleccioná A2:B6, sin los encabezados. Andá a **Insertar → Gráficos → Dispersión**.
-3. Hacé clic derecho sobre un punto → **Agregar línea de tendencia** → **Lineal**, y tildá **Presentar ecuación en el gráfico** y **Presentar el valor R cuadrado**. Te muestra *y = 200x + 2000* y *R² = 1*: los puntos están exactamente sobre la recta. En el mismo cuadro, la opción **Pronóstico → Hacia delante** estira la recta para ver el futuro.
+3. Hacé clic derecho sobre un punto → **Agregar línea de tendencia** → **Lineal**, y tildá **Presentar ecuación en el gráfico** y **Presentar el valor R cuadrado**. Te muestra *y = 200x + 2000* y *R² = 1*: los puntos están exactamente sobre la recta. En el mismo cuadro, la opción **Hacia delante** (en la parte de Pronóstico o Extrapolar, según la versión) estira la recta hacia valores de *x* más grandes: si ponés 15, llega hasta 40 km.
 4. Lo mismo, con funciones:
    - =PENDIENTE(B2:B6;A2:A6) da 200;
    - =INTERSECCION.EJE(B2:B6;A2:A6) da 2000;
    - =PRONOSTICO.LINEAL(40;B2:B6;A2:A6) da 10000: un envío a 40 km costaría $10.000. En versiones viejas de Excel se llama =PRONOSTICO.
 
-   Las tres piden primero la columna de las **salidas** (*y*) y después la de las **entradas** (*x*).
+   En las tres, de las dos columnas va primero la de las **salidas** (*y*) y después la de las **entradas** (*x*). PRONOSTICO.LINEAL lleva antes de las columnas el valor de *x* que querés pronosticar (el 40).
+
+**A mano**, con los puntos (5; 3.000) y (25; 7.000): *a = (7.000 − 3.000) ÷ (25 − 5) = 200*. Reemplazo el punto (5; 3.000) en *y = 200x + b*: *3.000 = 200 · 5 + b*, así que *b = 2.000*. La recta es *y = 200x + 2.000*.
 
 **En GeoGebra** (el cuadernillo recomienda bajar GeoGebra Clásico 5):
+- Ojo con la escritura: en GeoGebra las coordenadas se separan con **coma** y los decimales van con **punto**, por ejemplo (2.5, 6000). No escribas el punto de los miles: para GeoGebra, 3.000 es tres.
 - En la barra de Entrada escribí `A = (5, 3000)` y `B = (25, 7000)`, y después `Recta(A, B)`. Te da la recta que pasa por los dos puntos. Si la ecuación aparece en otra forma, con clic derecho podés elegir la forma *y = ax + b*.
 - Con muchos puntos: `l = {(5, 3000), (10, 4000), (15, 5000), (20, 6000), (25, 7000)}` y después `AjusteLineal(l)`.
-- Como los números son grandes, vas a tener que alejar el zoom para ver los puntos.
+- Como *x* va de 5 a 25 e *y* de 3.000 a 7.000, con el zoom común los puntos no se ven bien. Hacé clic derecho en un lugar vacío de la Vista Gráfica y elegí **Mostrar todos los objetos** (o una opción parecida, según la versión): acomoda los ejes para que entren todos.
 
 **Recordá:** el modelo dibuja una línea continua, como si la entrada pudiera tomar cualquier valor. Si la entrada son unidades enteras (alfajores, personas), redondeá con criterio: si con tu presupuesto la cuenta da 800,6 alfajores, hacés 800, porque el que sigue no te alcanza.
 
 ## Para qué te sirve
 
-- **En el ingreso:** es el modelo de la mitad de los problemas del Trabajo Práctico 1 (costos, depreciación y demanda), y es la base de oferta y demanda (semana 7).
+- **En el ingreso:** es el modelo de varios problemas del Trabajo Práctico 1 (costos, depreciación y demanda), y es la base de oferta y demanda (semana 7).
 - **En la carrera:** ajustar una recta a datos es la **regresión lineal**, el primer modelo de predicción que se ve en estadística. La línea de tendencia de Excel ya es una regresión.
 - **En datos:** la pendiente es lo que buscás cuando preguntás "¿cuánto cambia esto por cada…?" (ventas por mes, gasto por persona).
 
@@ -130,6 +133,6 @@ El cuadernillo trabaja así, y el ingreso también. Ejemplo: un envío cuesta se
 4. a) La pendiente es *(640.000 − 800.000) ÷ (4 − 0) = −40.000*: pierde $40.000 por año. Al comprarla (*t = 0*) valía 800.000. ***V(t) = −40.000t + 800.000***.
    b) *40.000 ÷ 800.000 = 0,05*, o sea, el **5 %** del valor de compra por año.
    c) El 25 % de 800.000 es 200.000. *−40.000t + 800.000 = 200.000* → *t = 600.000 ÷ 40.000 = 15*. A los **15 años**.
-   d) *−40.000t + 800.000 = 0* → ***t = 20*** años. Para la contabilidad tiene sentido: es cuando termina de "amortizarse". En la vida real, una heladera de 20 años no vale exactamente $0 si todavía anda: el modelo es una simplificación.
+   d) *−40.000t + 800.000 = 0* → ***t = 20*** años. Para la contabilidad tiene sentido: es cuando termina de "amortizarse", o sea, cuando en los registros contables ya no vale nada. En la vida real, una heladera de 20 años no vale exactamente $0 si todavía anda: el modelo es una simplificación.
 5. El 5 % del valor de compra es **siempre la misma cantidad**: 500 pesos por año. El valor baja de a 500 (10.000, 9.500, 9.000, 8.500), con pendiente fija de −500: es lineal.
    El 5 % del valor **actual** se calcula sobre un número cada vez más chico: el primer año pierde 500, el segundo 475 y el tercero 451,25 (10.000, 9.500, 9.025, 8.573,75). Como lo que pierde no es siempre igual, no es una recta: es un modelo **exponencial**.

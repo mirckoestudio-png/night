@@ -14,7 +14,7 @@ La cantidad que conocés o elegís es la **entrada** (variable independiente). L
 
 Para que sea una función hay una sola condición: **a cada entrada le toca una sola salida**. Si comprás 2 kilos, pagás un precio, no dos precios distintos.
 
-En el ingreso de la LAyGD no te van a pedir graficar a mano. Lo que importa es usar la función para **entender una situación real y hacer pronósticos**, con Excel y GeoGebra.
+El cuadernillo aclara que su foco no está en graficar a mano: los gráficos se hacen con Excel y GeoGebra. Igual tenés que saber **leer** un gráfico, porque en las autoevaluaciones te muestran una recta y te preguntan cómo es. Lo central es usar la función para **entender una situación real y hacer pronósticos**.
 
 ## Conceptos clave
 
@@ -23,10 +23,10 @@ En el ingreso de la LAyGD no te van a pedir graficar a mano. Lo que importa es u
 - **Variable dependiente (salida):** la que se calcula a partir de la entrada.
 - **Nombrar bien las variables:** el cuadernillo insiste mucho en esto. No alcanza con decir "valor" o "costo": hay que decir **qué** es y **en qué unidad**. Por ejemplo: "*C*: costo total de producción del mes, en pesos" y "*q*: cantidad de kilos producidos en el mes".
 - **Cómo se lee *C(q)*:** "C de q". Es el costo cuando se producen *q* kilos. **No es una multiplicación.** *C(100)* es el costo de producir 100 kilos.
-- **Dominio:** los valores de entrada que tienen sentido.
-- **Dominio restringido:** el dominio que pone el problema. No se pueden producir −3 kilos, y si la fábrica hace como máximo 50.000 kilos, el dominio va de 0 a 50.000.
-- **Rango:** los valores de salida que toma la función para ese dominio. El cuadernillo le dice *rango*; otros libros le dicen *imagen*. Es lo mismo.
-- **Tres formas de mostrar una función:** con una **fórmula** (*C(q) = 15q + 80.000*), con una **tabla** de valores o con un **gráfico**. Las tres cuentan lo mismo. En el ingreso vas a tener que pasar de una a otra.
+- **Dominio:** todos los valores de entrada con los que se puede hacer la cuenta. En *C(q) = 15q + 80.000* se puede poner cualquier número, hasta −3.
+- **Dominio restringido:** la parte del dominio que tiene sentido en el problema. No se pueden producir −3 kilos, y si la fábrica hace como máximo 50.000 kilos, el dominio restringido va de 0 a 50.000.
+- **Rango:** los valores de salida que toma la función para ese dominio. El cuadernillo le dice *rango*; otros libros le dicen *imagen*. Es lo mismo. Ojo: en Excel, "rango" quiere decir otra cosa: un grupo de celdas, como B2:B6.
+- **Formas de mostrar una función:** con una **fórmula** (*C(q) = 15q + 80.000*), con una **tabla** de valores, con un **gráfico** o con un **diagrama de flechas**. Todas describen la misma relación. En el ingreso vas a tener que pasar de una a otra.
 - **Modelo:** una versión simplificada de la realidad. Sirve para **pronosticar**: estimar qué va a pasar con valores que todavía no conocés.
 
 ### ¿Cómo me doy cuenta de si algo es una función?
@@ -64,12 +64,12 @@ El ingreso pregunta siempre en las dos direcciones: "¿cuánto sale si…?" (das
 ## Para qué te sirve
 
 - **Para todo el ingreso:** los modelos lineales, exponenciales y cuadráticos de las próximas semanas son tipos de función. Si esto está claro, lo que viene es aprender sus formas.
-- **Para bases de datos:** la idea de "a cada entrada, una sola salida" es la misma que la **dependencia funcional** de la normalización (semana 6). En una tabla de alumnos, a cada número de alumno le corresponde un solo nombre.
+- **Para bases de datos:** la idea de "a cada entrada, una sola salida" es la misma que la **dependencia funcional** de la normalización (semana 6). En una tabla de estudiantes, a cada número de estudiante le corresponde un solo nombre.
 - **Para estadística:** cuando quieras predecir una variable a partir de otra, vas a hablar de variable explicativa y variable respuesta. Es la misma idea de entrada y salida.
 
 ## Cómo lo toman en el ingreso
 
-- En las autoevaluaciones 2026 (ver [`2026-12-11_sitio-estudiantes-laygd-2026.md`](../material/2026-12-11_sitio-estudiantes-laygd-2026.md)) aparecen preguntas de verdadero o falso como "¿Este diagrama de flechas representa una función?".
+- En las autoevaluaciones 2026 del sitio de estudiantes (no oficial; ver [`2026-12-11_sitio-estudiantes-laygd-2026.md`](../material/2026-12-11_sitio-estudiantes-laygd-2026.md)) aparecen preguntas de verdadero o falso como "¿Este diagrama de flechas representa una función?".
 - En el Trabajo Práctico 1 del cuadernillo, los problemas tienen contexto (costos, precios, valores contables) y piden nombrar las variables, dar el dominio restringido y el rango, y usar la función para pronosticar.
 
 **Videos que recomienda el cuadernillo** (no los pude ver: solo sé lo que dice el libro de cada uno):
