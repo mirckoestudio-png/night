@@ -97,7 +97,8 @@ Teléfono: (0266) 4520300, interno 5131.
 - [2026-12-11: Sitio de estudiantes "LAyGD (2026)"](ingreso/material/2026-12-11_sitio-estudiantes-laygd-2026.md): autoevaluaciones y clases del ingreso 2026, exámenes de ingresos anteriores, y programas y material de las materias. **No es oficial**
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
-Todavía nada.
+Del cuadernillo, todavía nada.
+- Apuntes de base, en `comun/` (sirven para las tres carreras): [lógica](../comun/apuntes/2026-12-11_logica-proposicional.md), [conjuntos](../comun/apuntes/2026-12-15_conjuntos.md), [Excel básico](../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md), [BUSCARX y SUMAR.SI.CONJUNTO](../comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md), [modelado de datos](../comun/apuntes/2026-12-18_modelado-de-datos.md) y [SQL I](../comun/apuntes/2026-12-25_sql-select-where-order-by.md). La lógica es la Unidad 1 de Introducción al Álgebra.
 
 ### Ingreso: práctica (`ingreso/practica/`)
 - [Preguntas con el estilo del ingreso](ingreso/practica/2026-12-11_preguntas-estilo-ingreso.md): 13 preguntas inventadas, con pistas y respuestas

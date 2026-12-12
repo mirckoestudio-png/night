@@ -36,7 +36,8 @@ El tablero completo está en `estudios/README.md`.
 - `docs/proximo-paso.md`: la nota que cada sesión de construcción le deja a la siguiente. El gancho de inicio la muestra. **Al terminar una sesión de construcción, reescribila** (máximo 12 líneas con guion).
 - `docs/mapa-del-codigo.md`: qué función o sección está en qué línea de cada archivo de `app/`. Se rehace solo en cada commit que toca `app/`. **Leelo antes de abrir un archivo de `app/`.**
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
-- `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push.
+- `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push. Las tarjetas con `dia` duermen hasta que la persona marca ese tema en Temas (en `/repaso`, pasá `--hechos`).
+- `estudios/comun/apuntes/`: los apuntes de base de las semanas 1 a 3 (lógica, conjuntos, Excel, modelado y SQL I). Cada día de `PLAN_DIAS` apunta al suyo con `apunte`.
 - `app/cerebro.js`: las tarjetas y los `.md` de `estudios/` para la pestaña Cerebro. **No se edita a mano**: lo arma `.claude/hooks/cerebro.js` y el guardián lo rehace en cada commit que toca `estudios/`.
 - `estudios/sql/`: la base de práctica de SQL (`datos.sql`, con datos reales de las carreras y sesiones inventadas) y 20 ejercicios.
 - `.claude/`: las habilidades (`skills/`: material, apunte, tutor, feynman, repaso, sql y simulacro), los agentes (`agents/`: corrector, verificador y bibliotecario), el gancho de inicio (`hooks/`) y `settings.json`, con 3 plugins oficiales y Ponytail. Cómo se usan: `docs/skills-y-plugins.md`.
@@ -101,6 +102,7 @@ El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, 
   - el link del grupo de WhatsApp ni nombres de personas;
   - libros con derechos de autor: las carpetas Bibliografía y CONAMAT, Stewart, Sullivan, Spiegel y Anton.
 - **Pestaña Temas:** lo que la persona marca se guarda en la tabla `temas` de la base de Night, con la fecha del día del plan como id. **No cambies las fechas de `PLAN_DIAS` que ya pasaron**: se perdería lo marcado. Para sumar días, agregá fechas nuevas.
+- **Google Calendar:** el calendario de la persona tiene las fechas clave (con avisos), los días del plan hasta el 31/12 y las semanas 4 a 15 (cargados el 2026-12-12). Si cambia una fecha o se cargan días nuevos, actualizalo también ahí, sin duplicar eventos.
 - **Pestaña Cerebro:** lo que la persona contesta en Night va a la tabla `repasos` con `sync: false`. Antes de cada `/repaso`, pasalo al mazo (paso 0 de la habilidad) y marcalo `sync: true` **solo después de republicar**.
 - **Pestaña Carreras:** los datos están en `app/carreras.js`. Si cambia una fecha, se actualiza ahí y se republica. **No cambies los `id` de los pendientes**: lo marcado se guarda en la tabla `carreras` de la base de Night y se perdería.
 - **Videos:** desde acá no se pueden ver, solo se conoce su título.

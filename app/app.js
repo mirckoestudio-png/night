@@ -194,6 +194,9 @@ function renderFoco() {
   b.hidden = !dia || antes;
   b.textContent = hecho ? 'Desmarcar' : 'Ya lo hice';
   b.dataset.fecha = fecha;
+  const ap = $('foco-apunte'), ruta = dia && dia.apunte && MAZO.apuntes.some(a => a.ruta === dia.apunte) ? dia.apunte : '';
+  ap.hidden = !ruta;
+  ap.dataset.ruta = ruta;
 
   if (dia) {
     $('foco-tema').textContent = (antes ? 'Primer día: ' : fecha < h ? '' : 'Hoy: ') + dia.tema;
@@ -552,8 +555,22 @@ function estadoTarjetas() {
       t.proxima = sumarDias(r.fecha, espera);
       t.historial.push({ fecha: r.fecha, resultado: r.resultado });
     }
-    return t;
+    return despertar(t);
   });
+}
+
+// Una tarjeta con "dia" es de un tema del plan: duerme hasta que marcás ese tema en Temas
+// (no tiene sentido repasar lo que todavía no estudiaste). Si lo marcás tarde,
+// la primera vez aparece al día siguiente de marcarlo, como cualquier tarjeta nueva.
+function despertar(t) {
+  if (!t.dia) return t;
+  const fila = E.temas.find(x => x.id === t.dia && x.hecho);
+  if (!fila) { t.dormida = true; return t; }
+  if (!t.historial.length && fila.cambiado) {
+    const primera = sumarDias(fechaISO(new Date(fila.cambiado)), 1);
+    if (primera > t.proxima) t.proxima = primera;
+  }
+  return t;
 }
 
 async function responderTarjeta(id, resultado) {
@@ -562,13 +579,15 @@ async function responderTarjeta(id, resultado) {
 }
 
 function renderCerebro() {
-  const h = hoy(), tarjetas = estadoTarjetas();
+  const h = hoy(), todas = estadoTarjetas(), tarjetas = todas.filter(t => !t.dormida);
+  const dormidas = todas.length - tarjetas.length;
   // Las que vencen hoy, en el mismo orden que /repaso: la más atrasada primero.
   const tocan = tarjetas.filter(t => t.proxima <= h)
     .sort((a, b) => a.proxima.localeCompare(b.proxima) || a.caja - b.caja || a.id.localeCompare(b.id));
   const hechasHoy = tarjetas.reduce((n, t) => n + t.historial.filter(x => x.fecha === h).length, 0);
   $('repaso-cuenta').textContent = (tocan.length ? (tocan.length === 1 ? 'Te toca 1 tarjeta' : 'Te tocan ' + tocan.length + ' tarjetas') : 'No te quedan tarjetas para hoy')
-    + (hechasHoy ? ' · contestaste ' + hechasHoy + ' hoy' : '') + '.';
+    + (hechasHoy ? ' · contestaste ' + hechasHoy + ' hoy' : '') + '.'
+    + (dormidas ? ' Otras ' + dormidas + ' esperan a que marques su tema en Temas.' : '');
 
   const t = tocan[0];
   if (!t) {
@@ -1124,6 +1143,13 @@ async function iniciar() {
   if (area) elegir('sesion-tema', area);
   armarDocumentos();
   $('foco-hecho').addEventListener('click', ev => { const f = ev.currentTarget.dataset.fecha; marcarTema(f, !temaHecho(f)); });
+  // "Leer el apunte": va a Cerebro y abre el apunte del tema (después de que la pestaña vuelve arriba).
+  $('foco-apunte').addEventListener('click', ev => {
+    const ruta = ev.currentTarget.dataset.ruta;
+    if (location.hash === '#cerebro') return abrirDocumento(ruta);
+    addEventListener('hashchange', () => abrirDocumento(ruta), { once: true });
+    location.hash = '#cerebro';
+  });
 
   // Qué hace cada botón.
   $('form-prioridad').addEventListener('submit', async ev => {

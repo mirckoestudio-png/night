@@ -17,10 +17,11 @@ Night también muestra las tarjetas (pestaña Cerebro). Lo que la persona contes
 4. Commit y push de `estudios/repaso/tarjetas.json`. El guardián (`.githooks/pre-commit`) rehace `app/cerebro.js` y lo suma al commit.
 5. Republicá Night con los 8 archivos de `app/` (solo cambian datos, no el diseño).
 6. **Recién después de republicar**, marcá cada respuesta con `db_write`: `op: "merge"`, `data: { sync: true }` y el `ifVersion` que te dio `db_query`. Si lo marcás antes, Night deja de contarla hasta que se publique la versión nueva.
+7. **Los temas hechos.** Muchas tarjetas tienen un campo `dia` (el día del plan de su tema) y "duermen" hasta que la persona marca ese tema en la pestaña Temas. Para saber cuáles están despiertas: `db_query` en `data/users/<id>/night/temas` con `where: { hecho: true }`. Los `id` de esas filas son las fechas; pasalas a la sesión con `--hechos fecha1,fecha2,…`. Si no podés leer la base, preguntale a la persona qué temas ya estudió.
 
 ## Sesión de repaso
 
-1. Corré `python3 .claude/skills/repaso/repaso.py hoy`. Si no hay tarjetas para hoy, decilo y ofrecé otra cosa (por ejemplo, el tema del día).
+1. Corré `python3 .claude/skills/repaso/repaso.py hoy --hechos <fechas del paso 0.7>`. Si no hay tarjetas para hoy, decilo y ofrecé otra cosa (por ejemplo, el tema del día).
 2. Hacé **una pregunta por vez**. Mostrá solo la pregunta, nunca la respuesta.
 3. Cuando la persona conteste, mirá la respuesta guardada con `python3 .claude/skills/repaso/repaso.py ver <id>` y comparala con lo que dijo:
    - si lo dijo con sus palabras y está bien, es **bien**. No hace falta que repita la tarjeta palabra por palabra;
@@ -44,6 +45,7 @@ python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica II" --pregunta "
 - La respuesta, en palabras simples y con un ejemplo si hace falta.
 - Anotá siempre la fuente: el apunte, el link, o "lo explicó Claude en la sesión del AAAA-MM-DD".
 - Entre 5 y 10 tarjetas por tema. Las preguntas de práctica de los apuntes son buenas candidatas.
+- **Tarjetas por adelantado:** si preparás tarjetas de un tema que la persona todavía no estudió, agregá `--dia AAAA-MM-DD` con el día del plan de ese tema. Así duermen hasta que lo marque como hecho en Temas, y aparecen por primera vez al día siguiente. Las de las semanas 1 a 3 se cargaron así el 2026-12-12.
 
 ## Cómo funcionan las cajas
 

@@ -352,7 +352,7 @@ const DOCUMENTOS = {
   laygd: [
     { grupo: 'Para empezar: lo más útil para el ingreso', fuente: 'estudiantes', items: [
       { texto: 'Libro de Matemática del ingreso 2027', url: archivo('1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ'), tipo: 'pdf', fuente: 'oficial', nota: 'Es el que tenés que estudiar. Lo publica la carrera.' },
-      { texto: 'Herramientas del entorno virtual 2027', url: archivo('1z4cT8UkN54WIH5XRcU70rk_d93Lu08j9'), tipo: 'pdf', fuente: 'oficial', nota: 'Excel y GeoGebra, que se evalúan en el ingreso.' },
+      { texto: 'Herramientas del entorno virtual 2027', url: archivo('1z4cT8UkN54WIH5XRcU70rk_d93Lu08j9'), tipo: 'pdf', fuente: 'oficial', nota: 'Cómo usar el campus virtual (Moodle), el SIU Guaraní y las clases por Zoom o Meet. No trae Excel.' },
       { texto: 'Modelo de examen 1', url: archivo('1Nn3ajvQqh0ZpofnU6-ron4Uc9xWeo0Ph'), tipo: 'pdf', nota: 'De un ingreso anterior (2024).' },
       { texto: 'Modelo de examen 2', url: archivo('12WFiMXyxfLkjFi7sg3xVXN7hDpeyIxS9'), tipo: 'pdf', nota: 'De un ingreso anterior (2024).' },
       { texto: 'Problema a desarrollar de la Unidad 1, resuelto', url: archivo('1-UUDa2DkHOY1Seao1p-LFAphuTB_Ttn2'), tipo: 'pdf', nota: 'El tipo de problema con datos y pronóstico que toman.' },

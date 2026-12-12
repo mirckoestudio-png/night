@@ -9,12 +9,15 @@ Cómo decide cuándo vuelve una tarjeta (sistema de cajas de Leitner):
 - Días de espera por caja: 1, 3, 7, 14, 30, 60, 120.
 - "bien": sube una caja.  "duda": se queda y vuelve en la mitad del tiempo.
   "mal": vuelve a la caja 0 y aparece mañana.
+- Una tarjeta puede estar atada a un día del plan (campo "dia"). Esa tarjeta
+  "duerme" hasta que marcás ese tema como hecho en la pestaña Temas de Night:
+  no tiene sentido repasar algo que todavía no estudiaste.
 
 Uso (desde la raíz del repositorio):
-  python3 .claude/skills/repaso/repaso.py hoy [--max 15]
+  python3 .claude/skills/repaso/repaso.py hoy [--max 15] [--hechos 2026-12-11,2026-12-12]
   python3 .claude/skills/repaso/repaso.py ver <id>
   python3 .claude/skills/repaso/repaso.py responder <id> bien|duda|mal
-  python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica I" --pregunta "..." --respuesta "..." --fuente "..."
+  python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica I" --pregunta "..." --respuesta "..." --fuente "..." [--dia 2026-12-12]
   python3 .claude/skills/repaso/repaso.py resumen [--corto]
 Todas aceptan --fecha AAAA-MM-DD para probar con otro día.
 """
@@ -66,15 +69,28 @@ def buscar(datos, id_):
     sys.exit(f'No encontré la tarjeta "{id_}". Mirá los id con: repaso.py hoy')
 
 
-def vencidas(datos, dia):
-    lista = [t for t in datos['tarjetas'] if date.fromisoformat(t['proxima']) <= dia]
+def despierta(t, hechos):
+    # Sin la lista de días hechos (hechos = None), solo cuenta la fecha.
+    return hechos is None or not t.get('dia') or t['dia'] in hechos
+
+
+def vencidas(datos, dia, hechos=None):
+    lista = [t for t in datos['tarjetas'] if date.fromisoformat(t['proxima']) <= dia and despierta(t, hechos)]
     return sorted(lista, key=lambda t: (t['proxima'], t['caja'], t['id']))
+
+
+def lista_hechos(texto):
+    return None if texto is None else {f.strip() for f in texto.split(',') if f.strip()}
 
 
 def cmd_hoy(args):
     datos = cargar()
     dia = hoy(args)
-    lista = vencidas(datos, dia)
+    hechos = lista_hechos(args.hechos)
+    lista = vencidas(datos, dia, hechos)
+    dormidas = 0 if hechos is None else len([t for t in datos['tarjetas'] if not despierta(t, hechos)])
+    if dormidas:
+        print(f'{dormidas} tarjeta(s) esperan a que marques su tema en Temas.')
     if not lista:
         print(f'Hoy ({dia}) no tenés tarjetas para repasar.')
         return
@@ -119,10 +135,14 @@ def slug(texto):
 def cmd_agregar(args):
     datos = cargar()
     dia = hoy(args)
+    # Si la tarjeta es de un día del plan, aparece por primera vez al día siguiente de ese día.
+    primera = dia + timedelta(days=INTERVALOS[0])
+    if args.dia:
+        primera = max(primera, date.fromisoformat(args.dia) + timedelta(days=1))
     base = slug(args.tema)
     usados = [int(m.group(1)) for t in datos['tarjetas'] if (m := re.fullmatch(re.escape(base) + r'-(\d+)', t['id']))]
     id_ = f'{base}-{(max(usados) if usados else 0) + 1:03d}'
-    datos['tarjetas'].append({
+    nueva = {
         'id': id_,
         'tema': args.tema,
         'pregunta': args.pregunta.strip(),
@@ -130,11 +150,14 @@ def cmd_agregar(args):
         'fuente': (args.fuente or '').strip(),
         'creada': dia.isoformat(),
         'caja': 0,
-        'proxima': (dia + timedelta(days=INTERVALOS[0])).isoformat(),
+        'proxima': primera.isoformat(),
         'historial': [],
-    })
+    }
+    if args.dia:
+        nueva['dia'] = args.dia
+    datos['tarjetas'].append(nueva)
     guardar(datos)
-    print(f'Tarjeta [{id_}] agregada. La primera vez aparece el {(dia + timedelta(days=1)).isoformat()}.')
+    print(f'Tarjeta [{id_}] agregada. La primera vez aparece el {primera.isoformat()}' + (f', si ya marcaste el tema del {args.dia}.' if args.dia else '.'))
 
 
 def cmd_resumen(args):
@@ -162,12 +185,14 @@ def main():
     p = argparse.ArgumentParser(description='Repaso espaciado de Night')
     p.add_argument('--fecha', help='usar otro día (AAAA-MM-DD), para probar')
     sub = p.add_subparsers(dest='cmd', required=True)
-    s = sub.add_parser('hoy'); s.add_argument('--max', type=int, default=15); s.set_defaults(f=cmd_hoy)
+    s = sub.add_parser('hoy'); s.add_argument('--max', type=int, default=15)
+    s.add_argument('--hechos', help='días del plan marcados como hechos en Temas, separados por coma'); s.set_defaults(f=cmd_hoy)
     s = sub.add_parser('ver'); s.add_argument('id'); s.set_defaults(f=cmd_ver)
     s = sub.add_parser('responder'); s.add_argument('id'); s.add_argument('resultado', choices=['bien', 'duda', 'mal']); s.set_defaults(f=cmd_responder)
     s = sub.add_parser('agregar')
     s.add_argument('--tema', required=True); s.add_argument('--pregunta', required=True)
     s.add_argument('--respuesta', required=True); s.add_argument('--fuente', default='')
+    s.add_argument('--dia', help='día del plan (AAAA-MM-DD): la tarjeta duerme hasta que marques ese tema')
     s.set_defaults(f=cmd_agregar)
     s = sub.add_parser('resumen'); s.add_argument('--corto', action='store_true'); s.set_defaults(f=cmd_resumen)
     # --fecha se puede poner antes o después del comando

@@ -36,16 +36,29 @@ const PLAN_ETAPAS = [
   { desde: 15, nombre: 'Transición a la cursada' },
 ];
 
-// Las semanas 1 a 3, día por día (hasta el 31 de diciembre). "area" es el tema que se elige solo en Estudiar.
+// Los apuntes de cada tema (están en estudios/ y se leen en la pestaña Cerebro).
+const APUNTES = {
+  logica: 'estudios/comun/apuntes/2026-12-11_logica-proposicional.md',
+  excel1: 'estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md',
+  conjuntos: 'estudios/comun/apuntes/2026-12-15_conjuntos.md',
+  modelado: 'estudios/comun/apuntes/2026-12-18_modelado-de-datos.md',
+  excel2: 'estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md',
+  sql1: 'estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md',
+};
+
+// Las semanas 1 a 3, día por día (hasta el 31 de diciembre). "area" es el tema que se elige solo en Estudiar;
+// "apunte" es el que se abre con el botón "Leer el apunte" de Hoy.
 const PLAN_DIAS = {
   '2026-12-11': {
     area: 'Lógica',
+    apunte: APUNTES.logica,
     tema: 'Lógica I: proposiciones y los conectores Y, O, NO',
     hacer: 'Escribí 10 frases de tu día como proposiciones ("estudié más de una hora") y decidí si son verdaderas o falsas. Después combiná algunas con Y, O y NO y decidí el valor de cada combinación.',
     extra: 'A la noche, hacé tu primer cierre en Night.',
   },
   '2026-12-12': {
     area: 'Lógica',
+    apunte: APUNTES.logica,
     tema: 'Lógica II: tablas de verdad y el "si… entonces"',
     hacer: 'Armá a mano las tablas de verdad de Y, O y NO. Después la de "p Y (q O NO r)". Comprobalas con Claude.',
     pista: 'Incluí el condicional "si p entonces q" y por qué es verdadero cuando p es falso.',
@@ -53,12 +66,14 @@ const PLAN_DIAS = {
   },
   '2026-12-13': {
     area: 'Lógica',
+    apunte: APUNTES.logica,
     tema: 'Repaso con la técnica Feynman (día liviano)',
     hacer: 'Sin mirar nada, explicale a Claude lo que aprendiste de lógica como si fuera para un chico de 12 años. Pedile que te marque los errores y lo que te faltó. Después mirá tu progreso en la pestaña Cerebro de Night.',
     pista: 'En vez de explicarme vos, pedime que yo te explique lógica proposicional y marcame los errores y huecos de mi explicación.',
   },
   '2026-12-14': {
     area: 'Excel',
+    apunte: APUNTES.excel1,
     tema: 'Excel I: celdas, fórmulas y referencias',
     hacer: 'Hacé una planilla con tus sesiones de estudio de estos días (fecha, tema, minutos). Usá =SUMA y =PROMEDIO. Copiá una fórmula con y sin $ (por ejemplo $B$2) y mirá qué cambia.',
     extra: 'Si no tenés Excel, usá Google Sheets: es gratis y para esto sirve igual.',
@@ -66,17 +81,20 @@ const PLAN_DIAS = {
   },
   '2026-12-15': {
     area: 'Conjuntos',
+    apunte: APUNTES.conjuntos,
     tema: 'Conjuntos I: unión, intersección y diferencia',
     hacer: 'Hacé dos listas: series o películas que viste vos y las que vio alguien cercano. Calculá la unión, la intersección y las dos diferencias. Dibujá el diagrama de Venn.',
   },
   '2026-12-16': {
     area: 'Conjuntos',
+    apunte: APUNTES.conjuntos,
     tema: 'Conjuntos II: el puente hacia SQL',
     hacer: 'Traducí 5 preguntas a condiciones lógicas, por ejemplo "alumnos mayores de 18 Y que viven en mi ciudad". Después pedile a Claude que te muestre cómo se escribirían en SQL, solo para mirar.',
     pista: 'Mostrame cómo la lógica y los conjuntos aparecen en SQL (WHERE, AND, OR, NOT, UNION, INTERSECT), sin pretender que ya sepa SQL.',
   },
   '2026-12-17': {
     area: 'Excel',
+    apunte: APUNTES.excel1,
     tema: 'Excel II: tablas, filtros, SI y formato condicional',
     hacer: 'Convertí la planilla del lunes en una tabla (Ctrl+T). Ordená y filtrá. Agregá una columna con =SI(C2>=60;"Bien";"Corto") y pintá en color los días largos con formato condicional.',
   },
@@ -84,24 +102,28 @@ const PLAN_DIAS = {
   // Semana 2: modelado de datos y Excel (BUSCARX y SUMAR.SI.CONJUNTO).
   '2026-12-18': {
     area: 'Modelado',
+    apunte: APUNTES.modelado,
     tema: 'Modelado I: entidades, atributos y qué representa una fila',
     hacer: 'Hacé una lista de las "cosas" de tu estudio que querrías guardar: carreras, materias, sesiones, trámites. Cada una es una entidad. Para cada una, anotá 4 datos (sus atributos) y completá la frase "cada fila es una ___".',
     pista: 'Explicame qué es una entidad y un atributo con el ejemplo de una biblioteca, y por qué "¿qué representa una fila?" es la pregunta más importante.',
   },
   '2026-12-19': {
     area: 'Modelado',
+    apunte: APUNTES.modelado,
     tema: 'Modelado II: claves primarias y foráneas',
     hacer: 'A cada entidad de ayer ponele una clave primaria: un dato que nunca se repite. Probá con el nombre y buscá por qué falla. Después agregale a "sesiones" la columna que dice de qué materia es cada una: esa es una clave foránea.',
     pista: 'Explicame clave primaria y clave foránea con el ejemplo de los pedidos de un negocio, y qué pasa si una clave foránea apunta a algo que no existe.',
   },
   '2026-12-20': {
     area: 'Modelado',
+    apunte: APUNTES.modelado,
     tema: 'Repaso con la técnica Feynman (día liviano)',
     hacer: 'Sin mirar nada, explicale a Claude qué es una entidad, una clave primaria y una clave foránea, como si fuera para un chico de 12 años. Pedile que te marque los errores. Después hacé tus tarjetas en la pestaña Cerebro.',
     pista: 'En vez de explicarme vos, pedime que yo te explique entidades y claves, y marcame los errores y huecos de mi explicación.',
   },
   '2026-12-21': {
     area: 'Excel',
+    apunte: APUNTES.excel2,
     tema: 'Excel III: BUSCARX, la clave foránea de Excel',
     hacer: 'Hacé una hoja "Materias" con código, nombre y carrera de 5 materias. En tu planilla de sesiones sumá una columna con el código de la materia y traé el nombre con =BUSCARX(código;Materias!A:A;Materias!B:B). Probá con un código que no existe y mirá qué pasa.',
     extra: 'BUSCARX anda en Google Sheets y en Excel 2021 o más nuevo. Si tu Excel es anterior, usá BUSCARV.',
@@ -109,18 +131,21 @@ const PLAN_DIAS = {
   },
   '2026-12-22': {
     area: 'Modelado',
+    apunte: APUNTES.modelado,
     tema: 'Modelado III: relaciones 1 a 1, 1 a muchos y muchos a muchos',
     hacer: 'Clasificá estos pares: carrera y materias; materia y sesiones; persona y DNI; estudiantes y materias. Para el de muchos a muchos, inventá la tabla del medio. Después dibujá el diagrama entidad-relación de tu estudio.',
     pista: 'Explicame los tres tipos de relaciones con ejemplos de un club de fútbol, para que después yo clasifique los míos.',
   },
   '2026-12-23': {
     area: 'Excel',
+    apunte: APUNTES.excel2,
     tema: 'Excel IV: SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO',
     hacer: 'En tu planilla de sesiones, sumá los minutos de una materia con =SUMAR.SI.CONJUNTO(columna de minutos;columna de materia;"Lógica"). Después contá las sesiones de 60 minutos o más con CONTAR.SI.CONJUNTO. Al final, sumá una segunda condición, por ejemplo la fecha.',
     pista: 'Explicame SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO, y mostrame cómo se haría lo mismo en SQL con WHERE y GROUP BY, solo para mirar.',
   },
   '2026-12-24': {
     area: 'Modelado',
+    apunte: APUNTES.modelado,
     tema: 'Tu primer diseño: la base de datos de tu estudio (día liviano)',
     hacer: 'Pasá en limpio tu diseño: entidades, atributos, claves y relaciones. Después pedile a Claude que te muestre las tablas de la base de práctica de SQL (carreras, materias y sesiones) y compará qué hiciste igual y qué distinto. Esa base la usás la semana que viene.',
     extra: 'Es Nochebuena: con 45 minutos alcanza.',
@@ -130,6 +155,7 @@ const PLAN_DIAS = {
   // Semana 3: SQL I, liviana por las fiestas. Usa los niveles 1 y 2 de estudios/sql/ejercicios.md.
   '2026-12-25': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'SQL I: qué es SQL y las tablas de tu base de práctica (día liviano)',
     hacer: 'Solo 20 minutos. Pedile a Claude "/sql" y mirá las 3 tablas de la base de práctica: carreras, materias y sesiones. Para cada una, contestá la pregunta de la semana pasada: ¿qué representa una fila?',
     extra: 'Es Navidad: si no tenés ganas, saltealo. Queda pendiente en Temas y lo hacés otro día.',
@@ -137,30 +163,35 @@ const PLAN_DIAS = {
   },
   '2026-12-26': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'SQL I: SELECT, FROM y ORDER BY',
     hacer: 'Con "/sql", hacé los ejercicios 1 a 3 (nivel 1): mostrá una tabla entera, después solo dos columnas y después las materias en orden alfabético. Fijate dónde quedan "Álgebra" y "Ética" y pensá por qué.',
     pista: 'Explicame SELECT, FROM y ORDER BY con la tabla carreras de mi base de práctica. Dame un ejemplo y después dejame escribir a mí.',
   },
   '2026-12-27': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'Repaso con la técnica Feynman (día liviano)',
     hacer: 'Sin mirar nada, explicale a Claude qué hace una consulta con SELECT, FROM y ORDER BY, y qué tiene que ver con las tablas que diseñaste la semana pasada. Pedile que te marque los errores. Después hacé tus tarjetas en Cerebro.',
     pista: 'En vez de explicarme vos, pedime que yo te explique SELECT, FROM y ORDER BY, y marcame los errores y huecos de mi explicación.',
   },
   '2026-12-28': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'SQL I: filtrar con WHERE, AND y OR',
     hacer: 'Con "/sql", hacé los ejercicios 4 a 6 (nivel 2). En el 6 tienen que salir 5 materias: si te salen más, revisá los paréntesis. Es la misma lógica de Y y O de la semana 1.',
     pista: 'Explicame WHERE, AND y OR, y por qué "A AND B OR C" no es lo mismo que "A AND (B OR C)". Usá las tablas de verdad que ya vi.',
   },
   '2026-12-29': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'SQL I: NOT, LIMIT y LIKE',
     hacer: 'Con "/sql", hacé los ejercicios 7 a 9 (nivel 2): lo que NO es del primer cuatrimestre, las 2 sesiones más largas y las materias con "Datos" en el nombre.',
     pista: 'Explicame NOT, LIMIT y LIKE con el comodín %, con un ejemplo de cada uno en mi base de práctica.',
   },
   '2026-12-30': {
     area: 'SQL',
+    apunte: APUNTES.sql1,
     tema: 'SQL I: tus propias preguntas a la base',
     hacer: 'Escribí en castellano 5 preguntas que te interesen sobre tus carreras y tus sesiones ("¿qué materias de Estadística hay en 2.º año?"). Traducilas a SQL con "/sql" y corré cada una. Si una no se puede contestar con lo que sabés, anotala para enero.',
     pista: 'Ayudame a traducir mis preguntas a SQL con SELECT, WHERE y ORDER BY. Dame pistas de a una, no la consulta entera.',
