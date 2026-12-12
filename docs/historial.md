@@ -93,3 +93,10 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** rediseño, paso 4 de 4: **Carreras**. Arriba de cada carrera, la próxima fecha con los días que faltan (`proximaFecha`, en `app/app.js`). Ingreso, Documentos, Materias y Contacto quedan cerrados hasta abrirlos (`seccion`), y lo abierto sigue abierto aunque cambies de carrera o de tecnicatura. El botón "Documentos" abre la sección. Contacto volvió al final. Alto en el celular: de unos 7900 a unos 3300 px. Con esto terminó el rediseño en 4 pasos. Se republicó Night el mismo día (versión 1797055066-55f5).
 
 - **2026-12-12:** la persona pidió "el paso 5". Como el rediseño tenía 4, se tomó el detalle pendiente: en Cierre, en la computadora, los pasos 1 y 2 van apilados a la izquierda y los pasos 3 y 4 a la derecha (clase `col`), sin espacios vacíos. En el celular no cambia nada. La pestaña "Cerebro" queda para cuando la persona diga que arranque. Se republicó Night el mismo día (versión 1797055202-cb62).
+
+- **2026-12-12:** la persona pidió que lo que no hace un día no se pierda ("hoy me toca Lógica II, pero ayer no hice Lógica I"). Eligió:
+  - la pestaña Plan pasa a llamarse **Temas**: arriba, "Tus temas", con un casillero por día del plan ("Te quedó pendiente", "Hoy", "Lo que viene" y "Hechos"); abajo, la línea de tiempo;
+  - en Hoy, **lo más viejo primero**: la tarjeta principal muestra el tema pendiente más viejo, avisa cuántos hay atrasados y qué tocaba hoy, y tiene el botón "Ya lo hice";
+  - lo marcado se guarda en la tabla nueva `temas` de la base de Night (una fila por día, con id = la fecha);
+  - el coach del cierre recibe los temas atrasados y propone el más viejo como prioridad.
+  Falta: los temas día por día existen solo para la semana 1 (`PLAN_DIAS`). También eligió que Semana pase a estar dentro de Cerebro, y Cerebro con tarjetas, apuntes, lo que le cuesta y su progreso.

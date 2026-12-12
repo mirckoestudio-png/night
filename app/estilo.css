@@ -260,7 +260,8 @@ details.anio[open] > summary { margin-bottom: 4px; }
 /* Secciones que se abren y se cierran, con una flecha a la derecha */
 .seccion > summary { display: block; position: relative; padding-right: 40px; color: var(--ink); font-weight: 400; list-style: none; }
 .seccion > summary::-webkit-details-marker, .linea summary::-webkit-details-marker { display: none; }
-.seccion > summary h2 { margin: 0; }
+.seccion > summary :is(h2, h3) { margin: 0; }
+#temas .seccion { margin-top: 20px; }
 .seccion > summary .nota { display: block; margin-top: 2px; }
 .seccion > summary::after {
   content: ""; position: absolute; right: 8px; top: 50%; width: 10px; height: 10px;
@@ -287,9 +288,9 @@ pre, .scroll { overflow-x: auto; }
   .dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dos > :not(.card, .col), .dos > .ancho { grid-column: 1 / -1; }
   #v-estudiar { align-items: start; }
-  /* Plan: la línea de tiempo a la izquierda; los días y las reglas, uno debajo del otro, a la derecha */
+  /* Temas: tus temas y las reglas a la izquierda; la línea de tiempo a la derecha */
   #v-plan { grid-template-rows: auto 1fr; align-items: start; }
-  #v-plan > .card:first-child { grid-row: span 2; }
+  #v-plan > .card:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
   .materias { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
 }
 

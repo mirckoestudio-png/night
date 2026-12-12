@@ -38,7 +38,7 @@
   <a href="#estudiar" data-v="estudiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/></svg>Estudiar</a>
   <a href="#cierre" data-v="cierre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"/></svg>Cierre</a>
   <a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20v-8M12 20V5M18 20v-5M3 20h18"/></svg>Semana</a>
-  <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></svg>Plan</a>
+  <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5 2.5-2.5M3.5 18l1.5 1.5 2.5-2.5"/></svg>Temas</a>
   <a href="#carreras" data-v="carreras"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c3.5 2.5 8.5 2.5 12 0v-4.5M22 9.5V15"/></svg>Carreras</a>
 </nav>
 
@@ -53,7 +53,7 @@
       <h2 id="foco-tema"></h2>
       <p id="foco-hacer"></p>
       <p class="nota" id="foco-extra"></p>
-      <div class="fila"><a class="btn" href="#estudiar">Ir a estudiar</a></div>
+      <div class="fila"><a class="btn" href="#estudiar">Ir a estudiar</a><button type="button" class="btn sec" id="foco-hecho" hidden>Ya lo hice</button></div>
       <details>
         <summary>Estudiar este tema con Claude</summary>
         <p class="nota">Copiá esta pregunta y pegala en un chat nuevo de Claude:</p>
@@ -226,15 +226,18 @@
 
   <!-- ============ PLAN ============ -->
   <section id="v-plan" class="vista dos" hidden>
+    <!-- Los temas día por día, con casillero. Lo que no marcaste de otros días no se pierde: queda arriba. -->
+    <article class="card">
+      <h2>Tus temas</h2>
+      <p class="nota" id="temas-cuenta"></p>
+      <p>Marcá cada tema cuando lo termines. Si un día no llegás, queda arriba hasta que lo hagas.</p>
+      <div id="temas"></div>
+    </article>
     <article class="card">
       <h2>Tu plan hasta marzo</h2>
       <p>Diciembre y enero: construir Night, aprender las bases y estudiar el cuadernillo del ingreso. Del 10 de febrero al 15 de marzo, el curso de ingreso de la LAyGD es la prioridad: Night se usa, no se construye.</p>
       <p class="nota">Tocá una semana para ver el detalle.</p>
       <ol id="plan-linea" class="linea"></ol>
-    </article>
-    <article class="card">
-      <h2>Semana 1, día por día</h2>
-      <ol id="plan-dias" class="linea"></ol>
     </article>
     <article class="card">
       <h2>Las reglas</h2>

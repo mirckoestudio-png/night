@@ -53,7 +53,7 @@ function ocultarAviso() { $('aviso').hidden = true; }
 
 /* ---------- 2. El estado: lo que Night sabe ahora ---------- */
 
-const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], estado: {} };
+const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], temas: [], estado: {} };
 const TEMAS = ['Lógica', 'Conjuntos', 'Excel', 'SQL', 'Modelado', 'Estadística', 'Matemática', 'Ingreso', 'Python', 'Otro'];
 
 // Equivale a: SELECT * FROM tabla WHERE fecha = ...
@@ -104,12 +104,15 @@ function botonBorrar(alBorrar) {
   b.setAttribute('aria-label', 'Borrar');
   return b;
 }
-function itemTarea(texto, hecha, alAlternar, alBorrar, etiqueta) {
+function casillero(hecha, alAlternar, nombre) {
   const chk = el('button', { type: 'button', className: 'check', onclick: alAlternar }, el('span', { className: 'caja' }));
   chk.setAttribute('role', 'checkbox');
   chk.setAttribute('aria-checked', String(!!hecha));
-  chk.setAttribute('aria-label', 'Marcar como hecha');
-  return el('li', { className: hecha ? 'hecha' : '' }, chk, el('span', { className: 'txt', textContent: texto }), etiqueta, alBorrar && botonBorrar(alBorrar));
+  chk.setAttribute('aria-label', nombre || 'Marcar como hecha');
+  return chk;
+}
+function itemTarea(texto, hecha, alAlternar, alBorrar, etiqueta) {
+  return el('li', { className: hecha ? 'hecha' : '' }, casillero(hecha, alAlternar), el('span', { className: 'txt', textContent: texto }), etiqueta, alBorrar && botonBorrar(alBorrar));
 }
 function itemCaptura(c, mostrarFecha) {
   const etiqueta = el('span', { className: 'tipo t-' + c.tipo, textContent: mostrarFecha ? diaCorto(c.fecha) : c.tipo });
@@ -167,18 +170,38 @@ function renderHoy() {
   renderFoco();
 }
 
+// Los temas del plan que marcaste como hechos se guardan en la tabla "temas": una fila por día, con id = la fecha.
+const temaHecho = f => E.temas.some(t => t.id === f && t.hecho);
+// Los días del plan hasta hoy que todavía no marcaste, del más viejo al más nuevo.
+const temasPendientes = h => Object.keys(PLAN_DIAS).filter(f => f <= h && !temaHecho(f)).sort();
+function marcarTema(f, hecho) {
+  Datos.guardar('temas', f, { fecha: f, hecho, cambiado: Date.now() })
+    .catch(() => avisar('No se pudo guardar. Revisá tu conexión.'));
+}
+
+// La tarjeta principal de Hoy. Lo más viejo primero: si quedó un tema pendiente de otro día, va antes que el de hoy.
 function renderFoco() {
-  const h = hoy();
-  // Si todavía no empezó el plan, mostramos el primer día.
-  const fecha = h < PLAN_SEMANAS[0].desde ? PLAN_SEMANAS[0].desde : h;
-  const sem = semanaDe(fecha), dia = PLAN_DIAS[fecha];
-  if (fecha !== h) $('foco-semana').textContent = 'Tu plan empieza el ' + fechaLarga(fecha);
+  const h = hoy(), antes = h < PLAN_SEMANAS[0].desde; // antes = todavía no empezó el plan: mostramos el primer día
+  const pend = antes ? [] : temasPendientes(h);
+  const fecha = antes ? PLAN_SEMANAS[0].desde : (pend[0] || h);
+  const sem = semanaDe(fecha), dia = PLAN_DIAS[fecha], deHoy = PLAN_DIAS[h], manana = PLAN_DIAS[sumarDias(h, 1)];
+  const hecho = !!dia && temaHecho(fecha), atrasados = pend.filter(f => f < h).length;
+  if (antes) $('foco-semana').textContent = 'Tu plan empieza el ' + fechaLarga(fecha);
+  else if (fecha < h) $('foco-semana').textContent = 'Te quedó pendiente del ' + fechaLarga(fecha);
   else $('foco-semana').textContent = sem ? 'Semana ' + sem.n + ' de ' + PLAN_SEMANAS.length + ' · ' + sem.foco : 'Terminaste el plan de preparación';
 
+  const b = $('foco-hecho');
+  b.hidden = !dia || antes;
+  b.textContent = hecho ? 'Desmarcar' : 'Ya lo hice';
+  b.dataset.fecha = fecha;
+
   if (dia) {
-    $('foco-tema').textContent = (fecha !== h ? 'Primer día: ' : 'Hoy: ') + dia.tema;
-    $('foco-hacer').textContent = dia.hacer;
-    $('foco-extra').textContent = dia.extra || '';
+    $('foco-tema').textContent = (antes ? 'Primer día: ' : fecha < h ? '' : 'Hoy: ') + dia.tema;
+    $('foco-hacer').textContent = hecho ? 'Ya lo marcaste como hecho.' : dia.hacer;
+    // Si es de otro día: cuántos quedaron atrasados y qué tocaba hoy (con su trámite, si tiene).
+    $('foco-extra').textContent = fecha < h
+      ? (atrasados === 1 ? 'Tenés 1 tema atrasado.' : 'Tenés ' + atrasados + ' temas atrasados.') + (deHoy ? ' Hoy tocaba: ' + deHoy.tema + '; va después de este.' : '') + (deHoy && deHoy.extra ? ' ' + deHoy.extra : '')
+      : [dia.extra, hecho && manana && 'Mañana: ' + manana.tema + '.'].filter(Boolean).join(' ');
   } else if (sem) {
     $('foco-tema').textContent = 'Esta semana: ' + sem.foco;
     $('foco-hacer').textContent = 'Elegí uno de los temas de la semana y dedicale tu bloque de estudio de hoy.';
@@ -324,7 +347,9 @@ function contextoDelDia() {
 
   const L = ['DATOS DE HOY (' + fechaLarga(h) + ')'];
   if (sem) L.push('Plan: semana ' + sem.n + '. Foco: ' + sem.foco);
-  if (dia) L.push('Tarea de estudio planificada para hoy: ' + dia.tema);
+  if (dia) L.push('Tarea de estudio planificada para hoy: ' + dia.tema + (temaHecho(h) ? ' (la marcó como hecha)' : ' (todavía no la marcó como hecha)'));
+  const atrasados = temasPendientes(h).filter(f => f < h);
+  if (atrasados.length) L.push('Temas del plan de días anteriores que quedaron pendientes (del más viejo al más nuevo): ' + atrasados.map(f => PLAN_DIAS[f].tema).join('; '));
   L.push('Estudio de hoy: ' + (ses.length
     ? suma(ses, 'minutos') + ' minutos en ' + ses.length + (ses.length === 1 ? ' sesión. ' : ' sesiones. ') + ses.map(s => s.tema + ' ' + s.minutos + ' min' +
         (s.concentracion ? ', concentración ' + s.concentracion + '/5' : '') + (s.nota ? ', anotó: "' + corto(s.nota) + '"' : '')).join('; ')
@@ -528,15 +553,32 @@ function renderPlan() {
           s.n === abierta && actual && el('span', { className: 'tipo', textContent: 'esta semana' }),
           el('span', { className: 'resumen', textContent: s.foco })),
         el('p', { className: 'nota', textContent: 'En Night: ' + s.night })))]).filter(Boolean));
-  // Los días, con el mismo formato: hoy abierto, los demás cerrados.
-  $('plan-dias').replaceChildren(...Object.entries(PLAN_DIAS).map(([f, d]) => el('li', { className: f === h ? 'actual' : (f < h ? 'pasada' : '') },
-    el('details', { open: f === h },
-      el('summary', null,
-        el('b', { textContent: fechaLarga(f) }),
-        f === h && el('span', { className: 'tipo', textContent: 'hoy' }),
-        el('span', { className: 'resumen', textContent: d.tema })),
-      el('p', { textContent: d.hacer }),
-      d.extra && el('p', { className: 'nota', textContent: d.extra })))));
+}
+
+// Pestaña Temas: cada día del plan con un casillero.
+// Lo que no marcaste de días anteriores queda arriba, en "Te quedó pendiente", hasta que lo hagas.
+function renderTemas() {
+  const h = hoy(), dias = Object.keys(PLAN_DIAS).sort();
+  const item = (f, detalle) => {
+    const d = PLAN_DIAS[f], hecho = temaHecho(f);
+    return el('li', { className: hecho ? 'hecha' : '' }, casillero(hecho, () => marcarTema(f, !hecho), 'Marcar como hecho: ' + d.tema),
+      el('span', { className: 'txt' },
+        el('b', { className: 'bloque', textContent: d.tema }),
+        el('span', { className: 'nota bloque', textContent: diaCorto(f) + (detalle ? ' · ' + d.hacer : '') })));
+  };
+  const lista = (titulo, fs, detalle) => fs.length ? [el('h3', { textContent: titulo }), el('ul', { className: 'lista' }, ...fs.map(f => item(f, detalle)))] : [];
+  const atrasados = dias.filter(f => f < h && !temaHecho(f));
+  const proximos = dias.filter(f => f > h && !temaHecho(f));
+  const hechos = dias.filter(f => f !== h && temaHecho(f));
+  $('temas-cuenta').textContent = dias.filter(temaHecho).length + ' de ' + dias.length + ' temas hechos'
+    + (atrasados.length ? ' · ' + atrasados.length + (atrasados.length === 1 ? ' atrasado' : ' atrasados') : '') + '.';
+  $('temas').replaceChildren(...[
+    ...lista(atrasados.length === 1 ? 'Te quedó pendiente' : 'Te quedaron pendientes', atrasados, true),
+    ...lista('Hoy', PLAN_DIAS[h] ? [h] : [], true),
+    ...lista('Lo que viene', proximos, false),
+    !proximos.length && el('p', { className: 'nota', textContent: 'Los temas día por día de lo que sigue todavía no están cargados. Pedíselos a Claude y van a aparecer acá.' }),
+    hechos.length > 0 && seccion('temas-hechos', [el('h3', { textContent: 'Hechos · ' + hechos.length })], el('ul', { className: 'lista' }, ...hechos.map(f => item(f, false)))),
+  ].filter(Boolean));
 }
 
 /* ---------- 12. Pantalla CARRERAS ---------- */
@@ -810,7 +852,7 @@ function renderCarreras() {
 function renderTodo() {
   $('fecha-larga').textContent = fechaLarga(hoy());
   dibujarLuna(progresoDelDia());
-  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan(); renderCarreras();
+  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan(); renderTemas(); renderCarreras();
 }
 
 const VISTAS = ['hoy', 'estudiar', 'cierre', 'semana', 'plan', 'carreras'];
@@ -865,6 +907,7 @@ function suscribir() {
     Datos.escuchar(t, desde, (filas, meta) => { E[t] = filas; listo(meta); renderTodo(); }, error);
   }
   Datos.escucharTodo('carreras', (filas, meta) => { E.carreras = filas; listo(meta); renderCarreras(); }, error);
+  Datos.escucharTodo('temas', (filas, meta) => { E.temas = filas; listo(meta); renderTodo(); }, error);
   Datos.escucharEstado((datos, meta) => { E.estado = datos; listo(meta); renderCrono(); dibujarLuna(progresoDelDia()); }, error);
 }
 
@@ -880,6 +923,7 @@ async function iniciar() {
   });
   const area = PLAN_DIAS[hoy()] && PLAN_DIAS[hoy()].area;
   if (area) elegir('sesion-tema', area);
+  $('foco-hecho').addEventListener('click', ev => { const f = ev.currentTarget.dataset.fecha; marcarTema(f, !temaHecho(f)); });
 
   // Qué hace cada botón.
   $('form-prioridad').addEventListener('submit', async ev => {

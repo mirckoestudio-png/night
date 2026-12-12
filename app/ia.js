@@ -54,6 +54,7 @@ Reglas para las prioridades:
 - Exactamente 3, de hasta 12 palabras cada una, empezando con un verbo.
 - Concretas y chicas: que se puedan cumplir en un día normal.
 - Si hay una tarea de estudio planificada para mañana, una de las tres tiene que ser esa.
+- Si hay temas del plan pendientes de días anteriores, una de las tres tiene que ser el más viejo, porque los temas se apoyan unos en otros.
 - Tené en cuenta las tareas pendientes, lo que no se cumplió hoy y su energía.
 - En español rioplatense.
 

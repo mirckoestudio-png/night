@@ -99,6 +99,7 @@ El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, 
   - DNI, número de trámite, formularios ni notas: de la preinscripción, solo "hecha" y la fecha;
   - el link del grupo de WhatsApp ni nombres de personas;
   - libros con derechos de autor: las carpetas Bibliografía y CONAMAT, Stewart, Sullivan, Spiegel y Anton.
+- **Pestaña Temas:** lo que la persona marca se guarda en la tabla `temas` de la base de Night, con la fecha del día del plan como id. **No cambies las fechas de `PLAN_DIAS` que ya pasaron**: se perdería lo marcado. Para sumar días, agregá fechas nuevas.
 - **Pestaña Carreras:** los datos están en `app/carreras.js`. Si cambia una fecha, se actualiza ahí y se republica. **No cambies los `id` de los pendientes**: lo marcado se guarda en la tabla `carreras` de la base de Night y se perdería.
 - **Videos:** desde acá no se pueden ver, solo se conoce su título.
 
