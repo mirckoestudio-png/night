@@ -35,6 +35,7 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 | 5 | [ ] **Estadística descriptiva I** | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
 | 6 | [ ] **Normalización** | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
 | 6 | [ ] **Estadística descriptiva II** | Rango, varianza y desvío estándar, cuartiles y percentiles, diagrama de caja (boxplot), valores atípicos | Lo mismo que Estadística I |
+| 7 | [ ] **SQL: crear tablas y modificar datos** | `CREATE TABLE` con tipos y restricciones (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`, `FOREIGN KEY`), `INSERT`, `UPDATE` y `DELETE` (y por qué siempre van con `WHERE`), `DROP TABLE`. The SQL Booklet tiene una ficha para cada uno | Bases de Datos I (UNdeC) y Laboratorio de Datos (LAyGD) |
 | 7 | [ ] **Subconsultas y CTE** | Una consulta dentro de otra (en el WHERE y en el FROM), WITH (CTE), IN y EXISTS | SQL de nivel intermedio |
 | 7 | [ ] **Probabilidad básica** | Experimento aleatorio, espacio muestral, regla de Laplace, probabilidad de la unión y de la intersección, complemento y probabilidad condicional | Probabilidad Aplicada (LAyGD) y Probabilidad y Estadística (UNdeC) |
 

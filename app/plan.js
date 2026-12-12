@@ -14,7 +14,7 @@ const PLAN_SEMANAS = [
   // De la semana 5 a la 8: el cuadernillo de Matemática del ingreso a la LAyGD (UNSL).
   { n: 5,  desde: '2027-01-08', hasta: '2027-01-14', foco: 'Ingreso LAyGD, unidad 1: modelos lineales · SQL III: JOIN · Estadística descriptiva I', night: 'Desafío diario' },
   { n: 6,  desde: '2027-01-15', hasta: '2027-01-21', foco: 'Ingreso LAyGD, unidad 1: modelos exponenciales y cuadráticos · Normalización · Estadística descriptiva II', night: 'Laboratorio de tus datos' },
-  { n: 7,  desde: '2027-01-22', hasta: '2027-01-28', foco: 'Ingreso LAyGD: oferta y demanda (fin de la unidad 1) y ecuaciones (unidad 2) · Subconsultas y CTE · Probabilidad básica', night: 'Modo Feynman' },
+  { n: 7,  desde: '2027-01-22', hasta: '2027-01-28', foco: 'Ingreso LAyGD: oferta y demanda (fin de la unidad 1) y ecuaciones (unidad 2) · SQL: crear tablas y modificar datos, subconsultas y CTE · Probabilidad básica', night: 'Modo Feynman' },
   { n: 8,  desde: '2027-01-29', hasta: '2027-02-04', foco: 'Ingreso LAyGD, unidad 2: proporcionalidad, inecuaciones y sistemas de ecuaciones · Repaso de SQL', night: 'Mapa de habilidades' },
   { n: 9,  desde: '2027-02-05', hasta: '2027-02-09', foco: 'Simulacro con todo el cuadernillo · Libro "Herramientas del entorno virtual" · Dejar lista el aula virtual', night: 'Solo usarla' },
   // Del 10 de febrero al 15 de marzo: el curso de ingreso (virtual, obligatorio y eliminatorio).
