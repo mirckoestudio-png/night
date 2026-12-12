@@ -36,7 +36,7 @@ const PLAN_ETAPAS = [
   { desde: 15, nombre: 'Transición a la cursada' },
 ];
 
-// Las semanas 1 y 2, día por día. "area" es el tema que se elige solo en Estudiar.
+// Las semanas 1 a 3, día por día (hasta el 31 de diciembre). "area" es el tema que se elige solo en Estudiar.
 const PLAN_DIAS = {
   '2026-12-11': {
     area: 'Lógica',
@@ -125,6 +125,52 @@ const PLAN_DIAS = {
     hacer: 'Pasá en limpio tu diseño: entidades, atributos, claves y relaciones. Después pedile a Claude que te muestre las tablas de la base de práctica de SQL (carreras, materias y sesiones) y compará qué hiciste igual y qué distinto. Esa base la usás la semana que viene.',
     extra: 'Es Nochebuena: con 45 minutos alcanza.',
     pista: 'Revisá mi diseño de base de datos: si cada tabla tiene clave primaria, si las relaciones están bien y qué representa una fila de cada tabla. Dame pistas primero, no me lo corrijas entero.',
+  },
+
+  // Semana 3: SQL I, liviana por las fiestas. Usa los niveles 1 y 2 de estudios/sql/ejercicios.md.
+  '2026-12-25': {
+    area: 'SQL',
+    tema: 'SQL I: qué es SQL y las tablas de tu base de práctica (día liviano)',
+    hacer: 'Solo 20 minutos. Pedile a Claude "/sql" y mirá las 3 tablas de la base de práctica: carreras, materias y sesiones. Para cada una, contestá la pregunta de la semana pasada: ¿qué representa una fila?',
+    extra: 'Es Navidad: si no tenés ganas, saltealo. Queda pendiente en Temas y lo hacés otro día.',
+    pista: 'Explicame qué es SQL y qué es una consulta con el ejemplo de pedirle algo a quien atiende una biblioteca, sin escribir código todavía.',
+  },
+  '2026-12-26': {
+    area: 'SQL',
+    tema: 'SQL I: SELECT, FROM y ORDER BY',
+    hacer: 'Con "/sql", hacé los ejercicios 1 a 3 (nivel 1): mostrá una tabla entera, después solo dos columnas y después las materias en orden alfabético. Fijate dónde quedan "Álgebra" y "Ética" y pensá por qué.',
+    pista: 'Explicame SELECT, FROM y ORDER BY con la tabla carreras de mi base de práctica. Dame un ejemplo y después dejame escribir a mí.',
+  },
+  '2026-12-27': {
+    area: 'SQL',
+    tema: 'Repaso con la técnica Feynman (día liviano)',
+    hacer: 'Sin mirar nada, explicale a Claude qué hace una consulta con SELECT, FROM y ORDER BY, y qué tiene que ver con las tablas que diseñaste la semana pasada. Pedile que te marque los errores. Después hacé tus tarjetas en Cerebro.',
+    pista: 'En vez de explicarme vos, pedime que yo te explique SELECT, FROM y ORDER BY, y marcame los errores y huecos de mi explicación.',
+  },
+  '2026-12-28': {
+    area: 'SQL',
+    tema: 'SQL I: filtrar con WHERE, AND y OR',
+    hacer: 'Con "/sql", hacé los ejercicios 4 a 6 (nivel 2). En el 6 tienen que salir 5 materias: si te salen más, revisá los paréntesis. Es la misma lógica de Y y O de la semana 1.',
+    pista: 'Explicame WHERE, AND y OR, y por qué "A AND B OR C" no es lo mismo que "A AND (B OR C)". Usá las tablas de verdad que ya vi.',
+  },
+  '2026-12-29': {
+    area: 'SQL',
+    tema: 'SQL I: NOT, LIMIT y LIKE',
+    hacer: 'Con "/sql", hacé los ejercicios 7 a 9 (nivel 2): lo que NO es del primer cuatrimestre, las 2 sesiones más largas y las materias con "Datos" en el nombre.',
+    pista: 'Explicame NOT, LIMIT y LIKE con el comodín %, con un ejemplo de cada uno en mi base de práctica.',
+  },
+  '2026-12-30': {
+    area: 'SQL',
+    tema: 'SQL I: tus propias preguntas a la base',
+    hacer: 'Escribí en castellano 5 preguntas que te interesen sobre tus carreras y tus sesiones ("¿qué materias de Estadística hay en 2.º año?"). Traducilas a SQL con "/sql" y corré cada una. Si una no se puede contestar con lo que sabés, anotala para enero.',
+    pista: 'Ayudame a traducir mis preguntas a SQL con SELECT, WHERE y ORDER BY. Dame pistas de a una, no la consulta entera.',
+  },
+  '2026-12-31': {
+    area: 'Otro',
+    tema: 'Cierre del año: lo que aprendiste en diciembre (día liviano)',
+    hacer: 'Hacé las tarjetas de hoy en Cerebro y mirá Tu progreso. Después escribí en 3 líneas qué aprendiste en diciembre (lógica, conjuntos, modelado, Excel y SQL) y qué te costó más. Con 30 minutos alcanza.',
+    extra: 'Es fin de año: lo que te costó más es lo primero que repasás en enero.',
+    pista: 'Haceme 10 preguntas cortas, de a una, mezclando lógica, conjuntos, modelado, Excel y SQL, para ver qué me quedó del año.',
   },
 };
 
