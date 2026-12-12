@@ -141,3 +141,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se revisaron los Libros de Cátedra de SEDICI (UNLP), con `sedici.unlp.edu.ar` permitido en el entorno "night" y leídos por OAI. Se anotaron en `apuntes-a-buscar.md` tres libros de matemática con el nivel del ingreso (funciones, inecuaciones, ecuaciones y sistemas), uno de probabilidad con resoluciones y, para el 1.er cuatrimestre, libros de lógica, álgebra y análisis.
 
 - **2026-12-12:** la persona pasó 5 links de la LAyGD. Ya estaban todos en Night desde el 11/12, salvo la página oficial del plan (planesestudio.unsl.edu.ar), que no se puede leer desde acá porque solo anda por http.
+
+- **2026-12-12:** empezaron los apuntes del cuadernillo 2027 de la LAyGD: "Funciones y modelos" (1.1) y "Modelos lineales" (1.2), en `estudios/LAyGD/ingreso/apuntes/`, para la semana 5. Tienen ejemplos propios, los pasos en Excel y GeoGebra, y los videos que recomienda el libro. Las tarjetas se crean cuando se cargue la semana 5.
