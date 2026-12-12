@@ -28,6 +28,7 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 - La **unidad 1, estadística descriptiva** (población y muestra, tipos de datos, tablas de frecuencias, gráficos y medidas), para las semanas 5 y 6.
 - La **unidad 2, probabilidad y variables aleatorias**, para la semana 7.
 - Ojo: es una guía de **preguntas y ejercicios**, casi sin teoría ni respuestas. La teoría la pone el apunte de Night, y los ejercicios de la guía sirven para practicar después. Las unidades 3 a 6 (modelos, estimación, pruebas de hipótesis y regresión) son de las materias de estadística de 1.º y 2.º año.
+- Para la probabilidad de la semana 7, también sirve el capítulo 1 de [Probabilidades y estadística: análisis de datos](https://sedici.unlp.edu.ar/handle/10915/74877) (UNLP, 2019, Libros de Cátedra de SEDICI), que trae las resoluciones de los ejercicios al final. No tiene estadística descriptiva. El resto (variables aleatorias, inferencia y regresión) es para 1.º y 2.º año.
 
 Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
 
@@ -47,6 +48,12 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 ## 2. El ingreso de la LAyGD (semanas 5 a 9): es eliminatorio
 
 Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontrás apuntes que usen **Excel o GeoGebra** para estos temas, mejor: el curso trabaja así.
+
+**Fuente abierta principal: los Libros de Cátedra de la UNLP** (en [SEDICI](https://sedici.unlp.edu.ar/), con licencia Creative Commons: se pueden usar citándolos, sin fines comerciales). Los pasó la persona el 2026-12-12. Son libros de matemática para el primer año de carreras que no son de matemática, así que tienen el nivel del ingreso. En orden de utilidad:
+- [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (2017, para Antropología y Biología): el más parecido al ingreso. Capítulo 1: números reales, **inecuaciones** y valor absoluto. Capítulo 2: dominio e imagen y las funciones **lineal, cuadrática, exponencial** y logarítmica. Trae actividades.
+- [Matemática en las Ciencias Naturales](https://sedici.unlp.edu.ar/handle/10915/85078) (2019, para Biología y Geología): la ecuación de la recta y la parábola (capítulo 3), **ecuaciones y sistemas** (capítulo 4) y funciones (capítulo 5).
+- [Matemática básica para Ingeniería Agronómica y Forestal](https://sedici.unlp.edu.ar/handle/10915/32437) (2013): **ecuaciones** (capítulo 1), **sistemas de ecuaciones lineales** (capítulo 7) y funciones (capítulo 10).
+- Lo que ninguno trae: **oferta y demanda** y **porcentajes**. Eso sale del cuadernillo de la UNSL.
 
 **Fuente vista (de apoyo, no reemplaza al cuadernillo):** en el Repositorio Digital de la UNC hay informes de prácticas del Profesorado en Matemática (FAMAF) con las clases que dieron en escuelas secundarias, con actividades y problemas. Sirven para sacar ejemplos, no como apunte principal:
 - función lineal: [Un abordaje de la función lineal a partir de la variación constante](http://hdl.handle.net/11086/29847) (2022);
@@ -95,8 +102,8 @@ Hasta que la UNdeC confirme, buscá esto **después** de lo de arriba. La parte 
 
 Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace falta antes de marzo.
 
-- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte. Fuente abierta para más adelante: [Álgebra lineal: teoría, práctica (2023)](http://hdl.handle.net/11086/548508), de la UNC, con ejercicios (va más allá del 1.er cuatrimestre).
-- [ ] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva).
+- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte. Fuente abierta para más adelante: [Álgebra lineal: teoría, práctica (2023)](http://hdl.handle.net/11086/548508), de la UNC, con ejercicios (va más allá del 1.er cuatrimestre). Para la lógica y la combinatoria, en SEDICI: [Lógica para Informática](https://sedici.unlp.edu.ar/handle/10915/61426) (2017) y [Notas de álgebra y matemática discreta](https://sedici.unlp.edu.ar/handle/10915/35236) (2014).
+- [ ] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva). Fuente abierta: [Al infinito y más allá](https://sedici.unlp.edu.ar/handle/10915/161687) (UNLP, 2023), el libro de Matemática 2 de la Facultad de Informática.
 - [ ] **Ciencia, Tecnología y Sociedad:** qué es la ciencia y el método científico, y el uso ético de los datos (privacidad).
 
 ## Para más adelante (todavía no)
