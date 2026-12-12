@@ -14,7 +14,7 @@ Si algo crece un 10 % por año, cada año se multiplica por 1,10. Al principio p
 
 Lo mismo pasa al revés: si algo pierde el 5 % de lo que vale **en ese momento**, cada año se multiplica por 0,95. Pierde cada vez menos pesos, y nunca llega a 0.
 
-El cuadernillo lo presenta con el mismo problema de las maquinarias de la semana anterior, cambiando una sola palabra: el 5 % ya no es del valor de compra, sino **del valor del año anterior**. Con eso, el modelo deja de ser una recta.
+El cuadernillo lo presenta con el mismo problema de las maquinarias de la semana anterior, cambiando un solo detalle: el 5 % ya no es del valor de compra, sino **del valor del año anterior**. Con eso, el modelo deja de ser una recta.
 
 ## Conceptos clave
 
@@ -30,10 +30,10 @@ El cuadernillo lo presenta con el mismo problema de las maquinarias de la semana
 - **Reconocerlo en una tabla:** si la entrada avanza de a pasos iguales, dividí cada salida por la anterior. Si el resultado es **siempre el mismo**, es exponencial. Comparalo con el lineal, donde lo que se repite es la **resta**.
 - **La forma con *e*:** ***y = a · eᵏˣ***. La *e* es un número fijo, más o menos 2,718. Es la forma que muestra Excel cuando ajustás una línea de tendencia exponencial.
   - si *k* es positiva, crece; si es negativa, decrece;
-  - para pasar de una forma a la otra: *b = eᵏ* y *k = ln(b)*. En Excel, =LN(0,95) da −0,0513 y =EXP(−0,0513) da 0,95. No hace falta hacer logaritmos a mano: alcanza con saber leer las dos formas.
+  - para pasar de una forma a la otra: *b = eᵏ* y *k = ln(b)*. *ln* es el **logaritmo natural**: la cuenta que deshace *eˣ* (en Excel, =LN()). En Excel, =LN(0,95) da −0,0513 y =EXP(−0,0513) da 0,95. No hace falta hacer logaritmos a mano: alcanza con saber leer las dos formas.
 - **Tiempo de duplicación:** cuánto tarda en duplicarse algo que crece exponencialmente. Siempre es el mismo, empieces donde empieces. Se encuentra con una tabla, con GeoGebra o con la cuenta *ln(2) ÷ ln(b)*.
-- **Nunca llega a 0:** un modelo que decrece exponencialmente se acerca a 0 pero no lo toca. El rango queda entre 0 (sin incluirlo) y el valor inicial. En cambio, uno lineal que decrece sí llega a 0.
-- **Interés compuesto:** los intereses de cada mes se suman al capital y al mes siguiente también ganan intereses. Es exponencial: *M(n) = capital · (1 + i)ⁿ*. Si el interés se calcula siempre sobre el capital inicial (interés simple), es lineal.
+- **Nunca llega a 0:** un modelo que decrece exponencialmente se acerca a 0 pero no lo toca. Si el tiempo arranca en 0, el rango queda entre 0 (sin incluirlo) y el valor inicial. En cambio, uno lineal que decrece sí llega a 0.
+- **Interés compuesto:** los intereses de cada mes se suman al capital y al mes siguiente también ganan intereses. Es exponencial: *M(n) = capital · (1 + i)ⁿ*, donde *i* es la tasa en decimal (3 % → 0,03) y *n* la cantidad de períodos. Si el interés se calcula siempre sobre el capital inicial (interés simple), es lineal.
 
 ## Un ejemplo
 
@@ -73,8 +73,8 @@ Al principio casi no se diferencian. A los 12 meses, el compuesto ya ganó $6.57
 
 **En GeoGebra:**
 - `f(x) = 100000 * 1.03^x` dibuja el plazo fijo. En GeoGebra los decimales van con **punto**.
-- Para la duplicación: `g(x) = 200000` y después `Interseca(f, g)`. El punto que aparece tiene *x* ≈ 23,45.
-- Con una lista de puntos: `AjusteExp(l)` ajusta un modelo exponencial. Si no lo reconoce, escribí "Ajuste" y elegí de la lista que te sugiere.
+- Para la duplicación: `g(x) = 200000` y después `Interseca(f, g)`. El punto que aparece tiene *x* ≈ 23,45. Si no lo ves, está fuera de la pantalla: clic derecho en el gráfico → **Mostrar todos los objetos**, o escribí `Interseca(f, g, 0, 50)`, que lo busca entre *x* = 0 y *x* = 50.
+- Con una lista de puntos, por ejemplo `l = {(0, 400), (1, 320), (2, 256), (3, 204.8)}` (los datos del medicamento): `AjusteExp(l)` ajusta un modelo exponencial. Si no lo reconoce, escribí "Ajuste" y elegí de la lista que te sugiere.
 
 **Elegir el modelo:** con los mismos datos, Excel te deja probar lineal, exponencial y otros, y cada uno con su R². El cuadernillo insiste en que no gana el de R² más alto sin pensar, sino el que tiene sentido para el problema. Un valor contable que baja de a un porcentaje del valor anterior es exponencial, aunque una recta también tenga buen R² en pocos años.
 

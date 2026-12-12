@@ -147,3 +147,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** apunte "Modelos exponenciales" (sección 1.3 del cuadernillo), para la semana 6. El corrector revisó los apuntes 1.1 y 1.2.
 
 - **2026-12-12:** quedaron terminados los apuntes del cuadernillo 2027 de la LAyGD: cuadráticos (1.4), oferta, demanda y utilidad (1.5) e inecuaciones, en `estudios/LAyGD/ingreso/apuntes/`; y del enunciado a la ecuación, ecuaciones, proporcionalidad y sistemas, en `estudios/comun/apuntes/`, porque también sirven para el ingreso de la UNdeC. Son 10 apuntes propios, con ejemplos inventados y los pasos en Excel y GeoGebra; los números se comprobaron con un programa. Las tarjetas se crean cuando se carguen las semanas 5 a 8.
+
+- **2026-12-12:** el corrector revisó los 8 apuntes nuevos del cuadernillo: 4 errores (la parábola por 3 puntos, el equilibrio igual a la utilidad máxima, un dato del examen sin fuente y una pregunta ya resuelta) y varias mejoras, todo arreglado. Se hizo una revisión completa de Night: está en `docs/revision-2026-12-12.md`, para decidir con la persona qué se arregla.

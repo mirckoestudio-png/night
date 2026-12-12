@@ -33,7 +33,7 @@ Lo más importante de una parábola es su **vértice**: el punto más alto (máx
   - cero: una sola, que es el vértice, apoyado en el eje;
   - negativo: ninguna, porque la parábola no toca el eje horizontal.
 - **Reconocerlo en una tabla:** con pasos iguales en *x*, calculá las restas de *y* (las "primeras diferencias"). Si no son iguales, no es lineal. Calculá las restas de esas restas (las "segundas diferencias"): **si son iguales, es cuadrático**.
-- **Tres puntos alcanzan:** por tres puntos que no estén alineados pasa una sola parábola. Reemplazando los tres puntos en *y = ax² + bx + c* se arma un sistema de tres ecuaciones para encontrar *a*, *b* y *c*. Es una pregunta para pensar que deja el cuadernillo.
+- **Tres puntos alcanzan:** por tres puntos con *x* distintas y que no estén alineados pasa una sola parábola. Si dos puntos tienen la misma *x* y distinta *y*, no pasa ninguna (una función no puede dar dos valores para la misma *x*), y el sistema no tiene solución. Reemplazando los tres puntos en *y = ax² + bx + c* se arma un sistema de tres ecuaciones para encontrar *a*, *b* y *c*. Es una pregunta para pensar que deja el cuadernillo.
 
 ## Un ejemplo
 
@@ -68,19 +68,19 @@ A la misma distancia del vértice (10 y 20, o 5 y 25), la ganancia es la misma.
 **En Excel:**
 1. Con la tabla, hacé el gráfico de **Dispersión**. Clic derecho en un punto → **Agregar línea de tendencia** → **Polinómica**, de **orden 2**, con la ecuación y el R² en el gráfico.
 2. **Cuidado con los decimales**, que el cuadernillo muestra en dos de sus ejemplos:
-   - Excel puede mostrar un término como *3E-14*, que quiere decir 3 · 10⁻¹⁴ = 0,000…03 (con 13 ceros después de la coma). Es un error de redondeo de Excel: tomalo como **0**;
+   - Excel puede mostrar un término como *3E-14*, que quiere decir 3 · 10⁻¹⁴ = 0,000…03 (con 13 ceros después de la coma). Ojo: en ese ejemplo, el cuadernillo lo escribe como 0,00000000000014, que es otro número (1,4 · 10⁻¹³). Da igual para el problema, porque los dos son prácticamente 0. Es un error de redondeo de Excel: tomalo como **0**;
    - si la ecuación tiene números grandes (por ejemplo, porque *x* es el año calendario) y con pocos decimales no reproduce tus datos, pedile más decimales. Antes de usar una fórmula, **probala con un dato que ya conocés**: si no lo devuelve, faltan decimales. Mejor todavía: usá "años desde el primer dato" (0, 1, 2…), como en los exponenciales.
 
 **En GeoGebra:**
 - Escribí `G(x) = -2x^2 + 60x - 250`. Recordá que los decimales van con punto y sin punto de miles.
-- `Extremo(G)` marca el vértice (15, 200) y `Raíz(G)` marca las raíces 5 y 25. El cuadernillo usa también `Máximo(G, 0, 30)`, que busca el punto más alto entre *x* = 0 y *x* = 30. Si algún nombre no lo reconoce, empezá a escribirlo y elegí de la lista que te sugiere.
+- `Extremo(G)` marca el vértice (15, 200) y `Raíz(G)` marca las raíces 5 y 25. El cuadernillo usa también el comando **Máximo**: acá sería `Máximo(G, 0, 30)`, que busca el punto más alto entre *x* = 0 y *x* = 30. Si algún nombre no lo reconoce, empezá a escribirlo y elegí de la lista que te sugiere.
 - Con una lista de puntos `l`, `AjustePolinómico(l, 2)` ajusta una parábola.
 - Si la parábola no se ve, hacé clic derecho en un lugar vacío de la Vista Gráfica y elegí **Mostrar todos los objetos**.
 
 ## Elegir bien el modelo
 
 El cuadernillo insiste: **un R² igual a 1 no alcanza**.
-- En un ejemplo de demanda, una parábola pasa exactamente por los datos (R² = 1), pero al estirarla hacia adelante empieza a **subir**. Una demanda que sube cuando aumenta la cantidad no tiene sentido. Ahí conviene otro modelo.
+- Un R² alto no alcanza: el modelo tiene que tener sentido cuando lo estirás. El caso de la demanda que se vuelve parábola está en [Oferta y demanda](2027-01-22_oferta-y-demanda.md).
 - En otro ejemplo, de crecimiento de líneas de celular, la parábola describe mejor que el exponencial, porque el crecimiento no era tan explosivo.
 
 La pregunta para elegir es siempre: **¿qué forma tiene que tener esto en la realidad?** ¿Sube siempre, baja siempre, tiene un máximo? Después mirás el R².

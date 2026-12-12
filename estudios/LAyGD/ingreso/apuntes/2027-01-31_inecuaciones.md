@@ -36,7 +36,7 @@ Se resuelve igual que una ecuación, con **una sola regla nueva**: si multiplic�
   - **( )**, paréntesis: el extremo **no está incluido** (< o >). Se marca con un punto vacío;
   - el infinito (∞) siempre va con paréntesis.
 
-  Ejemplos: *x ≤ 6* es *(−∞; 6]*, y *2 < x ≤ 5* es *(2; 5]*.
+  Ejemplos: *x ≤ 4* es *(−∞; 4]*, y *2 < x ≤ 5* es *(2; 5]*.
 - **El contexto restringe:** si *q* son unidades, solo sirven enteros mayores o iguales a 0. "*q ≥ 99,5*" se contesta "a partir de **100** unidades".
 - **Inecuaciones con una parábola:** si la utilidad es una parábola y pedís "utilidad al menos *k*", la solución es el tramo donde la parábola está **por encima** de la altura *k*. Se buscan los dos puntos de corte (con la resolvente o con GeoGebra) y se mira el gráfico.
 
@@ -69,7 +69,7 @@ Se resuelve igual que una ecuación, con **una sola regla nueva**: si multiplic�
 ## Para qué te sirve
 
 - **En el ingreso:** el Trabajo Práctico 2 tiene varios problemas de "al menos tal utilidad" o "como máximo tal presupuesto", y la restricción de presupuesto de [oferta y demanda](2027-01-22_oferta-y-demanda.md).
-- **En SQL:** un `WHERE` es una inecuación. `WHERE minutos >= 60` es "al menos 60 minutos" y `WHERE nota BETWEEN 4 AND 7` es *4 ≤ nota ≤ 7*. `BETWEEN` incluye los extremos, como el corchete.
+- **En SQL:** un `WHERE` es una inecuación. `WHERE minutos >= 60` es "al menos 60 minutos" y `WHERE comprension BETWEEN 3 AND 5` es *3 ≤ comprension ≤ 5*. Probalo en la base de práctica (`/sql`): `minutos > 60` y `minutos >= 60` no dan lo mismo, porque hay una sesión de 60 minutos justos. `BETWEEN` incluye los extremos, como el corchete.
 
 ## Preguntas de práctica
 

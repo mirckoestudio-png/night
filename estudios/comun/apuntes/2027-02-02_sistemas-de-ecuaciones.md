@@ -1,6 +1,6 @@
 # Sistemas de ecuaciones: dos incógnitas, dos datos
 
-- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.5). UNdeC: su ingreso también los trabaja (Lógica, clase 3), si te toca hacerlo. Vuelven en Introducción al Álgebra (LAyGD), con el método de Gauss.
+- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.5). UNdeC: su ingreso también los trabaja (Lógica, clase 3, según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Vuelven en Introducción al Álgebra (LAyGD), con el método de Gauss, según el [programa 2025](../../LAyGD/carrera/plan-de-estudios.md) (lo compartieron estudiantes; no es oficial).
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 2.5, consultado el 2026-12-12. Apoyo: el capítulo de sistemas de [Matemática en las Ciencias Naturales](https://sedici.unlp.edu.ar/handle/10915/85078) (UNLP).
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -16,12 +16,12 @@ Una ecuación con dos incógnitas, como *x + y = 5*, es una **recta** en el grá
 
 ## Conceptos clave
 
-- **Ecuación lineal con dos incógnitas:** *ax + by = c*. Tiene infinitas soluciones, todos los pares (*x*; *y*) de una recta.
+- **Ecuación lineal con dos incógnitas:** *ax + by = c* (con *a* y *b* que no sean 0 los dos). Tiene infinitas soluciones, todos los pares (*x*; *y*) de una recta.
 - **Sistema de 2 × 2:** dos ecuaciones con dos incógnitas. Su solución es un **par** (*x*; *y*) que cumple las dos.
 - **Los tres casos:**
   - **compatible determinado:** una sola solución. Las rectas se cortan en un punto;
   - **compatible indeterminado:** infinitas soluciones. Las dos ecuaciones son en realidad la misma recta (una es la otra multiplicada por un número);
-  - **incompatible:** ninguna solución. Las rectas son **paralelas**: misma pendiente y distinta ordenada.
+  - **incompatible:** ninguna solución. Las rectas son **paralelas**: misma pendiente y distinta ordenada al origen (*b*).
 - **Métodos para resolverlo:**
   - **sustitución:** despejás una incógnita de una ecuación y la reemplazás en la otra. Es el que usa el cuadernillo;
   - **igualación:** despejás la misma incógnita de las dos y las igualás;
@@ -32,7 +32,7 @@ Una ecuación con dos incógnitas, como *x + y = 5*, es una **recta** en el grá
   - encontrar la recta que pasa por dos puntos (incógnitas *m* y *b*). El cuadernillo lo usa así para la demanda y el costo;
   - el punto de equilibrio entre oferta y demanda;
   - problemas de "tantos de esto y tantos de aquello".
-- **Más incógnitas:** con tres puntos se puede encontrar una parábola *y = ax² + bx + c*. Es un sistema de 3 × 3, y el cuadernillo lo deja como pregunta para pensar.
+- **Más incógnitas:** con tres puntos se puede encontrar una parábola *y = ax² + bx + c*. Es un sistema de 3 × 3, y cuándo tiene solución está en [Modelos cuadráticos](../../LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md).
 
 ## Un ejemplo
 
@@ -61,7 +61,7 @@ Después: *a = 3.300 − 2 · 1.200 =* ***900***.
 ## Para qué te sirve
 
 - **En el ingreso:** encontrar rectas por dos puntos, equilibrios y problemas de mezclas o cantidades. GeoGebra lo resuelve rápido, pero tenés que saber **plantearlo** y **leer** la respuesta.
-- **En la carrera:** en Introducción al Álgebra vas a resolver sistemas más grandes con el método de Gauss. Es la base de la regresión lineal con muchas variables.
+- **En la carrera:** según el programa 2025, en Introducción al Álgebra vas a resolver sistemas más grandes con el método de Gauss. Es la base de la regresión lineal con muchas variables.
 
 **Video que recomienda el cuadernillo** (no lo pude ver: solo sé lo que dice el libro): [sistemas de ecuaciones lineales](https://youtu.be/oQQfG1zIPMc).
 
@@ -87,4 +87,4 @@ Después: *a = 3.300 − 2 · 1.200 =* ***900***.
    Despejo *d = 120 − g* y reemplazo: *8.000g + 5.000 · (120 − g) = 831.000* → *3.000g + 600.000 = 831.000* → *g = 77*, y *d = 43*.
 
    Vendió **77 generales y 43 con descuento**. Verificación: *77 · 8.000 + 43 · 5.000 = 616.000 + 215.000 = 831.000* ✔.
-5. **Incompatible.** Si divido la segunda por 2, queda *2x − y = 5*. La primera dice que *2x − y* vale 3, y la segunda que vale 5: imposible a la vez. Despejando *y*, las rectas son *y = 2x − 3* e *y = 2x − 5*. Tienen la **misma pendiente** (2) y **distinta ordenada** (−3 y −5), así que son **paralelas**: nunca se cortan, y por eso no hay ningún punto que esté en las dos.
+5. **Incompatible.** Si divido la segunda por 2, queda *2x − y = 5*. La primera dice que *2x − y* vale 3, y la segunda que vale 5: imposible a la vez. Despejando *y*, las rectas son *y = 2x − 3* e *y = 2x − 5*. Tienen la **misma pendiente** (2) y **distinta ordenada al origen** (−3 y −5), así que son **paralelas**: nunca se cortan, y por eso no hay ningún punto que esté en las dos.

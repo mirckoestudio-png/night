@@ -1,6 +1,6 @@
 # Del enunciado a la ecuación: traducir al lenguaje matemático
 
-- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, secciones 2.1 y 2.2). UNdeC: el módulo Lógica de su ingreso (clase 3) también trabaja problemas con enunciado, si te toca hacerlo. Sirve para cualquier problema de matemática con texto.
+- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, secciones 2.1 y 2.2). UNdeC: el módulo Lógica de su ingreso (clase 3) también trabaja problemas con enunciado, entre ellos de edades (según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Sirve para cualquier problema de matemática con texto.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), secciones 2.1 y 2.2, consultado el 2026-12-12. Apoyo: el informe de prácticas [Experiencia de enseñanza en ecuaciones de primer grado y lenguaje coloquial y simbólico](http://hdl.handle.net/11086/550182) (UNC, 2023).
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -10,7 +10,7 @@
 
 Los problemas del ingreso vienen escritos en castellano. Para resolverlos hay que **traducirlos** a matemática: elegir una letra para lo que no sabés y escribir con símbolos lo que dice el texto.
 
-El cuadernillo marca que acá está la dificultad más grande, más que en hacer las cuentas. Hay palabras que en la vida diaria significan una cosa y en matemática otra. Por ejemplo, "diferencia" en matemática quiere decir **resta**.
+El cuadernillo reconoce que traducir trae muchas dificultades. Una es que hay palabras que en la vida diaria significan una cosa y en matemática otra. Por ejemplo, "diferencia" en matemática quiere decir **resta**.
 
 La buena noticia es que hay frases que se repiten siempre, y que hay una forma de controlar si traduciste bien: **mirar las unidades** y **probar con números**.
 
@@ -66,6 +66,12 @@ La buena noticia es que hay frases que se repiten siempre, y que hay una forma d
 **4. Verificar en el enunciado:** sueldo 360.000; alquiler 120.000; le quedan 240.000; comida, la mitad, 120.000; le quedan 120.000. ✔
 
 **5. Responder con palabras:** cobra **$360.000** por mes.
+
+**Otro clásico, los problemas de edades:** Ana tiene el triple de la edad de Leo. Dentro de 10 años, Ana va a tener el doble. ¿Qué edad tiene cada quien?
+- *L*: edad de Leo hoy, en años. Ana hoy: *3L*.
+- La trampa: dentro de 10 años **los dos** suman 10. Ana: *3L + 10*; Leo: *L + 10*.
+- La ecuación: *3L + 10 = 2(L + 10)* → *3L + 10 = 2L + 20* → ***L = 10***.
+- Verificar: hoy Leo tiene 10 y Ana 30 (el triple ✔). Dentro de 10 años, 20 y 40 (el doble ✔).
 
 ## Para qué te sirve
 

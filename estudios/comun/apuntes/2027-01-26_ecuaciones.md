@@ -1,6 +1,6 @@
 # Ecuaciones: resolver sin romperlas y con software
 
-- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.3). UNdeC: su ingreso también trabaja ecuaciones (Lógica, clase 3), si te toca hacerlo. Es base para todas las materias de matemática.
+- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.3). UNdeC: su ingreso también trabaja ecuaciones (Lógica, clase 3, según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Es base para todas las materias de matemática.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), secciones 2.3.1 a 2.3.3, consultado el 2026-12-12. Apoyo: los capítulos de ecuaciones de [Matemática básica para Ingeniería Agronómica y Forestal](https://sedici.unlp.edu.ar/handle/10915/32437) (UNLP).
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -35,6 +35,9 @@ El cuadernillo prioriza **plantear** bien el problema. Para resolver las ecuacio
 
 ### Los pasos para un problema (los del cuadernillo)
 
+Los pasos 2, 6 y 7 están explicados en [Del enunciado a la ecuación](2027-01-24_del-enunciado-a-la-ecuacion.md).
+
+
 1. **Comprender:** qué datos hay, qué se pide y cómo se relacionan. Un dibujo ayuda.
 2. **Nombrar la incógnita** con una letra y su unidad.
 3. **Escribir las otras cantidades** en función de esa letra.
@@ -68,7 +71,7 @@ El cuadernillo prioriza **plantear** bien el problema. Para resolver las ecuacio
 - **Cuidado con los paréntesis:** *360000/x+2* no es lo mismo que *360000/(x+2)*. En el primero, el 2 se suma después de dividir.
 - Recordá: decimales con punto y sin punto de miles.
 
-**Excel** (no está en el cuadernillo, pero sirve): con la fórmula en una celda que depende de otra, **Datos → Análisis de hipótesis → Buscar objetivo** encuentra qué valor hace que la fórmula dé lo que querés. Encuentra **una** solución por vez, la más cercana al valor de partida.
+**Excel** (no está en el cuadernillo, pero sirve): con la fórmula en una celda que depende de otra, **Datos → Análisis de hipótesis → Buscar objetivo** encuentra qué valor hace que la fórmula dé lo que querés. Encuentra **una** solución por vez, en general una cercana al valor del que partís.
 
 ## Para qué te sirve
 
@@ -80,7 +83,7 @@ El cuadernillo prioriza **plantear** bien el problema. Para resolver las ecuacio
 ## Preguntas de práctica
 
 1. Resolvé *4x + 7 = 2x − 9*, diciendo qué propiedad usás en cada paso, y verificá.
-2. Para resolver *−3x = 15*, alguien dice: "el −3 pasa dividiendo y cambiado de signo, así que *x = 5*". ¿Qué está mal? ¿Cuál es la solución?
+2. Para resolver *−4x = 28*, alguien dice: "el −4 pasa dividiendo y cambiado de signo, así que *x = 7*". ¿Qué está mal? ¿Cuál es la solución?
 3. Contestá las dos partes.
    - a) Partiendo de *x = 3*, alguien eleva al cuadrado y llega a *x² = 9*. ¿Tienen las mismas soluciones?
    - b) Para resolver *x(x − 5) = 2x*, alguien divide los dos miembros por *x* y llega a *x = 7*. ¿Perdió alguna solución? ¿Cuál?
@@ -97,7 +100,7 @@ El cuadernillo prioriza **plantear** bien el problema. Para resolver las ecuacio
    - Resto 7 en los dos miembros: *2x = −16*.
    - Divido los dos miembros por 2: ***x = −8***.
    - Verifico: *4 · (−8) + 7 = −25* y *2 · (−8) − 9 = −25*. ✔
-2. La regla está mal. Lo que se hace es **dividir los dos miembros por −3**, con su signo: *x = 15 ÷ (−3) =* ***−5***. Verificación: *−3 · (−5) = 15*. ✔ Con *x = 5* daría *−15*, que no es 15.
+2. La regla está mal. Lo que se hace es **dividir los dos miembros por −4**, con su signo: *x = 28 ÷ (−4) =* ***−7***. Verificación: *−4 · (−7) = 28*. ✔ Con *x = 7* daría *−28*, que no es 28.
 3. a) **No.** *x = 3* tiene una sola solución, pero *x² = 9* tiene dos: 3 y −3. Elevar al cuadrado agregó el −3.
    b) **Sí, perdió el 0.** Al dividir por *x* se supone que *x* no es 0. Bien hecho: *x² − 5x − 2x = 0* → *x(x − 7) = 0* → *x = 0* o *x = 7*. Las dos verifican: *0 · (−5) = 0 = 2 · 0* y *7 · 2 = 14 = 2 · 7*.
 4. *12.000 + 8.500h = 46.000* → *8.500h = 34.000* → *h = 4*. Trabajaron **4 horas**. Verificación: 12.000 + 34.000 = 46.000. ✔

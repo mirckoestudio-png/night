@@ -1,6 +1,6 @@
 # Proporcionalidad: directa, inversa, compuesta y porcentajes
 
-- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.4). UNdeC: los porcentajes aparecen en el módulo Lógica de su ingreso (razonamiento numérico), si te toca hacerlo. Sirve en todas partes.
+- **Carreras:** LAyGD, ingreso 2027 (Unidad 2 del cuadernillo, sección 2.4). UNdeC: los porcentajes aparecen en el módulo Lógica de su ingreso (clase 2, razonamiento numérico, según el [temario de la UNdeC](../../UNdeC/ingreso/material/2026-12-11_cuadernillos-escuela-ingenieria.md)), si te toca hacerlo. Sirve en todas partes.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), secciones 2.4.1 a 2.4.3, consultado el 2026-12-12. Lo de puntos porcentuales no está en el cuadernillo: lo agrego porque en datos aparece todo el tiempo.
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -17,7 +17,7 @@ La "regla de tres" que aprendiste en la primaria es un atajo para estos dos caso
 ## Conceptos clave
 
 - **Razón:** el cociente entre dos cantidades. Por ejemplo, 15 pesos ÷ 5 kg = 3 pesos por kilo.
-- **Proporción:** una igualdad entre dos razones: *7 ÷ 5 = x ÷ 15*.
+- **Proporción:** una igualdad entre dos razones. Si 5 kg cuestan $15, ¿cuánto cuestan 7 kg? *x ÷ 15 = 7 ÷ 5*, así que *x = 21*.
 - **Proporcionalidad directa:** "a doble, doble; a mitad, mitad".
   - **El cociente es siempre el mismo:** *y ÷ x = k*. Esa *k* se llama **constante de proporcionalidad**;
   - entonces ***y = k · x***. Es una función **lineal que pasa por el origen** (con *b* = 0).
