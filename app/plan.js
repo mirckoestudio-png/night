@@ -44,9 +44,12 @@ const APUNTES = {
   modelado: 'estudios/comun/apuntes/2026-12-18_modelado-de-datos.md',
   excel2: 'estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md',
   sql1: 'estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md',
+  sql2: 'estudios/comun/apuntes/2027-01-01_sql-group-by-having.md',
+  excel3: 'estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md',
+  geogebra: 'estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md',
 };
 
-// Las semanas 1 a 3, día por día (hasta el 31 de diciembre). "area" es el tema que se elige solo en Estudiar;
+// Las semanas 1 a 4, día por día (hasta el 7 de enero). "area" es el tema que se elige solo en Estudiar;
 // "apunte" es el que se abre con el botón "Leer el apunte" de Hoy.
 const PLAN_DIAS = {
   '2026-12-11': {
@@ -202,6 +205,59 @@ const PLAN_DIAS = {
     hacer: 'Hacé las tarjetas de hoy en Cerebro y mirá Tu progreso. Después escribí en 3 líneas qué aprendiste en diciembre (lógica, conjuntos, modelado, Excel y SQL) y qué te costó más. Con 30 minutos alcanza.',
     extra: 'Es fin de año: lo que te costó más es lo primero que repasás en enero.',
     pista: 'Haceme 10 preguntas cortas, de a una, mezclando lógica, conjuntos, modelado, Excel y SQL, para ver qué me quedó del año.',
+  },
+  // Semana 4: SQL II, tablas dinámicas y GeoGebra.
+  '2027-01-01': {
+    area: 'SQL',
+    apunte: APUNTES.sql2,
+    tema: 'SQL II: resumir con COUNT, SUM, AVG, MIN y MAX (día liviano)',
+    hacer: 'Leé "En palabras simples" y "Conceptos clave" del apunte de SQL II. Después, con "/sql", hacé los ejercicios 10 y 11 (nivel 3). Con 30 minutos alcanza.',
+    extra: 'Es 1 de enero: arrancá el año con poco, pero arrancá.',
+    pista: 'Explicame qué hace una función de agregación con un ejemplo de mi base de práctica, y la diferencia entre COUNT(*) y COUNT(columna).',
+  },
+  '2027-01-02': {
+    area: 'SQL',
+    apunte: APUNTES.sql2,
+    tema: 'SQL II: GROUP BY, un resumen por grupo',
+    hacer: 'Con "/sql", hacé el ejercicio 12 (minutos por área). Antes de correrlo, escribí en un papel qué grupos esperás ver. Después probá la "regla de oro": poné en el SELECT una columna que no esté en el GROUP BY y fijate qué pasa.',
+    pista: 'Explicame GROUP BY con la idea de separar fotocopias en pilas y contar cada pila. Después dame un ejercicio con mi tabla de sesiones.',
+  },
+  '2027-01-03': {
+    area: 'SQL',
+    apunte: APUNTES.sql2,
+    tema: 'Repaso con la técnica Feynman (día liviano)',
+    hacer: 'Sin mirar nada, explicale a Claude qué hacen COUNT, SUM y GROUP BY, como si fuera para un chico de 12 años. Pedile que te marque los errores. Después hacé tus tarjetas en Cerebro.',
+    pista: 'En vez de explicarme vos, pedime que yo te explique COUNT, SUM y GROUP BY, y marcame los errores y huecos de mi explicación.',
+  },
+  '2027-01-04': {
+    area: 'Excel',
+    apunte: APUNTES.excel3,
+    tema: 'Excel V: tu primera tabla dinámica',
+    hacer: 'Bajá la "Base de datos 04, Ventas" de la biblioteca de El Tío Tech (eltiotech.com/biblioteca) y traela a Excel con los pasos del apunte. Armá la tabla dinámica de ventas por país (suma y cuenta). Tienen que darte 239 ventas en total.',
+    extra: 'Si Excel no entiende los números, revisá el paso 4 del apunte: es la configuración regional.',
+    pista: 'Ayudame a armar mi primera tabla dinámica paso a paso: qué va en Filas, qué en Valores y cómo cambio Suma por Cuenta. Preguntame qué veo en cada paso.',
+  },
+  '2027-01-05': {
+    area: 'SQL',
+    apunte: APUNTES.sql2,
+    tema: 'SQL II: HAVING y la diferencia con WHERE',
+    hacer: 'Con "/sql", hacé los ejercicios 13 a 15 (nivel 3). En cada uno, antes de escribir, decidí si la condición va en el WHERE (filtra filas) o en el HAVING (filtra grupos).',
+    pista: 'Explicame la diferencia entre WHERE y HAVING con el orden en que la base lee la consulta: FROM, WHERE, GROUP BY, HAVING, SELECT.',
+  },
+  '2027-01-06': {
+    area: 'Excel',
+    apunte: APUNTES.excel3,
+    tema: 'Excel VI: gráficos, y la tabla dinámica es un GROUP BY',
+    hacer: 'Con la base de ventas: armá un gráfico de columnas por país y uno de líneas por mes. Después buscá las 46 ventas donde el importe no da precio por cantidad (sección 5 del apunte). Por último, escribí en un papel la consulta SQL de tu tabla dinámica.',
+    pista: 'Preguntame qué gráfico usaría para cada cosa (comparar países, ver los meses, partes de un total) y por qué. Después pedime que traduzca mi tabla dinámica a SQL.',
+  },
+  '2027-01-07': {
+    area: 'Matemática',
+    apunte: APUNTES.geogebra,
+    tema: 'GeoGebra: primeros pasos',
+    hacer: 'Instalá GeoGebra Clásico 5 (geogebra.org/download) o usalo en el navegador. Hacé el ejemplo de los remises del apunte y las 5 preguntas. Mañana empieza el cuadernillo del ingreso y lo vas a usar todos los días.',
+    extra: 'Mañana arranca la semana 5: el cuadernillo de Matemática del ingreso a la LAyGD.',
+    pista: 'Guiame para graficar dos rectas en GeoGebra y encontrar dónde se cortan con Interseca. Dame un paso por vez y esperá a que te diga qué veo.',
   },
 };
 

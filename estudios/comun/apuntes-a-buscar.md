@@ -35,8 +35,8 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 | Semana | Tema | Qué buscar | Para qué |
 |---|---|---|---|
 | 4 | [x] **SQL II: contar y agrupar** (ya tiene [apunte](apuntes/2027-01-01_sql-group-by-having.md), con The SQL Booklet) | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
-| 4 | [ ] **Excel: tablas dinámicas y gráficos** | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
-| 4 | [ ] **GeoGebra: primeros pasos** | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
+| 4 | [x] **Excel: tablas dinámicas y gráficos** (ya tiene [apunte](apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md)) | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
+| 4 | [x] **GeoGebra: primeros pasos** (ya tiene [apunte](apuntes/2027-01-07_geogebra-primeros-pasos.md)) | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
 | 5 | [ ] **SQL III: JOIN y NULL** | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
 | 5 | [ ] **Estadística descriptiva I** | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
 | 6 | [ ] **Normalización** | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
