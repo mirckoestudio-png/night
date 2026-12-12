@@ -39,7 +39,13 @@ if [ -n "$problemas" ]; then
   exit 1
 fi
 
-# 5. Mapa del código: si cambió algo en app/, se rehace docs/mapa-del-codigo.md
+# 5. Cerebro: si cambió algo de estudios/ (tarjetas o documentos), se rehace app/cerebro.js,
+#    que es lo que Night muestra en la pestaña Cerebro. (Después hay que republicar Night.)
+if git diff --cached --name-only | grep -qE '^(estudios/|\.claude/hooks/cerebro\.js)' && command -v node >/dev/null 2>&1; then
+  node .claude/hooks/cerebro.js >/dev/null && git add app/cerebro.js
+fi
+
+# 6. Mapa del código: si cambió algo en app/, se rehace docs/mapa-del-codigo.md
 #    (así Claude sabe dónde está cada cosa sin leer los archivos enteros).
 if git diff --cached --name-only | grep -q '^app/' && command -v node >/dev/null 2>&1; then
   node .claude/hooks/mapa.js > docs/mapa-del-codigo.md && git add docs/mapa-del-codigo.md

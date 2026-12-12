@@ -54,7 +54,7 @@ const PLAN_DIAS = {
   '2026-12-13': {
     area: 'Lógica',
     tema: 'Repaso con la técnica Feynman (día liviano)',
-    hacer: 'Sin mirar nada, explicale a Claude lo que aprendiste de lógica como si fuera para un chico de 12 años. Pedile que te marque los errores y lo que te faltó. Después mirá tu semana en Night.',
+    hacer: 'Sin mirar nada, explicale a Claude lo que aprendiste de lógica como si fuera para un chico de 12 años. Pedile que te marque los errores y lo que te faltó. Después mirá tu progreso en la pestaña Cerebro de Night.',
     pista: 'En vez de explicarme vos, pedime que yo te explique lógica proposicional y marcame los errores y huecos de mi explicación.',
   },
   '2026-12-14': {

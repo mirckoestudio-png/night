@@ -53,7 +53,7 @@ function ocultarAviso() { $('aviso').hidden = true; }
 
 /* ---------- 2. El estado: lo que Night sabe ahora ---------- */
 
-const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], temas: [], estado: {} };
+const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], temas: [], repasos: [], estado: {} };
 const TEMAS = ['Lógica', 'Conjuntos', 'Excel', 'SQL', 'Modelado', 'Estadística', 'Matemática', 'Ingreso', 'Python', 'Otro'];
 
 // Equivale a: SELECT * FROM tabla WHERE fecha = ...
@@ -472,7 +472,7 @@ function rehacerCierre() {
   window.scrollTo(0, 0);
 }
 
-/* ---------- 10. Pantalla SEMANA ---------- */
+/* ---------- 10. Pantalla CEREBRO: tu progreso (antes era la pestaña Semana) ---------- */
 
 function barra(etiqueta, fraccion, valor, esHoy) {
   const ancho = Math.round(Math.max(0, Math.min(1, fraccion)) * 100);
@@ -504,6 +504,7 @@ function renderSemana() {
   $('sem-numeros').replaceChildren(
     numero(minutosTexto(minPorDia.reduce((a, b) => a + b, 0)), 'de estudio en 7 días'),
     numero(n + (n === 1 ? ' día' : ' días'), 'seguidos con cierre'),
+    numero(Object.keys(PLAN_DIAS).filter(temaHecho).length + ' de ' + Object.keys(PLAN_DIAS).length, 'temas del plan hechos'),
     numero(prom('energia') + ' / 5', 'energía promedio'),
     numero(prom('sueno_horas') + ' h', 'sueño promedio'));
 
@@ -525,6 +526,199 @@ function renderSemana() {
         el('b', { textContent: fechaLarga(c.fecha) }),
         el('span', { className: 'nota bloque', textContent: [c.resumen, c.energia ? 'energía ' + c.energia + '/5' : '', c.animo ? 'ánimo ' + c.animo + '/5' : ''].filter(Boolean).join(' · ') }))))
     : [vacio('Tu primer cierre va a aparecer acá.')]));
+}
+
+/* ---------- 10b. Pantalla CEREBRO: repaso, lo que te cuesta y documentos ---------- */
+// Las tarjetas vienen del repositorio (cerebro.js), con su caja y su próxima fecha.
+// Lo que contestás acá se guarda en la tabla "repasos" con sync: false, y Night lo suma encima del mazo.
+// Cuando Claude pasa esas respuestas al mazo del repositorio (/repaso), las marca con sync: true,
+// así no se cuentan dos veces.
+
+const INTERVALOS = [1, 3, 7, 14, 30, 60, 120]; // días de espera según la caja (igual que repaso.py)
+const MAZO = typeof CEREBRO === 'undefined' ? { tarjetas: [], apuntes: [] } : CEREBRO;
+const Cer = { revelada: null }; // la tarjeta a la que ya le diste vuelta
+
+// El estado de cada tarjeta: el del repositorio, más tus respuestas en Night que Claude todavía no pasó.
+function estadoTarjetas() {
+  const nuevas = E.repasos.filter(r => !r.sync).sort((a, b) => a.creado - b.creado);
+  return MAZO.tarjetas.map(t0 => {
+    const t = { ...t0, historial: [...(t0.historial || [])] };
+    for (const r of nuevas) {
+      if (r.tarjeta !== t.id) continue;
+      let espera;
+      if (r.resultado === 'bien') { t.caja = Math.min(t.caja + 1, INTERVALOS.length - 1); espera = INTERVALOS[t.caja]; }
+      else if (r.resultado === 'duda') espera = Math.max(1, Math.floor(INTERVALOS[t.caja] / 2));
+      else { t.caja = 0; espera = 1; }
+      t.proxima = sumarDias(r.fecha, espera);
+      t.historial.push({ fecha: r.fecha, resultado: r.resultado });
+    }
+    return t;
+  });
+}
+
+async function responderTarjeta(id, resultado) {
+  Cer.revelada = null;
+  await agregarFila('repasos', { tarjeta: id, fecha: hoy(), resultado, creado: Date.now(), sync: false });
+}
+
+function renderCerebro() {
+  const h = hoy(), tarjetas = estadoTarjetas();
+  // Las que vencen hoy, en el mismo orden que /repaso: la más atrasada primero.
+  const tocan = tarjetas.filter(t => t.proxima <= h)
+    .sort((a, b) => a.proxima.localeCompare(b.proxima) || a.caja - b.caja || a.id.localeCompare(b.id));
+  const hechasHoy = tarjetas.reduce((n, t) => n + t.historial.filter(x => x.fecha === h).length, 0);
+  $('repaso-cuenta').textContent = (tocan.length ? (tocan.length === 1 ? 'Te toca 1 tarjeta' : 'Te tocan ' + tocan.length + ' tarjetas') : 'No te quedan tarjetas para hoy')
+    + (hechasHoy ? ' · contestaste ' + hechasHoy + ' hoy' : '') + '.';
+
+  const t = tocan[0];
+  if (!t) {
+    const prox = tarjetas.map(x => x.proxima).filter(f => f > h).sort()[0];
+    $('repaso-tarjeta').replaceChildren(el('p', { textContent: !tarjetas.length
+      ? 'Todavía no hay tarjetas. Se crean con Claude cuando terminás un tema (/repaso).'
+      : prox ? 'La próxima vuelve el ' + fechaLarga(prox) + '.' : '' }));
+  } else {
+    const ver = Cer.revelada === t.id;
+    const boton = (texto, resultado, sec) => el('button', { type: 'button', className: 'btn' + (sec ? ' sec' : ''), textContent: texto, onclick: () => responderTarjeta(t.id, resultado) });
+    $('repaso-tarjeta').replaceChildren(
+      el('p', { className: 'nota', textContent: t.tema + ' · caja ' + t.caja }),
+      el('p', { className: 'pregunta', textContent: t.pregunta }),
+      ver ? el('p', { className: 'respuesta', textContent: t.respuesta })
+        : el('p', { className: 'nota', textContent: 'Primero contestala en voz alta o en un papel. Después mirá la respuesta.' }),
+      ver ? el('div', { className: 'fila' }, boton('Bien', 'bien'), boton('Dudé', 'duda', true), boton('Mal', 'mal', true))
+        : el('div', { className: 'fila' }, el('button', { type: 'button', className: 'btn', textContent: 'Ver respuesta', onclick: () => {
+            Cer.revelada = t.id; renderCerebro(); $('repaso-tarjeta').querySelector('.btn').focus();
+          } })));
+  }
+
+  // Lo que te cuesta: las tarjetas con más Mal o Dudé (es un GROUP BY tarjeta con COUNT, hecho a mano).
+  const cuesta = tarjetas.map(x => ({ t: x, fallos: x.historial.filter(r => r.resultado !== 'bien').length }))
+    .filter(x => x.fallos).sort((a, b) => b.fallos - a.fallos).slice(0, 6);
+  $('cuesta').replaceChildren(...(cuesta.length
+    ? cuesta.map(({ t: x, fallos }) => el('li', null, el('span', { className: 'txt' },
+        el('b', { className: 'bloque', textContent: x.pregunta }),
+        el('span', { className: 'nota bloque', textContent: x.tema + ' · ' + fallos + (fallos === 1 ? ' vez' : ' veces') + ' Mal o Dudé · caja ' + x.caja }))))
+    : [vacio('Todavía no marcaste ninguna tarjeta como Mal o Dudé.')]));
+
+  const porCaja = INTERVALOS.map((_, c) => tarjetas.filter(x => x.caja === c).length);
+  const maxC = Math.max(1, ...porCaja);
+  $('cajas').replaceChildren(...porCaja.map((n, c) => barra('Caja ' + c, n / maxC, String(n))));
+}
+
+// Un link a otro documento (como "../comun/README.md"): la ruta completa, si ese documento está en Cerebro.
+function rutaDocumento(desde, link) {
+  const partes = desde.split('/').slice(0, -1);
+  for (const p of link.split('#')[0].split('/')) {
+    if (p === '..') partes.pop(); else if (p && p !== '.') partes.push(p);
+  }
+  const ruta = partes.join('/');
+  return MAZO.apuntes.some(a => a.ruta === ruta) ? ruta : null;
+}
+
+function abrirDocumento(ruta) {
+  const buscar = $('docs-buscar');
+  if (buscar.value) { buscar.value = ''; buscar.oninput({ target: buscar }); }
+  const d = [...$('docs-lista').children].find(x => x.dataset.ruta === ruta);
+  if (d) { d.open = true; d.scrollIntoView({ block: 'start' }); }
+}
+
+// Convierte el texto de un documento .md en elementos de la página (siempre como texto, nunca como HTML).
+function mdANodos(md, ruta) {
+  const enLinea = t => {
+    const partes = [], re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|<(https?:\/\/[^>\s]+)>/g;
+    let desde = 0, m;
+    while ((m = re.exec(t))) {
+      if (m.index > desde) partes.push(t.slice(desde, m.index));
+      if (m[1] != null) partes.push(el('b', { textContent: m[1] }));
+      else if (m[2] != null) partes.push(el('code', { textContent: m[2] }));
+      else if (m[5] != null) partes.push(el('a', { href: m[5], target: '_blank', rel: 'noopener', textContent: m[5] }));
+      else if (/^https?:\/\//.test(m[4])) partes.push(el('a', { href: m[4], target: '_blank', rel: 'noopener', textContent: m[3].replace(/`/g, '') }));
+      else {
+        const otro = rutaDocumento(ruta, m[4]); // un link a otro documento lo abre acá mismo
+        partes.push(otro ? el('a', { href: '#cerebro', onclick: ev => { ev.preventDefault(); abrirDocumento(otro); } }, ...enLinea(m[3])) : el('span', null, ...enLinea(m[3])));
+      }
+      desde = re.lastIndex;
+    }
+    if (desde < t.length) partes.push(t.slice(desde));
+    return partes;
+  };
+  const especial = /^(#{1,6}\s|\s*```|\||>|\s*([-*]|\d+\.)\s)/;
+  const L = md.split('\n'), nodos = [];
+  for (let i = 0; i < L.length;) {
+    const l = L[i];
+    if (!l.trim() || /^\s*(-{3,}|\*{3,})\s*$/.test(l)) { i++; continue; }
+    if (l.trimStart().startsWith('```')) {
+      const b = [], sangria = l.length - l.trimStart().length; // un bloque de código dentro de una lista viene con sangría
+      for (i++; i < L.length && !L[i].trimStart().startsWith('```'); i++) b.push(L[i].slice(Math.min(sangria, L[i].length - L[i].trimStart().length)));
+      i++;
+      nodos.push(el('pre', null, el('code', { textContent: b.join('\n') })));
+      continue;
+    }
+    const h = l.match(/^(#{1,6})\s+(.*)/);
+    if (h) { if (h[1].length > 1) nodos.push(el('h' + Math.min(h[1].length + 1, 6), null, ...enLinea(h[2]))); i++; continue; } // el título (#) ya está arriba
+    if (l.startsWith('|')) {
+      const filas = [];
+      for (; i < L.length && L[i].startsWith('|'); i++) {
+        if (!/^\|[\s:|-]+$/.test(L[i].trim())) filas.push(L[i].trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim().replace(/\*\*|`/g, '')));
+      }
+      if (filas.length) {
+        const tabla = tablaSimple(filas[0], filas.slice(1));
+        if (filas[0].length <= 2) tabla.firstChild.classList.remove('stack'); // con 2 columnas entra bien en el celular
+        nodos.push(tabla);
+      }
+      continue;
+    }
+    if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
+      const lista = el(/^\s*\d/.test(l) ? 'ol' : 'ul');
+      for (; i < L.length; i++) {
+        const m = L[i].match(/^\s*([-*]|\d+\.)\s+(.*)/);
+        if (m) lista.append(el('li', null, ...enLinea(m[2])));
+        else if (L[i].trim() && /^\s{2,}/.test(L[i]) && lista.lastChild) lista.lastChild.append(' ', ...enLinea(L[i].trim()));
+        else break;
+      }
+      nodos.push(lista);
+      continue;
+    }
+    if (l.startsWith('>')) {
+      const b = [];
+      for (; i < L.length && L[i].startsWith('>'); i++) b.push(L[i].replace(/^>\s?/, ''));
+      nodos.push(el('p', { className: 'nota' }, ...enLinea(b.join(' '))));
+      continue;
+    }
+    const p = [];
+    for (; i < L.length && L[i].trim() && !especial.test(L[i]); i++) p.push(L[i].trim());
+    if (!p.length) p.push(L[i++].trim()); // por las dudas: nunca quedarse en el mismo renglón
+    nodos.push(el('p', null, ...enLinea(p.join(' '))));
+  }
+  return nodos;
+}
+
+// Tus documentos: se arman una sola vez; cada uno se dibuja recién cuando lo abrís.
+function armarDocumentos() {
+  const total = MAZO.apuntes.length + ' documentos de estudios/. Se actualizan cada vez que se republica Night.';
+  const items = MAZO.apuntes.map(a => {
+    const carpeta = a.ruta.split('/').slice(1, -1).join(' · ') || 'general';
+    const d = seccion('doc:' + a.ruta, [el('b', { className: 'bloque', textContent: a.titulo }), el('span', { className: 'nota', textContent: carpeta })]);
+    const cuerpo = el('div', { className: 'md' });
+    d.append(cuerpo);
+    const dibujar = () => { if (d.open && !cuerpo.firstChild) cuerpo.append(...mdANodos(a.texto, a.ruta)); };
+    d.addEventListener('toggle', dibujar);
+    dibujar();
+    d.dataset.buscar = sinTildes(a.titulo + ' ' + a.texto);
+    d.dataset.ruta = a.ruta;
+    return d;
+  });
+  const cuenta = $('docs-cuenta');
+  cuenta.textContent = total;
+  cuenta.setAttribute('aria-live', 'polite');
+  $('docs-buscar').oninput = ev => {
+    const texto = ev.target.value.trim(), palabras = sinTildes(texto).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const d of items) { d.hidden = !palabras.every(p => d.dataset.buscar.includes(p)); if (!d.hidden) n++; }
+    cuenta.textContent = !palabras.length ? total
+      : n ? n + (n === 1 ? ' documento' : ' documentos') + ' con «' + texto + '».'
+      : 'No encontré nada con «' + texto + '». Probá con otra palabra.';
+  };
+  $('docs-lista').replaceChildren(...items);
 }
 
 /* ---------- 11. Pantalla PLAN ---------- */
@@ -629,7 +823,11 @@ function chipsSueltos(id, etiqueta, opciones, actual, alElegir) {
 function tablaSimple(cabeza, filas) {
   return el('div', { className: 'scroll' }, el('table', { className: 'stack' },
     el('thead', null, el('tr', null, ...cabeza.map(t => el('th', { textContent: t })))),
-    el('tbody', null, ...filas.map(f => el('tr', null, ...f.map(t => el('td', { textContent: t })))))));
+    el('tbody', null, ...filas.map(f => el('tr', null, ...f.map((t, i) => {
+      const td = el('td', { textContent: t });
+      td.dataset.l = cabeza[i] || ''; // en el celular, cada dato lleva el nombre de su columna
+      return td;
+    }))))));
 }
 const listaSimple = items => el('ul', { className: 'reglas' }, ...items.map(t => el('li', { textContent: t })));
 
@@ -852,12 +1050,12 @@ function renderCarreras() {
 function renderTodo() {
   $('fecha-larga').textContent = fechaLarga(hoy());
   dibujarLuna(progresoDelDia());
-  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderPlan(); renderTemas(); renderCarreras();
+  renderHoy(); renderEstudiar(); renderCierre(); renderSemana(); renderCerebro(); renderPlan(); renderTemas(); renderCarreras();
 }
 
-const VISTAS = ['hoy', 'estudiar', 'cierre', 'semana', 'plan', 'carreras'];
+const VISTAS = ['hoy', 'estudiar', 'cierre', 'cerebro', 'plan', 'carreras'];
 function mostrarVista() {
-  const pedida = location.hash.slice(1), v = VISTAS.includes(pedida) ? pedida : 'hoy';
+  const pedida = location.hash.slice(1).replace(/^semana$/, 'cerebro'), v = VISTAS.includes(pedida) ? pedida : 'hoy'; // #semana: el nombre viejo
   for (const n of VISTAS) $('v-' + n).hidden = n !== v;
   for (const a of $('tabs').children) {
     if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -908,6 +1106,7 @@ function suscribir() {
   }
   Datos.escucharTodo('carreras', (filas, meta) => { E.carreras = filas; listo(meta); renderCarreras(); }, error);
   Datos.escucharTodo('temas', (filas, meta) => { E.temas = filas; listo(meta); renderTodo(); }, error);
+  Datos.escucharTodo('repasos', (filas, meta) => { E.repasos = filas; listo(meta); renderCerebro(); }, error);
   Datos.escucharEstado((datos, meta) => { E.estado = datos; listo(meta); renderCrono(); dibujarLuna(progresoDelDia()); }, error);
 }
 
@@ -923,6 +1122,7 @@ async function iniciar() {
   });
   const area = PLAN_DIAS[hoy()] && PLAN_DIAS[hoy()].area;
   if (area) elegir('sesion-tema', area);
+  armarDocumentos();
   $('foco-hecho').addEventListener('click', ev => { const f = ev.currentTarget.dataset.fecha; marcarTema(f, !temaHecho(f)); });
 
   // Qué hace cada botón.

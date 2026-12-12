@@ -100,3 +100,10 @@ Las entradas nuevas van al final, con la fecha en negrita.
   - lo marcado se guarda en la tabla nueva `temas` de la base de Night (una fila por día, con id = la fecha);
   - el coach del cierre recibe los temas atrasados y propone el más viejo como prioridad.
   Falta: los temas día por día existen solo para la semana 1 (`PLAN_DIAS`). También eligió que Semana pase a estar dentro de Cerebro, y Cerebro con tarjetas, apuntes, lo que le cuesta y su progreso.
+
+- **2026-12-12:** pestaña **Cerebro** (reemplaza a Semana; `#semana` lleva a Cerebro). Tiene:
+  - **Tus tarjetas de hoy**: una por vez, primero la pregunta, después "Ver respuesta" y Bien, Dudé o Mal. Las respuestas van a la tabla nueva `repasos` con `sync: false`; Night las suma al mazo con las mismas reglas que `repaso.py`. Claude las pasa al repositorio en el paso 0 de `/repaso` y las marca `sync: true` después de republicar;
+  - **Lo que te cuesta** (las 6 tarjetas con más Mal o Dudé) y **Tus tarjetas, por caja**;
+  - **Tus documentos**: los 14 `.md` de `estudios/` (sin los `registro.md`), con buscador sin tildes; cada uno se abre ahí y los links entre documentos funcionan;
+  - **Tu progreso**: lo que era Semana, más "temas del plan hechos".
+  Los datos salen de `app/cerebro.js`, que arma `.claude/hooks/cerebro.js`; el guardián lo rehace en cada commit que toca `estudios/`. Ahora `app/` tiene 8 archivos. Se arregló de paso que las tablas en el celular no mostraban el nombre de cada columna. Se probó en 9 anchos, de 360 a 1280 px, sin errores.

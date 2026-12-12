@@ -149,6 +149,23 @@ Elegiste mantener la noche y la luna, pero con más orden, y que Night ande igua
 
 Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar de 1120, ¿cuántas líneas de `estilo.css` hay que cambiar? (Respuesta abajo.)
 
+## 11. Temas y Cerebro (2026-12-12)
+
+**Temas: lo que no hiciste no se pierde.** Antes, Night te mostraba solo el tema de hoy: si ayer no hiciste Lógica I, desaparecía. Ahora cada día del plan tiene una fila en la tabla `temas`, con la fecha como id y si está hecho. Lo pendiente sale de una consulta, no se guarda: "los días que ya llegaron y no están hechos, del más viejo al más nuevo". En SQL sería `SELECT fecha FROM plan WHERE fecha <= hoy AND fecha NOT IN (SELECT fecha FROM temas WHERE hecho) ORDER BY fecha`. Por eso la tarjeta de Hoy te da primero lo más viejo: Lógica II se apoya en Lógica I.
+
+**Cerebro: tus tarjetas, tus documentos y tu progreso.** Hay un archivo nuevo, `app/cerebro.js`, que se arma solo en cada commit que toca `estudios/` (lo hace el guardián, con `.claude/hooks/cerebro.js`). Lleva tus tarjetas y tus documentos `.md`. Así, Claude y Night leen el mismo cerebro.
+
+Lo difícil fue esto: las tarjetas viven en el repositorio, pero vos contestás en Night, que no puede escribir en el repositorio. La solución es la misma que usan los bancos con los movimientos:
+
+1. El **saldo** es el mazo del repositorio: cada tarjeta con su caja y su próxima fecha.
+2. Cada vez que contestás en Night se guarda un **movimiento** en la tabla `repasos`: qué tarjeta, qué día y si fue bien, duda o mal, con `sync: false` ("todavía no pasó al saldo").
+3. Night calcula lo que ves sumando los movimientos al saldo, en orden.
+4. Cuando hacés `/repaso` con Claude, Claude pasa esos movimientos al mazo, republica Night y los marca `sync: true`, para no contarlos dos veces.
+
+"Lo que te cuesta" es otra consulta: contar, por tarjeta, cuántas veces fue duda o mal. En SQL: `SELECT tarjeta, COUNT(*) FROM repasos WHERE resultado <> 'bien' GROUP BY tarjeta ORDER BY 2 DESC`. Tu progreso (lo que antes era la pestaña Semana) está abajo de todo.
+
+Pregunta para pensar: si contestás una tarjeta en Night y Claude la marca `sync: true` **antes** de republicar, ¿qué ves en Night hasta que se republica? (Respuesta abajo.)
+
 ## Glosario
 
 | Palabra | Qué significa |
@@ -165,8 +182,12 @@ Pregunta para pensar: si mañana queremos que el contenido mida 1000 px en lugar
 | **Falso positivo** | Cuando un control avisa de un problema que en realidad no existe |
 | **Variable (de CSS)** | Un valor con nombre, como `--ancho`, que muchas reglas usan. Se cambia en un solo lugar |
 | **Media query** | Una regla de estilo que solo vale en pantallas de cierto tamaño |
+| **Saldo y movimientos** | Guardar el estado de algo una vez y, aparte, cada cambio. El estado actual es el saldo más los movimientos |
+| **Sincronizar** | Pasar los cambios de un lugar a otro para que los dos digan lo mismo |
 
 ---
+
+*Respuesta de la sección 11:* la tarjeta como estaba antes de contestarla. Night ya no suma ese movimiento (dice `sync: true`), pero el mazo publicado todavía es el viejo. Por eso primero se republica y después se marca.
 
 *Respuesta de la sección 10:* una sola: la línea de `--ancho` dentro de la media query. Para eso sirven las variables.
 

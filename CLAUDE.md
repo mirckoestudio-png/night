@@ -28,7 +28,7 @@ El tablero completo está en `estudios/README.md`.
   - slug `800f8b98-52a6-4bed-aa08-87187962c089`
   - https://claude.ai/artifact/GpBZWsUukribm1ruHxLtik
   - capacidades declaradas: db, user, sample, dictation y ui
-  - para republicarla, usá publish_files con los 7 archivos de `app/` (desde el 2026-12-11 está `carreras.js`)
+  - para republicarla, usá publish_files con los 8 archivos de `app/` (desde el 2026-12-12 está `cerebro.js`, que se arma solo)
 - `docs/plan-2027.md`: la estrategia y el calendario de diciembre a febrero.
 - `docs/hoja-de-ruta.md`: lo que se puede sumar a Night en tres fases, más las habilidades, los agentes, el plugin propio y los conectores. Leelo antes de proponer funciones nuevas.
 - `docs/diario/`: un diario por semana que explica lo que se construyó.
@@ -37,6 +37,7 @@ El tablero completo está en `estudios/README.md`.
 - `docs/mapa-del-codigo.md`: qué función o sección está en qué línea de cada archivo de `app/`. Se rehace solo en cada commit que toca `app/`. **Leelo antes de abrir un archivo de `app/`.**
 - `estudios/`: todo el material de estudio, con una carpeta por institución o carrera, más `comun/`.
 - `estudios/repaso/tarjetas.json`: las tarjetas de repaso espaciado. Se manejan solo con `.claude/skills/repaso/repaso.py`, y después de cada repaso hay que hacer commit y push.
+- `app/cerebro.js`: las tarjetas y los `.md` de `estudios/` para la pestaña Cerebro. **No se edita a mano**: lo arma `.claude/hooks/cerebro.js` y el guardián lo rehace en cada commit que toca `estudios/`.
 - `estudios/sql/`: la base de práctica de SQL (`datos.sql`, con datos reales de las carreras y sesiones inventadas) y 20 ejercicios.
 - `.claude/`: las habilidades (`skills/`: material, apunte, tutor, feynman, repaso, sql y simulacro), los agentes (`agents/`: corrector, verificador y bibliotecario), el gancho de inicio (`hooks/`) y `settings.json`, con 3 plugins oficiales y Ponytail. Cómo se usan: `docs/skills-y-plugins.md`.
 - Ponytail (versión fija 5.3.3) está **apagado por defecto** para que no cambie el tono de las sesiones de estudio. Usá su habilidad cuando programes en `app/`, y antes de republicar Night pasá `/ponytail-review`.
@@ -78,7 +79,7 @@ El tablero completo está en `estudios/README.md`.
 
 El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, sumá una entrada ahí. Acá cambiá solo lo que cambie el resumen.
 
-- **Night** está publicada y rediseñada (2026-12-12, en 4 pasos: base, Hoy, Plan y Carreras; detalle en `docs/historial.md`). Tiene el plan de 15 semanas (del 2026-12-11 al 2027-03-21: semanas 5 a 8, cuadernillo de la LAyGD; 9, simulacro; 10 a 14, curso de ingreso; 15, transición) y la pestaña **Carreras**, con fechas, pendientes y **Documentos** (buscador con 135 documentos de la LAyGD y 18 de la UNdeC).
+- **Night** está publicada y rediseñada (2026-12-12, en 4 pasos: base, Hoy, Plan y Carreras; detalle en `docs/historial.md`). Pestañas: Hoy, Estudiar, Cierre, **Cerebro** (tarjetas, lo que cuesta, documentos y progreso; reemplaza a Semana), **Temas** (antes Plan: lo pendiente por día y la línea de tiempo) y Carreras. Tiene el plan de 15 semanas (del 2026-12-11 al 2027-03-21: semanas 5 a 8, cuadernillo de la LAyGD; 9, simulacro; 10 a 14, curso de ingreso; 15, transición) y la pestaña **Carreras**, con fechas, pendientes y **Documentos** (buscador con 135 documentos de la LAyGD y 18 de la UNdeC).
 - **LAyGD (UNSL):**
   - a distancia, con actividades sincrónicas obligatorias;
   - ingreso virtual del 10/2 al 15/3/2027 (eliminatorio), documentación del 6 al 30/4 y clases desde el 22/3;
@@ -100,6 +101,7 @@ El detalle, día por día, está en `docs/historial.md`. Al terminar una tarea, 
   - el link del grupo de WhatsApp ni nombres de personas;
   - libros con derechos de autor: las carpetas Bibliografía y CONAMAT, Stewart, Sullivan, Spiegel y Anton.
 - **Pestaña Temas:** lo que la persona marca se guarda en la tabla `temas` de la base de Night, con la fecha del día del plan como id. **No cambies las fechas de `PLAN_DIAS` que ya pasaron**: se perdería lo marcado. Para sumar días, agregá fechas nuevas.
+- **Pestaña Cerebro:** lo que la persona contesta en Night va a la tabla `repasos` con `sync: false`. Antes de cada `/repaso`, pasalo al mazo (paso 0 de la habilidad) y marcalo `sync: true` **solo después de republicar**.
 - **Pestaña Carreras:** los datos están en `app/carreras.js`. Si cambia una fecha, se actualiza ahí y se republica. **No cambies los `id` de los pendientes**: lo marcado se guarda en la tabla `carreras` de la base de Night y se perdería.
 - **Videos:** desde acá no se pueden ver, solo se conoce su título.
 

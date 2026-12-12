@@ -46,7 +46,7 @@ Night ya usa: base de datos, preguntarle a Claude, dictado por voz y tu usuario.
 | 6 | **Google Calendar** | Los bloques de estudio y las fechas clave van a tu calendario, con avisos | — |
 | 7 | **Vigía del mail** | Una tarea programada que cada mañana busca en Gmail mails de undec.edu.ar y unsl.edu.ar y te avisa | — |
 
-- **Pestaña "Cerebro"** (pedida el 2026-12-11): tu memoria de estudio en el celular. Tus tarjetas de repaso para contestar ahí, tus apuntes con buscador, lo que te cuesta y tu progreso. Los datos salen del repositorio cada vez que se republica Night, así que el cerebro es uno solo: lo usan Claude y vos.
+- **Pestaña "Cerebro"** (pedida el 2026-12-11, **hecha el 2026-12-12**): tu memoria de estudio en el celular. Tus tarjetas de repaso para contestar ahí, tus apuntes con buscador, lo que te cuesta y tu progreso. Los datos salen del repositorio cada vez que se republica Night, así que el cerebro es uno solo: lo usan Claude y vos.
 
 ## Fase 2 (enero y febrero): el proyecto estrella
 

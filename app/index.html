@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Night</title>
-<meta name="claude:search" content="Night es una app personal de productividad y estudio con estética nocturna y una luna que se ilumina con el progreso del día. Se anotan prioridades, ideas y tareas, se registran sesiones de estudio con cronómetro y cada noche se hace un cierre del día con un coach de IA que propone las prioridades de mañana. Una sección Carreras reúne las fechas, el ingreso, las materias, los pendientes y un buscador de documentos (exámenes, guías, programas y clases) de una licenciatura y dos tecnicaturas, y las compara. Se parece a un diario, un planificador y un registro de hábitos.">
+<meta name="claude:search" content="Night es una app personal de estudio y productividad con estética nocturna y una luna que se ilumina con el progreso del día. Se anotan prioridades e ideas, se registran sesiones de estudio con cronómetro y cada noche se hace un cierre con un coach de IA. Tiene una lista de temas día por día donde lo que no se hizo queda pendiente, tarjetas de repaso espaciado, documentos de estudio con buscador y las fechas y materias de varias carreras. Se parece a un diario, un planificador y un mazo de tarjetas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
@@ -37,7 +37,7 @@
   <a href="#hoy" data-v="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><circle cx="12" cy="15" r="1.5"/></svg>Hoy</a>
   <a href="#estudiar" data-v="estudiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/></svg>Estudiar</a>
   <a href="#cierre" data-v="cierre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"/></svg>Cierre</a>
-  <a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20v-8M12 20V5M18 20v-5M3 20h18"/></svg>Semana</a>
+  <a href="#cerebro" data-v="cerebro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4.5A2.5 2.5 0 0 0 6.5 6a2.6 2.6 0 0 0-2 4.2 2.6 2.6 0 0 0 .8 4.6 2.6 2.6 0 0 0 3 3.6 2 2 0 0 0 2.2 1.1zM13.5 4.5A2.5 2.5 0 0 1 17.5 6a2.6 2.6 0 0 1 2 4.2 2.6 2.6 0 0 1-.8 4.6 2.6 2.6 0 0 1-3 3.6 2 2 0 0 1-2.2 1.1z"/></svg>Cerebro</a>
   <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5 2.5-2.5M3.5 18l1.5 1.5 2.5-2.5"/></svg>Temas</a>
   <a href="#carreras" data-v="carreras"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c3.5 2.5 8.5 2.5 12 0v-4.5M22 9.5V15"/></svg>Carreras</a>
 </nav>
@@ -207,8 +207,36 @@
     </div>
   </section>
 
-  <!-- ============ SEMANA ============ -->
-  <section id="v-semana" class="vista dos" hidden>
+  <!-- ============ CEREBRO ============ -->
+  <!-- Tu memoria de estudio. Las tarjetas y los documentos vienen del repositorio (cerebro.js);
+       lo que contestás acá se guarda en la tabla "repasos" y Claude lo pasa al mazo con /repaso. -->
+  <section id="v-cerebro" class="vista dos" hidden>
+    <div class="col">
+      <article class="card foco">
+        <p class="etiqueta">Repaso espaciado</p>
+        <h2>Tus tarjetas de hoy</h2>
+        <p class="nota" id="repaso-cuenta"></p>
+        <div id="repaso-tarjeta"></div>
+      </article>
+      <article class="card">
+        <h2>Lo que te cuesta</h2>
+        <p class="nota">Las tarjetas que más marcaste como Mal o Dudé. Son las primeras para repasar con /feynman o /tutor.</p>
+        <ul id="cuesta" class="lista"></ul>
+      </article>
+      <article class="card">
+        <h2>Tus tarjetas, por caja</h2>
+        <p class="nota">Cuanto más alta la caja, mejor la sabés: vuelve cada 1, 3, 7, 14, 30, 60 o 120 días.</p>
+        <div id="cajas" class="barras"></div>
+      </article>
+    </div>
+    <article class="card">
+      <h2>Tus documentos</h2>
+      <p class="nota" id="docs-cuenta"></p>
+      <input type="search" id="docs-buscar" placeholder="Buscar: lógica, SQL, ingreso…" autocomplete="off" aria-label="Buscar en tus documentos">
+      <div id="docs-lista"></div>
+    </article>
+
+    <h2 class="titulo-vista">Tu progreso</h2>
     <div class="numeros cuatro" id="sem-numeros"></div>
     <article class="card">
       <h2>Minutos de estudio, últimos 7 días</h2>
@@ -262,6 +290,7 @@
 
 <script src="plan.js"></script>
 <script src="carreras.js"></script>
+<script src="cerebro.js"></script>
 <script src="datos.js"></script>
 <script src="ia.js"></script>
 <script src="app.js"></script>

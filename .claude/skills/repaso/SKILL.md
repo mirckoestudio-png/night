@@ -7,6 +7,17 @@ description: Sesión de repaso espaciado con las tarjetas de Night (sistema de c
 
 Las tarjetas están en `estudios/repaso/tarjetas.json`. El script `.claude/skills/repaso/repaso.py` las maneja: no edites el JSON a mano. Todos los comandos se corren desde la raíz del repositorio.
 
+## Paso 0: traer lo que contestaste en Night
+
+Night también muestra las tarjetas (pestaña Cerebro). Lo que la persona contesta ahí se guarda en la base de Night, en la tabla `repasos`, con `sync: false`. Night suma esas respuestas encima del mazo del repositorio. Antes de cada sesión de repaso, pasalas al mazo:
+
+1. `db_whoami` con el slug de Night (`800f8b98-52a6-4bed-aa08-87187962c089`) te da el id de la persona (`u_…`).
+2. `db_query` en la colección `data/users/<id>/night/repasos`, con `where: { sync: false }` y `orderBy: "creado"`. Si no hay ninguna, seguí con la sesión.
+3. Por cada una, **en ese orden**: `python3 .claude/skills/repaso/repaso.py --fecha <fecha> responder <tarjeta> <resultado>`. Si una tarjeta ya no existe, saltala y avisá.
+4. Commit y push de `estudios/repaso/tarjetas.json`. El guardián (`.githooks/pre-commit`) rehace `app/cerebro.js` y lo suma al commit.
+5. Republicá Night con los 8 archivos de `app/` (solo cambian datos, no el diseño).
+6. **Recién después de republicar**, marcá cada respuesta con `db_write`: `op: "merge"`, `data: { sync: true }` y el `ifVersion` que te dio `db_query`. Si lo marcás antes, Night deja de contarla hasta que se publique la versión nueva.
+
 ## Sesión de repaso
 
 1. Corré `python3 .claude/skills/repaso/repaso.py hoy`. Si no hay tarjetas para hoy, decilo y ofrecé otra cosa (por ejemplo, el tema del día).
