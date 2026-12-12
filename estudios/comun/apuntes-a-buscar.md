@@ -16,6 +16,8 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 
 **Fuente ya encontrada para todo SQL:** [The SQL Booklet, referencia práctica](https://thesqlbooklet.com/es/referencia-practica/) (en español; la pasó la persona el 2026-12-12). Usa **SQL Server**, no SQLite: cambian algunos detalles (`TOP` en vez de `LIMIT`, `ISNULL` en vez de `IFNULL`). Sus temas 07 y 08 son la semana 4; 04, 05 y 10, la semana 5; 15 y 16, la semana 7; 17 y 18, las funciones de ventana de la semana 15.
 
+**Para practicar SQL gratis en el navegador** (los recomendaba el profesor de un curso de Data Science que pasó la persona el 2026-12-12): [SQLBolt](https://sqlbolt.com/), el [quiz de JOIN de SQLZoo](https://sqlzoo.net/wiki/JOIN_Quiz), el ["Try SQL" de W3Schools](https://www.w3schools.com/sql/trysql.asp?filename=trysql_op_in), que trae una base de ventas parecida a la de El Tío Tech, y [HackerRank SQL](https://www.hackerrank.com/domains/sql), con ejercicios por nivel. Todos están en inglés. Sirven después de cada día de SQL, para practicar más allá de la base propia.
+
 **Fuente abierta para modelado, normalización y SQL (semanas 2 a 7):** los módulos de "Bases de datos" de la UOC (Universitat Oberta de Catalunya), en español y de acceso abierto: [repositorio de la UOC](https://openaccess.uoc.edu/handle/10609/200). El módulo 4 ya es fuente del apunte de modelado; el 1 (introducción a las bases de datos) apareció en una biblioteca de Drive que pasó la persona el 2026-12-12. Que el repositorio tenga todos los módulos es **por confirmar**.
 
 **Fuente vista para Excel:** [El Tío Tech, biblioteca](https://eltiotech.com/biblioteca/) (la pasó la persona el 2026-12-12). Lo que sirve:
