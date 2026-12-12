@@ -1,6 +1,6 @@
 # Lógica proposicional: proposiciones, conectores y tablas de verdad
 
-- **Carreras:** las tres. LAyGD: es la Unidad 1 de Introducción al Álgebra (1.er cuatrimestre). Para las tecnicaturas de la UNdeC es la base de SQL y de programación.
+- **Carreras:** las tres. LAyGD: es la Unidad 1 de Introducción al Álgebra (1.er cuatrimestre), según el programa 2026 del sitio de estudiantes, que no es oficial. Para las tecnicaturas de la UNdeC es la base de SQL y de programación.
 - **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más, material público de universidades (consultado el 2026-12-12): [Lógica para Computación, UNSL: semántica proposicional](https://logica.dirinfo.unsl.edu.ar/teorias/logica-prop-2-26.pdf) y [práctica de tablas de verdad, UNQ](https://elementosdeprogramacionylogica.web.unq.edu.ar/wp-content/uploads/2026/03/1.2_Tablas-de-verdad-y-razonamientos_PRACTICA.pdf).
 - **Fecha:** 2026-12-12
 - **Estado:** pendiente
@@ -53,7 +53,7 @@ La última columna es igual a la de p → q. Cuando dos fórmulas tienen la mism
 ## Para qué te sirve
 
 - **SQL:** el `WHERE` usa exactamente estos conectores: `AND`, `OR` y `NOT`. "Materias de 2.º año que sean de Estadística o de Matemática" es una fórmula del tipo p ∧ (q ∨ r), y los paréntesis cambian el resultado.
-- **Excel:** `SI`, `Y`, `O` y `NO` son los mismos conectores.
+- **Excel:** `Y`, `O` y `NO` son los mismos conectores. `SI` es otra cosa: usa el resultado de una condición (V o F) para elegir qué mostrar; no es el condicional.
 - **De Morgan** te salva cuando hay que negar un filtro: "no (activo y con deuda)" es "inactivo o sin deuda".
 - **LAyGD:** es la Unidad 1 de Introducción al Álgebra. Lo que estudiás ahora lo volvés a ver en marzo.
 
@@ -64,6 +64,8 @@ La última columna es igual a la de p → q. Cuando dos fórmulas tienen la mism
 3. ¿Cuántas filas tiene la tabla de verdad de una fórmula con 4 proposiciones? ¿Por qué?
 4. Explicá con tus palabras por qué "si p entonces q" es verdadero cuando p es falso.
 5. Negá "hoy estudio SQL o Excel" sin usar "no es cierto que". ¿Qué ley usaste?
+
+**Ejercicio del 12/12:** armá a mano la tabla de p ∧ (q ∨ ¬r). La solución está al final, para comprobarla después.
 
 ---
 

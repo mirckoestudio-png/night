@@ -21,7 +21,7 @@ Una **tabla** (Ctrl+T) es una planilla ordenada: una fila por registro y una col
 - **Función:** una fórmula que ya viene hecha: =SUMA(B2:B10), =PROMEDIO(B2:B10), =MAX(...), =MIN(...), =CONTAR(...) (cuenta números) y =CONTARA(...) (cuenta celdas no vacías).
 - **Punto y coma:** con la configuración de Argentina, los argumentos se separan con ; porque la coma es la de los decimales.
 - **Referencia relativa (B2):** al copiar la fórmula una fila más abajo, pasa a B3.
-- **Referencia absoluta ($B$2):** no se mueve nunca. La tecla **F4** pone y saca los $.
+- **Referencia absoluta ($B$2):** no se mueve nunca. La tecla **F4** pone y saca los $ (en muchas notebooks es Fn + F4).
 - **Referencia mixta ($B2 o B$2):** fija solo la columna o solo la fila.
 - **Tabla (Ctrl+T):** le da nombre al rango, agrega filtros, copia las fórmulas sola a las filas nuevas y puede mostrar una fila de totales. En Google Sheets está en Formato → Convertir en tabla.
 - **SI:** =SI(prueba; valor si es verdadero; valor si es falso). Se combina con Y, O y NO, como en lógica.
@@ -45,7 +45,7 @@ Tus sesiones de estudio, con los minutos en la columna C:
 3. Si hubieras escrito =C2/C5 sin $, al copiarla quedaría =C3/C6, y C6 está vacía: aparece el error #¡DIV/0!.
 4. En E2, =SI(C2>=60;"Bien";"Corto") marca las sesiones largas. La de 60 minutos dice "Bien", porque >= incluye al 60.
 
-(La fila de total va acá para el ejemplo. En una tabla de verdad, el total va en la fila de totales de Ctrl+T o en otra hoja, así no se mezcla con los datos.)
+(La fila de total va acá para el ejemplo. En una tabla real, la de Ctrl+T, el total va en su fila de totales o en otra hoja, así no se mezcla con los datos.)
 
 ## Para qué te sirve
 
@@ -57,7 +57,7 @@ Tus sesiones de estudio, con los minutos en la columna C:
 
 1. ¿Qué pasa si escribís B2+B3 en una celda, sin el =?
 2. Copiás la fórmula =B2*$E$1 de la fila 2 a la fila 5. ¿Cómo queda?
-3. ¿Qué devuelve =SI(C2>=60;"Bien";"Corto") si C2 vale 59? ¿Y si vale 60?
+3. ¿Qué devuelve =SI(C2>60;"Bien";"Corto") si C2 vale 60? ¿Y si la fórmula usara >= en vez de >?
 4. Tenés minutos en C2:C20 y el total en C21. Escribí la fórmula de D2 para el porcentaje de cada fila, lista para copiar hacia abajo.
 5. Explicá con tus palabras por qué conviene una fila por registro y no combinar celdas.
 
@@ -67,6 +67,6 @@ Tus sesiones de estudio, con los minutos en la columna C:
 
 1. Excel lo toma como texto y muestra "B2+B3" tal cual. Sin el = no hay fórmula.
 2. =B5*$E$1. B2 es relativa y se corre 3 filas; $E$1 es absoluta y queda igual.
-3. Con 59 devuelve "Corto"; con 60 devuelve "Bien", porque >= significa "mayor o igual".
+3. Con > devuelve "Corto", porque 60 no es mayor que 60. Con >= devolvería "Bien", porque >= significa "mayor o igual".
 4. =C2/$C$21. El total tiene que ir con $ para que no se corra al copiar.
-5. Porque así cada fila es una cosa (una sesión) y cada columna, un dato de esa cosa. Ordenar, filtrar, contar y pasar los datos a una base o a una tabla dinámica funciona solo. Las celdas combinadas y los totales en el medio rompen los filtros y los cálculos.
+5. Porque así cada fila es una cosa (una sesión) y cada columna, un dato de esa cosa. Ordenar, filtrar, contar y pasar los datos a una base o a una tabla dinámica (un resumen automático que se ve en la semana 4) funciona solo. Las celdas combinadas y los totales en el medio rompen los filtros y los cálculos.

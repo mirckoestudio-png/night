@@ -20,13 +20,13 @@ La pregunta más importante de todo el tema: **¿qué representa una fila de est
 - **Atributo:** un dato de la entidad. Se vuelve una columna.
 - **Registro (fila):** un caso concreto: una materia en particular.
 - **Granularidad:** qué representa una fila. "Cada fila es una sesión de estudio" no es lo mismo que "cada fila es un día de estudio".
-- **Clave primaria (PK):** la columna que identifica cada fila. Nunca se repite, nunca está vacía y no debería cambiar. Muchas veces es un número inventado (`id`).
-- **Clave foránea (FK):** una columna que guarda la clave primaria de otra tabla. Así se conectan las tablas.
+- **Clave primaria (PK, de *primary key* en inglés):** la columna (o el grupo de columnas) que identifica cada fila. Nunca se repite, nunca está vacía y no debería cambiar. Muchas veces es un número inventado (`id`).
+- **Clave foránea (FK, de *foreign key*):** una columna que guarda la clave primaria de otra tabla. Así se conectan las tablas.
 - **Integridad referencial:** una clave foránea no puede apuntar a algo que no existe.
 - **Relación 1 a 1:** a cada uno le corresponde uno solo. Persona y pasaporte vigente.
 - **Relación 1 a muchos (1 a N):** uno del lado "1" tiene muchos del otro lado, y cada uno de esos tiene uno solo. Cliente y pedidos. **La clave foránea va del lado "muchos".**
-- **Relación muchos a muchos (N a M):** autores y libros (un libro puede tener varios autores). Se resuelve con una **tabla intermedia** que tiene las dos claves foráneas.
-- **Diagrama entidad-relación (DER):** el dibujo del diseño: cajas para las entidades y líneas para las relaciones. En la notación "pata de gallo", el lado "muchos" termina en tres rayitas.
+- **Relación muchos a muchos (N a M):** autores y libros: un libro puede tener varios autores **y** un autor puede escribir varios libros. Tiene que pasar en los dos sentidos; si pasa en uno solo, es 1 a N. Se resuelve con una **tabla intermedia** que tiene las dos claves foráneas.
+- **Diagrama entidad-relación (DER):** el dibujo del diseño: cajas para las entidades y líneas para las relaciones. En la notación "pata de gallo", el lado "muchos" termina en tres rayitas. En muchos cursos se usa la notación de Chen, con rombos para las relaciones.
 
 ## Un ejemplo
 
@@ -47,14 +47,14 @@ Una app de música guarda artistas, canciones y listas de reproducción.
 ## Para qué te sirve
 
 - La base de práctica de SQL que usás en la semana 3 está hecha así: `materias.carrera_id` es una clave foránea que apunta a `carreras.id`.
-- En Excel, `BUSCARX` (semana 2) hace a mano lo que hace una clave foránea: busca el dato en otra tabla usando un código.
+- En Excel, `BUSCARX` (semana 2) usa la clave foránea a mano: toma el código guardado en una tabla y trae el dato de la otra. En SQL, eso lo hace el `JOIN`.
 - En SQL, el `JOIN` (semana 5) une tablas siguiendo las claves foráneas. Si el diseño está mal, el `JOIN` duplica filas e infla los totales.
 - Saber decir qué representa una fila es lo que más se usa en cualquier análisis, en las tres carreras.
 
 ## Preguntas de práctica
 
 1. ¿Por qué el nombre de una persona es una mala clave primaria? Da dos razones.
-2. Clasificá estas relaciones (1 a 1, 1 a N o N a M): país y capital; cliente y pedidos; autores y libros; equipo de fútbol y jugadores en un torneo.
+2. Clasificá estas relaciones (1 a 1, 1 a N o N a M): país y capital (suponé que cada país tiene una sola); cliente y pedidos; autores y libros; equipo de fútbol y jugadores en un torneo.
 3. En una relación 1 a N entre clientes y pedidos, ¿en qué tabla va la clave foránea? ¿Por qué no en la otra?
 4. Diseñá la tabla intermedia para actores y películas. ¿Qué columnas tiene? ¿Qué representa una fila?
 5. Explicá con tus palabras qué pasa si en `canciones` hay una fila con `artista_id` = 99 y no existe el artista 99.

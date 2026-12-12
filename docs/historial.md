@@ -119,3 +119,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
   - **Google Calendar:** 40 eventos (fechas clave de la UNdeC y la LAyGD con avisos una semana y un día antes, el trámite de la UNdeC hoy a las 10, los 20 días del plan del 12 al 31/12 sin avisos y las semanas 4 a 15 como franjas);
   - se corrigió la nota de "Herramientas del entorno virtual 2027" en Carreras: trata del campus virtual, no de Excel.
   Se probó en 360 y 1280 px, sin errores. Se republicó Night (versión 1797058982-bb82).
+
+- **2026-12-12:** el agente corrector revisó los 6 apuntes: cuentas, consultas y formato bien, y 8 errores, todos corregidos (detalle en `estudios/comun/registro.md`). `repaso.py` ganó el comando `editar` (corrige una tarjeta sin perder su caja) y se arreglaron 2 tarjetas. Se armó `estudios/comun/apuntes-a-buscar.md`, la lista de temas para que la persona busque apuntes de universidades, que Claude usa de referencia para escribir los suyos. Se permitió `thesqlbooklet.com` en el entorno "night": es una referencia de SQL en español (en SQL Server) que sirve para todo el SQL del plan. Se republicó Night (versión 1797059718-9e86).

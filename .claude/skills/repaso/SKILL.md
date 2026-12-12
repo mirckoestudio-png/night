@@ -45,6 +45,7 @@ python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica II" --pregunta "
 - La respuesta, en palabras simples y con un ejemplo si hace falta.
 - Anotá siempre la fuente: el apunte, el link, o "lo explicó Claude en la sesión del AAAA-MM-DD".
 - Entre 5 y 10 tarjetas por tema. Las preguntas de práctica de los apuntes son buenas candidatas.
+- **Corregir una tarjeta** (sin perder su caja ni su historial): `python3 .claude/skills/repaso/repaso.py editar <id> --respuesta "..."` (o `--pregunta`).
 - **Tarjetas por adelantado:** si preparás tarjetas de un tema que la persona todavía no estudió, agregá `--dia AAAA-MM-DD` con el día del plan de ese tema. Así duermen hasta que lo marque como hecho en Temas, y aparecen por primera vez al día siguiente. Las de las semanas 1 a 3 se cargaron así el 2026-12-12.
 
 ## Cómo funcionan las cajas

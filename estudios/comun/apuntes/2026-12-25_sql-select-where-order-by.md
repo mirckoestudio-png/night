@@ -19,11 +19,11 @@ El `WHERE` usa la lógica de la semana 1 (`AND`, `OR`, `NOT`) y los conjuntos: c
 - **SELECT columnas:** qué columnas mostrar. `*` significa "todas".
 - **FROM tabla:** de qué tabla.
 - **WHERE condición:** qué filas. Comparadores: `=`, `<>` (distinto), `<`, `>`, `<=`, `>=`.
-- **Texto entre comillas simples:** `WHERE area = 'Lógica'`. Los números van sin comillas.
+- **Texto entre comillas simples:** `WHERE area = 'Lógica'`. Los números van sin comillas. Con `=`, las mayúsculas importan: `'lógica'` no encuentra `'Lógica'`.
 - **AND, OR, NOT:** combinan condiciones. El `AND` se resuelve **antes** que el `OR`, como la multiplicación antes que la suma. Ante la duda, paréntesis.
 - **ORDER BY columna:** ordena. `ASC` (de menor a mayor) es lo que hace si no decís nada; `DESC` es de mayor a menor. Se puede ordenar por varias columnas: `ORDER BY anio, nombre`.
 - **LIMIT n:** muestra solo las primeras n filas. Tiene sentido después de un `ORDER BY`.
-- **LIKE con comodines:** `%` es "cualquier cantidad de letras" y `_` es "exactamente una". `LIKE 'Intro%'` encuentra lo que empieza con "Intro". En SQLite, `LIKE` no distingue mayúsculas de minúsculas (salvo en letras con tilde).
+- **LIKE con comodines:** `%` es "cualquier cantidad de caracteres, incluso ninguno" (letras, espacios o números) y `_` es "exactamente un carácter". `LIKE 'Intro%'` encuentra lo que empieza con "Intro". En SQLite, `LIKE` no distingue mayúsculas de minúsculas (salvo en letras con tilde).
 - **Punto y coma:** termina la consulta.
 - **Orden de escritura y orden real:** se escribe SELECT → FROM → WHERE → ORDER BY → LIMIT, pero la base lo hace así: **FROM → WHERE → SELECT → ORDER BY → LIMIT**. Primero agarra la tabla, después filtra, después elige columnas, después ordena y al final corta.
 
@@ -58,8 +58,8 @@ Paso a paso, en el orden real: toma `sesiones` (13 filas), se queda con las de L
 
 1. ¿Qué devuelve `SELECT * FROM carreras;`?
 2. ¿Por qué `WHERE anio = 1 AND anio = 2` no devuelve ninguna fila? ¿Qué querías escribir?
-3. ¿Qué diferencia hay entre `WHERE edad > 18 AND ciudad = 'San Luis' OR ciudad = 'Chilecito'` y la misma condición con paréntesis en `(ciudad = 'San Luis' OR ciudad = 'Chilecito')`?
-4. ¿Qué encuentra `LIKE 'Intro%'`? ¿Y `LIKE '%Datos%'`?
+3. ¿Qué encuentra `LIKE 'Intro%'`? ¿Y `LIKE '%Datos%'`?
+4. En una tabla imaginaria de personas (no está en la base de práctica), ¿qué diferencia hay entre `WHERE edad > 18 AND ciudad = 'San Luis' OR ciudad = 'Chilecito'` y la misma condición con paréntesis en `(ciudad = 'San Luis' OR ciudad = 'Chilecito')`?
 5. Escribí la consulta que muestra el nombre y el año de las materias de la carrera 3 (Desarrollo Web) que son de la familia 'Programación', ordenadas por año y después por nombre. Probala con "/sql": tienen que salir 5.
 
 ---
@@ -68,8 +68,8 @@ Paso a paso, en el orden real: toma `sesiones` (13 filas), se queda con las de L
 
 1. Todas las columnas y todas las filas de la tabla `carreras`: las 3 carreras, con su id, sigla, nombre, universidad, modalidad, cuatrimestres y cantidad de materias.
 2. Porque ninguna materia puede ser de 1.er año **y** de 2.º año a la vez: el `AND` pide las dos cosas en la misma fila. Lo que querías es `WHERE anio = 1 OR anio = 2` (o `WHERE anio IN (1, 2)`).
-3. Sin paréntesis, el `AND` va primero: trae a las personas mayores de 18 de San Luis **más** a todas las de Chilecito, tengan la edad que tengan. Con paréntesis trae solo a las personas mayores de 18 que viven en alguna de las dos ciudades.
-4. `'Intro%'` encuentra lo que **empieza** con "Intro" (en la base de práctica: Introducción al Álgebra e Introducción al Análisis y Gestión de Datos). `'%Datos%'` encuentra lo que **contiene** "Datos" en cualquier lugar.
+3. `'Intro%'` encuentra lo que **empieza** con "Intro" (en la base de práctica: Introducción al Álgebra e Introducción al Análisis y Gestión de Datos). `'%Datos%'` encuentra lo que **contiene** "Datos" en cualquier lugar.
+4. Sin paréntesis, el `AND` va primero: trae a las personas mayores de 18 de San Luis **más** a todas las de Chilecito, tengan la edad que tengan. Con paréntesis trae solo a las personas mayores de 18 que viven en alguna de las dos ciudades.
 5. Una forma:
 
    ```sql

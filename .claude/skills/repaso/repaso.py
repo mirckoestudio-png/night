@@ -18,6 +18,7 @@ Uso (desde la raíz del repositorio):
   python3 .claude/skills/repaso/repaso.py ver <id>
   python3 .claude/skills/repaso/repaso.py responder <id> bien|duda|mal
   python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica I" --pregunta "..." --respuesta "..." --fuente "..." [--dia 2026-12-12]
+  python3 .claude/skills/repaso/repaso.py editar <id> [--pregunta "..."] [--respuesta "..."]
   python3 .claude/skills/repaso/repaso.py resumen [--corto]
 Todas aceptan --fecha AAAA-MM-DD para probar con otro día.
 """
@@ -160,6 +161,20 @@ def cmd_agregar(args):
     print(f'Tarjeta [{id_}] agregada. La primera vez aparece el {primera.isoformat()}' + (f', si ya marcaste el tema del {args.dia}.' if args.dia else '.'))
 
 
+def cmd_editar(args):
+    # Para corregir una tarjeta sin perder su caja ni su historial.
+    datos = cargar()
+    t = buscar(datos, args.id)
+    if not (args.pregunta or args.respuesta):
+        sys.exit('Decime qué cambiar: --pregunta, --respuesta o las dos.')
+    if args.pregunta:
+        t['pregunta'] = args.pregunta.strip()
+    if args.respuesta:
+        t['respuesta'] = args.respuesta.strip()
+    guardar(datos)
+    print(f'Tarjeta [{t["id"]}] corregida. Sigue en la caja {t["caja"]}.')
+
+
 def cmd_resumen(args):
     datos = cargar()
     dia = hoy(args)
@@ -194,6 +209,8 @@ def main():
     s.add_argument('--respuesta', required=True); s.add_argument('--fuente', default='')
     s.add_argument('--dia', help='día del plan (AAAA-MM-DD): la tarjeta duerme hasta que marques ese tema')
     s.set_defaults(f=cmd_agregar)
+    s = sub.add_parser('editar'); s.add_argument('id')
+    s.add_argument('--pregunta'); s.add_argument('--respuesta'); s.set_defaults(f=cmd_editar)
     s = sub.add_parser('resumen'); s.add_argument('--corto', action='store_true'); s.set_defaults(f=cmd_resumen)
     # --fecha se puede poner antes o después del comando
     argv = sys.argv[1:]
