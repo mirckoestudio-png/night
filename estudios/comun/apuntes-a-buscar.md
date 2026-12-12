@@ -24,6 +24,11 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 - La **base de datos de ejemplo 04, de ventas**, para practicar las tablas dinámicas de la semana 4 y, con los mismos datos, el `GROUP BY`. Es un archivo de texto de 239 ventas inventadas del año 2012, con 10 columnas: fecha, cliente, país, ciudad, producto, precio, cantidad, importe y forma de pago. Se baja de la biblioteca y se abre en Excel; **no se sube al repositorio**, porque el sitio la ofrece solo para uso educativo. Trae errores a propósito para aprender a limpiar datos: en 46 filas el importe no da precio por cantidad (el precio está redondeado), y "Córdova" está mal escrito.
 - Lo que no sirve: los libros en PDF. Muchos son libros comerciales (por ejemplo, el de tablas dinámicas y el de los 100 ejercicios) que el sitio comparte sin que quede claro el permiso de sus autores, y varios son de Excel 2007 o 2010, sin BUSCARX. Los apuntes de Night no se basan en ellos.
 
+**Fuente abierta para estadística y probabilidad (semanas 5 a 7):** la [Guía de Estudio de Probabilidad y Estadística 2026](http://hdl.handle.net/11086/560226) de la Facultad de Ciencias Exactas, Físicas y Naturales de la UNC, en el Repositorio Digital de la UNC (licencia Creative Commons: se puede usar citándola, sin fines comerciales). La encontró la persona el 2026-12-12. Tiene 164 páginas y está pensada para ingeniería. Lo que sirve:
+- La **unidad 1, estadística descriptiva** (población y muestra, tipos de datos, tablas de frecuencias, gráficos y medidas), para las semanas 5 y 6.
+- La **unidad 2, probabilidad y variables aleatorias**, para la semana 7.
+- Ojo: es una guía de **preguntas y ejercicios**, casi sin teoría ni respuestas. La teoría la pone el apunte de Night, y los ejercicios de la guía sirven para practicar después. Las unidades 3 a 6 (modelos, estimación, pruebas de hipótesis y regresión) son de las materias de estadística de 1.º y 2.º año.
+
 Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
 
 | Semana | Tema | Qué buscar | Para qué |
@@ -42,6 +47,11 @@ Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza 
 ## 2. El ingreso de la LAyGD (semanas 5 a 9): es eliminatorio
 
 Es el temario del libro "Matemática para ingresantes" (UNSL, 2026). Si encontrás apuntes que usen **Excel o GeoGebra** para estos temas, mejor: el curso trabaja así.
+
+**Fuente vista (de apoyo, no reemplaza al cuadernillo):** en el Repositorio Digital de la UNC hay informes de prácticas del Profesorado en Matemática (FAMAF) con las clases que dieron en escuelas secundarias, con actividades y problemas. Sirven para sacar ejemplos, no como apunte principal:
+- función lineal: [Un abordaje de la función lineal a partir de la variación constante](http://hdl.handle.net/11086/29847) (2022);
+- leer funciones: [Nociones que describen el comportamiento de funciones](http://hdl.handle.net/11086/554572) (2024);
+- del enunciado a la ecuación: [Experiencia de enseñanza en ecuaciones de primer grado y lenguaje coloquial y simbólico](http://hdl.handle.net/11086/550182) (2023) e [Introducción al álgebra mediante ecuaciones](http://hdl.handle.net/11086/550164) (2023).
 
 ### Unidad 1: modelos funcionales
 
@@ -85,7 +95,7 @@ Hasta que la UNdeC confirme, buscá esto **después** de lo de arriba. La parte 
 
 Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace falta antes de marzo.
 
-- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte.
+- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte. Fuente abierta para más adelante: [Álgebra lineal: teoría, práctica (2023)](http://hdl.handle.net/11086/548508), de la UNC, con ejercicios (va más allá del 1.er cuatrimestre).
 - [ ] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva).
 - [ ] **Ciencia, Tecnología y Sociedad:** qué es la ciencia y el método científico, y el uso ético de los datos (privacidad).
 

@@ -135,3 +135,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se revisaron las carpetas Python y PostgreSQL de la biblioteca de programación. Se anotaron para más adelante "Python para todos" (es.py4e.com), el tutorial oficial de Python en español y un libro abierto de PostgreSQL. Nada entra antes del ingreso.
 
 - **2026-12-12:** la semana 7 suma "SQL: crear tablas y modificar datos" (`CREATE TABLE`, `INSERT`, `UPDATE` y `DELETE`), el hueco que apareció al comparar el plan con los cursos de SQL. Se cambió en `app/plan.js`, `docs/plan-2027.md`, `apuntes-a-buscar.md` y el evento de la semana 7 del calendario.
+
+- **2026-12-12:** se revisó el Repositorio Digital de la UNC (se permitió `rdu.unc.edu.ar` en el entorno "night"). Se anotó en `apuntes-a-buscar.md` la Guía de Probabilidad y Estadística 2026 de la FCEFyN para las semanas 5 a 7 (sus unidades 1 y 2), 4 informes de prácticas docentes sobre funciones y ecuaciones como apoyo, y un libro abierto de álgebra lineal para más adelante. La DLMF del NIST se descartó: es de nivel de posgrado.
