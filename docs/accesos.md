@@ -28,3 +28,11 @@ Si una sesión nueva no puede entrar a alguno, revisá que esté en el entorno "
 - La página de planes de la UNSL (`planesestudio.unsl.edu.ar`): solo anda por http, sin conexión segura.
 - Los campus virtuales con usuario y contraseña (como `evirtual.unsl.edu.ar` y sus foros): la persona tiene que descargar el material o copiar el texto.
 - Los videos: solo se conoce su título.
+
+## Copia de los datos de Night en Drive (cuando la persona la pida)
+
+1. `db_whoami` con el slug de Night da el id de la persona (no lo anotes en el repositorio).
+2. `db_list` con `as_file` sobre `data/users/<id>/night/<tabla>`, para cada tabla de `app/datos.js` (capturas, estudio, prioridades, cierres, carreras, temas, repasos).
+3. Un solo `.json` en la raíz de su Drive, `night-copia-AAAA-MM-DD.json`. **Nunca al repositorio:** es público y los cierres son personales.
+
+La primera copia es del 2026-12-12 (solo tenía 2 marcas en Carreras).

@@ -153,3 +153,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se cargó la semana 4 (días del 1 al 7/1, apuntes de tablas dinámicas con la base de ventas de El Tío Tech y de GeoGebra, 21 tarjetas y 7 eventos en el calendario). Se arreglaron los puntos 1 a 6, 9, 11, 15 y 19 de la revisión: fichas al día, README nuevo, la línea de tiempo muestra los días de cada semana, Carreras → Documentos lleva a Cerebro, un solo índice de apuntes, los pendientes de la persona solo en Night, los apuntes sin "Estado", y `CLAUDE.md` pasó de 14.500 a 5.500 letras (lo de los sitios que se pueden leer fue a `docs/accesos.md`).
 
 - **2026-12-12:** se instaló Ponytail 5.3.3 para este proyecto (se carga en la sesión siguiente, apagado por defecto). En `docs/skills-y-plugins.md` quedó qué mide cada comando (`/ponytail-gain`, `/ponytail-audit`, `/ponytail-debt`) y dónde guarda el registro de costos. Se republicó Night.
+
+- **2026-12-12:** primera copia de los datos de Night en el Drive de la persona (`night-copia-2026-12-12.json`); cómo repetirla, en `docs/accesos.md`. La documentación de la UNdeC quedó para el lunes 14/12, con aviso en el calendario.
