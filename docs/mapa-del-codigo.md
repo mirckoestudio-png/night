@@ -85,13 +85,13 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 ## app/portada.js (68 líneas)
 
 
-## app/practica.js (448 líneas)
+## app/practica.js (452 líneas)
 
 - **1. Elegir qué practicar** (desde L9): L11 MODOS, L12 mostrarModo, L22 modoDelTema, L24 boton, L26 botonSeguro, L34 anotarRepaso
-- **2. Simulacro** (desde L36): L44 simPorId, L46 contestada, L48 aNumero, L52 acerto, L59 enTexto, L66 correcta, L69 dibujarFuncion, L83 tablaDatos, L86 cuerpoPregunta, L88 renderSimulacro, L100 vistaLista, L118 vistaExamen, L176 CAUSAS, L177 vistaResultado
-- **3. SQL** (desde L232): L236 cargarSQLite, L243 baseNueva, L250 TOPE, L251 correr, L265 limpiarSQL, L267 ERRORES_SQL, L282 errorSQL, L290 COLUMNAS_MINIMAS, L291 coincide, L301 ejercicioSQL, L302 sqlHechos, L304 abrirSQL, L311 verTablas, L315 listarEjercicios, L324 elegirEjercicio, L332 correrSQL, L359 tablaResultado, L363 dudaSQL
-- **4. Foto de un ejercicio** (desde L374): L378 achicar, L388 elegirFoto, L400 renderFoto, L409 pedirFoto
-- **5. Conectar los botones** (desde L432): L434 prepararPractica
+- **2. Simulacro** (desde L36): L44 simPorId, L46 contestada, L48 aNumero, L52 acerto, L59 enTexto, L66 correcta, L69 dibujarFuncion, L83 tablaDatos, L86 cuerpoPregunta, L88 renderSimulacro, L100 vistaLista, L118 vistaExamen, L180 CAUSAS, L181 vistaResultado
+- **3. SQL** (desde L236): L240 cargarSQLite, L247 baseNueva, L254 TOPE, L255 correr, L269 limpiarSQL, L271 ERRORES_SQL, L286 errorSQL, L294 COLUMNAS_MINIMAS, L295 coincide, L305 ejercicioSQL, L306 sqlHechos, L308 abrirSQL, L315 verTablas, L319 listarEjercicios, L328 elegirEjercicio, L336 correrSQL, L363 tablaResultado, L367 dudaSQL
+- **4. Foto de un ejercicio** (desde L378): L382 achicar, L392 elegirFoto, L404 renderFoto, L413 pedirFoto
+- **5. Conectar los botones** (desde L436): L438 prepararPractica
 
 ## app/simulacros.js (172 líneas)
 

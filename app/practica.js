@@ -157,6 +157,10 @@ function vistaExamen(s, curso) {
     });
     b.disabled = false;
     if (!ref) return; // no se pudo guardar: el examen sigue en este dispositivo
+    // El tiempo cuenta como estudio, salvo que ya lo esté midiendo el cronómetro. Tope: 30 minutos más que el examen, por si quedó abierto.
+    const usados = Math.min(s.minutos + 30, Math.max(1, Math.round((Date.now() - curso.inicio) / 60000)));
+    if (E.estado.crono && E.estado.crono.inicio) avisar('El cronómetro sigue andando: guardá ahí el tiempo del simulacro.');
+    else if (await agregarFila('estudio', { fecha: hoy(), tema: 'Ingreso', minutos: usados, concentracion: null, nota: s.nombre + ': ' + puntos + ' de ' + s.preguntas.length, creado: Date.now() })) avisar('Se sumaron ' + minutosTexto(usados) + ' a tu estudio de hoy.');
     Sim.anotar(null); Sim.viendo = ref.id; renderSimulacro(); scrollTo(0, 0);
   };
   return [
