@@ -46,6 +46,9 @@
         ].filter(Boolean).join(' · '),
         ahora: !cierre && new Date().getHours() >= 19 ? 'Falta el cierre del día' : '',
         progreso: p, cuenta: Math.round(p * 100) + ' % del día',
+        // Para la agenda del día de 2027. Estudiado = el tema de hoy marcado, o los 90 minutos completos.
+        estudiado: temaHecho(h) || suma(filasDe('estudio', h), 'minutos') >= 90,
+        cierre, prioridades: prios.length - hechas,
       };
     }
     /** Manda un aviso cuando algo cambia, y uno cada 15 s aunque no cambie. */

@@ -81,5 +81,5 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 APUNTES, L58 PLAN_DIAS, L324 semanaDe, L330 promptEstudio
 
-## app/portada.js (65 líneas)
+## app/portada.js (68 líneas)
 
