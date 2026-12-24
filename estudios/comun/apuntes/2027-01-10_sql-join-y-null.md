@@ -3,7 +3,7 @@
 - **Carreras:** las tres. LAyGD: Laboratorio de Datos (2.º año). UNdeC: Bases de Datos I (1.er año de las dos tecnicaturas).
 - **Fuente:** elaboración propia para Night. Todas las consultas se probaron en la base de práctica de `estudios/sql/` el 2026-12-24. Para leer más, en español: [The SQL Booklet, referencia práctica](https://thesqlbooklet.com/es/referencia-practica/) (la pasó la persona el 2026-12-12; usa SQL Server y no se volvió a consultar para este apunte).
 - **Fecha:** 2026-12-24
-- **Días del plan:** semana 5 (10 y 12 de enero de 2027). Ejercicios: niveles 4 y 5 de [`ejercicios.md`](../../sql/ejercicios.md) (del 16 al 20). Antes: [modelado de datos](2026-12-18_modelado-de-datos.md) y [SQL II](2027-01-01_sql-group-by-having.md).
+- **Días del plan:** 19 y 20/1. Ejercicios: niveles 4 y 5 de [`ejercicios.md`](../../sql/ejercicios.md) (del 16 al 20). Antes: [modelado de datos](2026-12-18_modelado-de-datos.md) y [SQL II](2027-01-01_sql-group-by-having.md).
 
 ## En palabras simples
 

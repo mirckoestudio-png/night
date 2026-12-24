@@ -3,7 +3,7 @@
 - **Carreras:** las tres. LAyGD: el ingreso usa Excel en todo el cuadernillo, y la estadística descriptiva de Introducción al AyGD se hace con resúmenes como estos. UNdeC: Ciencia de Datos (análisis de datos).
 - **Fuente:** elaboración propia para Night (2026-12-12). Datos de práctica: la "Base de datos 04, Ventas" de la [biblioteca de El Tío Tech](https://eltiotech.com/biblioteca/) (consultada el 2026-12-12). Se baja de ahí y **no se sube al repositorio**, porque el sitio la ofrece solo para uso educativo. Los números de este apunte salen de esa base.
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 4 (4 y 6 de enero de 2027). Antes conviene repasar [Excel básico](2026-12-14_excel-formulas-y-tablas.md) y [SUMAR.SI.CONJUNTO](2026-12-21_excel-buscarx-y-sumar-si-conjunto.md). Va de la mano con [SQL II](2027-01-01_sql-group-by-having.md).
+- **Días del plan:** 15 y 16/1. Antes conviene repasar [Excel básico](2026-12-14_excel-formulas-y-tablas.md) y [SUMAR.SI.CONJUNTO](2026-12-21_excel-buscarx-y-sumar-si-conjunto.md). Va de la mano con [SQL II](2027-01-01_sql-group-by-having.md).
 
 ## En palabras simples
 

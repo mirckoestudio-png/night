@@ -30,24 +30,24 @@
 
     function resumen() {
       if (confirmadas.size < TABLAS.length) return null;
-      const h = hoy(), diaPlan = PLAN_DIAS[h], sem = semanaDe(h), antes = h < PLAN_SEMANAS[0].desde;
-      const atrasados = antes ? 0 : temasPendientes(h).filter(f => f < h).length;
+      const h = hoy(), deHoy = temasDe(h), hechos = deHoy.filter(temaHecho).length, sem = semanaDe(h), antes = h < PLAN_SEMANAS[0].desde;
+      const atrasados = antes ? 0 : temasPendientes(h).filter(id => PLAN_TEMAS[id].fecha < h).length;
       const prios = filasDe('prioridades', h), hechas = prios.filter(p => p.hecha).length;
       const tarjetas = estadoTarjetas().filter(t => !t.dormida && t.proxima <= h).length;
       const cierre = E.cierres.some(c => c.fecha === h), p = progresoDelDia();
       return {
         fecha: h,
-        titulo: diaPlan ? diaPlan.tema : sem ? sem.foco : antes ? 'Tu plan empieza el ' + fechaLarga(PLAN_SEMANAS[0].desde) : 'Terminaste el plan de preparación',
+        titulo: deHoy.length ? deHoy.map(id => PLAN_TEMAS[id].tema).join(' · ') : sem ? sem.foco : antes ? 'Tu plan empieza el ' + fechaLarga(PLAN_SEMANAS[0].desde) : 'Terminaste el plan de preparación',
         detalle: [
-          diaPlan && temaHecho(h) && 'Tema de hoy hecho',
+          deHoy.length > 0 && (deHoy.length > 1 ? hechos + ' de ' + deHoy.length + ' temas hechos' : hechos && 'Tema de hoy hecho'),
           atrasados && (atrasados === 1 ? '1 tema atrasado' : atrasados + ' temas atrasados'),
           prios.length && hechas + ' de ' + prios.length + ' prioridades',
           tarjetas && (tarjetas === 1 ? '1 tarjeta' : tarjetas + ' tarjetas') + ' para repasar',
         ].filter(Boolean).join(' · '),
         ahora: !cierre && new Date().getHours() >= 19 ? 'Falta el cierre del día' : '',
         progreso: p, cuenta: Math.round(p * 100) + ' % del día',
-        // Para la agenda del día de 2027. Estudiado = el tema de hoy marcado, o los 90 minutos completos.
-        estudiado: temaHecho(h) || suma(filasDe('estudio', h), 'minutos') >= 90,
+        // Para la agenda del día de 2027. Estudiado = todos los temas de hoy marcados, o los 180 minutos completos.
+        estudiado: (deHoy.length > 0 && hechos === deHoy.length) || suma(filasDe('estudio', h), 'minutos') >= 180,
         cierre, prioridades: prios.length - hechas,
       };
     }

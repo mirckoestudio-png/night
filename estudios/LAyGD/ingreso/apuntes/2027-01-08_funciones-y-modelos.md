@@ -3,7 +3,7 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.1). Es la base de todo el curso de ingreso y de Cálculo I.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.1, consultado el 2026-12-12. Apoyo: el capítulo 2 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP). Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 5 (del 8 al 14 de enero de 2027). Es el primer tema del ingreso; el siguiente es [modelos lineales](2027-01-09_modelos-lineales.md).
+- **Días del plan:** 12/1. Es el primer tema del ingreso; el siguiente es [modelos lineales](2027-01-09_modelos-lineales.md).
 
 ## En palabras simples
 
@@ -63,7 +63,7 @@ El ingreso pregunta siempre en las dos direcciones: "¿cuánto sale si…?" (das
 ## Para qué te sirve
 
 - **Para todo el ingreso:** los modelos lineales, exponenciales y cuadráticos de las próximas semanas son tipos de función. Si esto está claro, lo que viene es aprender sus formas.
-- **Para bases de datos:** la idea de "a cada entrada, una sola salida" es la misma que la **dependencia funcional** de la normalización (semana 6). En una tabla de estudiantes, a cada número de estudiante le corresponde un solo nombre.
+- **Para bases de datos:** la idea de "a cada entrada, una sola salida" es la misma que la **dependencia funcional** de la normalización. En una tabla de estudiantes, a cada número de estudiante le corresponde un solo nombre.
 - **Para estadística:** cuando quieras predecir una variable a partir de otra, vas a hablar de variable explicativa y variable respuesta. Es la misma idea de entrada y salida.
 
 ## Cómo lo toman en el ingreso

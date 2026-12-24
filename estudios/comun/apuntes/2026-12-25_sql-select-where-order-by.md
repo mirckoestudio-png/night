@@ -1,9 +1,9 @@
 # SQL I: SELECT, FROM, WHERE, ORDER BY, LIMIT y LIKE
 
 - **Carreras:** las tres. LAyGD: Laboratorio de Datos (2.º año). UNdeC: Bases de Datos I (1.er año de las dos tecnicaturas).
-- **Fuente:** elaboración propia para Night, a partir del plan (semana 3) y de la base de práctica de `estudios/sql/` (las consultas de este apunte se probaron ahí el 2026-12-12). Para leer más: [la documentación de SELECT de SQLite](https://www.sqlite.org/lang_select.html) (en inglés) y [SQLBolt](https://sqlbolt.com/), ejercicios interactivos (en inglés).
+- **Fuente:** elaboración propia para Night, a partir del plan y de la base de práctica de `estudios/sql/` (las consultas de este apunte se probaron ahí el 2026-12-12). Para leer más: [la documentación de SELECT de SQLite](https://www.sqlite.org/lang_select.html) (en inglés) y [SQLBolt](https://sqlbolt.com/), ejercicios interactivos (en inglés).
 - **Fecha:** 2026-12-12
-- **Días del plan:** del 25 al 30 de diciembre. Ejercicios: niveles 1 y 2 de [`ejercicios.md`](../../sql/ejercicios.md)
+- **Días del plan:** 9, 11, 12, 13 y 14/1. Ejercicios: niveles 1 y 2 de [`ejercicios.md`](../../sql/ejercicios.md)
 
 ## En palabras simples
 
@@ -11,7 +11,7 @@
 
 Una consulta se arma como una frase: "mostrame **estas columnas** (`SELECT`) **de esta tabla** (`FROM`) **solo las filas que cumplen esto** (`WHERE`), **en este orden** (`ORDER BY`), **y solo las primeras tantas** (`LIMIT`)".
 
-El `WHERE` usa la lógica de la semana 1 (`AND`, `OR`, `NOT`) y los conjuntos: cada condición elige un subconjunto de filas.
+El `WHERE` usa la lógica proposicional (`AND`, `OR`, `NOT`) y los conjuntos: cada condición elige un subconjunto de filas.
 
 ## Conceptos clave
 
@@ -51,7 +51,7 @@ Paso a paso, en el orden real: toma `sesiones` (13 filas), se queda con las de L
 
 - Es lo primero que se aprende en Laboratorio de Datos (LAyGD) y en Bases de Datos I (UNdeC), y lo que más se usa en cualquier trabajo con datos.
 - Filtrar y ordenar en Excel es lo mismo: el `WHERE` es el filtro y el `ORDER BY` es "ordenar".
-- En enero vienen `GROUP BY` (semana 4) y `JOIN` (semana 5), que se apoyan en todo esto.
+- Después vienen `GROUP BY` y `JOIN`, que se apoyan en todo esto.
 
 ## Preguntas de práctica
 

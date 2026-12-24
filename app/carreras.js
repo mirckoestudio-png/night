@@ -48,9 +48,9 @@ const CARRERAS = {
       { id: 'laygd-libros', texto: 'Bajar los dos libros del curso de ingreso' },
       { id: 'laygd-geogebra', texto: 'Instalar GeoGebra o probarlo en el navegador' },
       { id: 'laygd-camara', texto: 'Conseguir una webcam o preparar el celular como cámara para los exámenes' },
-      { id: 'laygd-practica', texto: 'Hacer la práctica con el estilo del ingreso (semanas 5 a 8 del plan)' },
+      { id: 'laygd-practica', texto: 'Hacer la práctica con el estilo del ingreso (semana 6 del plan)' },
       { id: 'laygd-documentacion', texto: 'Mandar la documentación a San Luis (del 6 al 30 de abril)' },
-      { id: 'laygd-modelo-examen', texto: 'En el simulacro (semana 9), resolver un modelo de examen de un ingreso anterior sin mirar la resolución (Documentos → Ingreso: exámenes de años anteriores)' },
+      { id: 'laygd-modelo-examen', texto: 'En el simulacro 3 (8 de febrero), resolver un modelo de examen de un ingreso anterior sin mirar la resolución (Documentos → Ingreso: exámenes de años anteriores)' },
     ],
     ingreso: {
       etiqueta: 'Curso de ingreso, a distancia',

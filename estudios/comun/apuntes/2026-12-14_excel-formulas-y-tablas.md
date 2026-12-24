@@ -1,9 +1,9 @@
 # Excel básico: fórmulas, referencias, tablas, SI y formato condicional
 
 - **Carreras:** las tres. LAyGD: Excel se usa en el ingreso y en las materias de estadística. Sirve igual en Google Sheets.
-- **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más, la ayuda oficial de Microsoft (consultada el 2026-12-12): [Información general sobre fórmulas en Excel](https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel).
+- **Fuente:** elaboración propia para Night, a partir del plan. Para leer más, la ayuda oficial de Microsoft (consultada el 2026-12-12): [Información general sobre fórmulas en Excel](https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel).
 - **Fecha:** 2026-12-12
-- **Días del plan:** 14 (Excel I) y 17 de diciembre (Excel II)
+- **Días del plan:** 29/12 y 1/1.
 
 ## En palabras simples
 
@@ -48,9 +48,9 @@ Tus sesiones de estudio, con los minutos en la columna C:
 
 ## Para qué te sirve
 
-- Una tabla de Excel bien hecha **es** una tabla de base de datos: fila = registro, columna = atributo. Es el puente con el modelado de la semana 2.
+- Una tabla de Excel bien hecha **es** una tabla de base de datos: fila = registro, columna = atributo. Es el puente con el modelado de datos.
 - Filtrar en Excel es lo mismo que el `WHERE` de SQL, y ordenar es el `ORDER BY`.
-- El SI con Y y O es la lógica de la semana 1 aplicada.
+- El SI con Y y O es la lógica proposicional aplicada.
 
 ## Preguntas de práctica
 
@@ -68,4 +68,4 @@ Tus sesiones de estudio, con los minutos en la columna C:
 2. =B5*$E$1. B2 es relativa y se corre 3 filas; $E$1 es absoluta y queda igual.
 3. Con > devuelve "Corto", porque 60 no es mayor que 60. Con >= devolvería "Bien", porque >= significa "mayor o igual".
 4. =C2/$C$21. El total tiene que ir con $ para que no se corra al copiar.
-5. Porque así cada fila es una cosa (una sesión) y cada columna, un dato de esa cosa. Ordenar, filtrar, contar y pasar los datos a una base o a una tabla dinámica (un resumen automático que se ve en la semana 4) funciona solo. Las celdas combinadas y los totales en el medio rompen los filtros y los cálculos.
+5. Porque así cada fila es una cosa (una sesión) y cada columna, un dato de esa cosa. Ordenar, filtrar, contar y pasar los datos a una base o a una tabla dinámica (un resumen automático que se ve más adelante) funciona solo. Las celdas combinadas y los totales en el medio rompen los filtros y los cálculos.

@@ -1,9 +1,9 @@
 # Excel: BUSCARX, SUMAR.SI.CONJUNTO y CONTAR.SI.CONJUNTO
 
 - **Carreras:** las tres. LAyGD: Excel se usa en el ingreso y en las materias de estadística. Son el puente entre Excel y las bases de datos.
-- **Fuente:** elaboración propia para Night, a partir del plan (semana 2). Ayuda oficial de Microsoft (consultada el 2026-12-12): [Función BUSCARX](https://support.microsoft.com/es-es/Excel/functions/xlookup-function) y [Sumar valores con varias condiciones](https://support.microsoft.com/es-es/excel/sum-values-based-on-multiple-conditions).
+- **Fuente:** elaboración propia para Night, a partir del plan. Ayuda oficial de Microsoft (consultada el 2026-12-12): [Función BUSCARX](https://support.microsoft.com/es-es/Excel/functions/xlookup-function) y [Sumar valores con varias condiciones](https://support.microsoft.com/es-es/excel/sum-values-based-on-multiple-conditions).
 - **Fecha:** 2026-12-12
-- **Días del plan:** 21 (Excel III) y 23 de diciembre (Excel IV)
+- **Días del plan:** 5 y 7/1.
 
 ## En palabras simples
 
@@ -47,8 +47,8 @@ Hoja **Sesiones**:
 
 ## Para qué te sirve
 
-- **BUSCARX es un JOIN hecho a mano.** En SQL (semana 5), el `JOIN` une dos tablas usando una clave, igual que acá. En la base de práctica vas a unir `materias` con `carreras`.
-- **SUMAR.SI.CONJUNTO es un WHERE más un SUM.** Con la hoja Sesiones de este ejemplo, "sumá los minutos de ALG" en SQL sería `SELECT SUM(minutos) FROM sesiones WHERE codigo = 'ALG';`. (En la base de práctica no hay códigos: ahí probá `WHERE area = 'Lógica'`, que da 215.) Si querés el total de cada materia, en SQL es un `GROUP BY` (semana 4).
+- **BUSCARX es un JOIN hecho a mano.** En SQL, el `JOIN` une dos tablas usando una clave, igual que acá. En la base de práctica vas a unir `materias` con `carreras`.
+- **SUMAR.SI.CONJUNTO es un WHERE más un SUM.** Con la hoja Sesiones de este ejemplo, "sumá los minutos de ALG" en SQL sería `SELECT SUM(minutos) FROM sesiones WHERE codigo = 'ALG';`. (En la base de práctica no hay códigos: ahí probá `WHERE area = 'Lógica'`, que da 215.) Si querés el total de cada materia, en SQL es un `GROUP BY`.
 - Las dos funciones aparecen en cualquier trabajo con datos en Excel y en las planillas de estadística de la LAyGD.
 
 ## Preguntas de práctica

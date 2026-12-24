@@ -1,9 +1,9 @@
 # Modelado de datos: entidades, claves y relaciones
 
 - **Carreras:** las tres. Es la base de Bases de Datos I (las dos tecnicaturas de la UNdeC) y de Laboratorio de Datos (LAyGD).
-- **Fuente:** elaboración propia para Night, a partir del plan (semana 2) y de `docs/plan-2027.md`. Para leer más, material público de universidades (consultado el 2026-12-12): [Teórico de Entidad-Relación, Universidad Nacional de Río Cuarto](https://www.evelia.unrc.edu.ar/evelia/archivos/idAula5086375488/materiales/teoricos/Teorico_2_Entidad-Relacion_.pdf) y [Introducción al diseño de bases de datos, UOC (acceso abierto)](https://openaccess.uoc.edu/bitstream/10609/200/6/Bases%20de%20datos_M%c3%b3dulo4_Introducci%c3%b3n%20al%20dise%c3%b1o%20de%20bases%20de%20datos.pdf).
+- **Fuente:** elaboración propia para Night, a partir del plan y de `docs/plan-2027.md`. Para leer más, material público de universidades (consultado el 2026-12-12): [Teórico de Entidad-Relación, Universidad Nacional de Río Cuarto](https://www.evelia.unrc.edu.ar/evelia/archivos/idAula5086375488/materiales/teoricos/Teorico_2_Entidad-Relacion_.pdf) y [Introducción al diseño de bases de datos, UOC (acceso abierto)](https://openaccess.uoc.edu/bitstream/10609/200/6/Bases%20de%20datos_M%c3%b3dulo4_Introducci%c3%b3n%20al%20dise%c3%b1o%20de%20bases%20de%20datos.pdf).
 - **Fecha:** 2026-12-12
-- **Días del plan:** 18 (Modelado I), 19 (Modelado II), 20 (repaso), 22 (Modelado III) y 24 de diciembre (tu primer diseño)
+- **Días del plan:** 4, 5, 7 y 8/1.
 
 ## En palabras simples
 
@@ -45,9 +45,9 @@ Una app de música guarda artistas, canciones y listas de reproducción.
 
 ## Para qué te sirve
 
-- La base de práctica de SQL que usás en la semana 3 está hecha así: `materias.carrera_id` es una clave foránea que apunta a `carreras.id`.
-- En Excel, `BUSCARX` (semana 2) usa la clave foránea a mano: toma el código guardado en una tabla y trae el dato de la otra. En SQL, eso lo hace el `JOIN`.
-- En SQL, el `JOIN` (semana 5) une tablas siguiendo las claves foráneas. Si el diseño está mal, el `JOIN` duplica filas e infla los totales.
+- La base de práctica de SQL está hecha así: `materias.carrera_id` es una clave foránea que apunta a `carreras.id`.
+- En Excel, `BUSCARX` usa la clave foránea a mano: toma el código guardado en una tabla y trae el dato de la otra. En SQL, eso lo hace el `JOIN`.
+- En SQL, el `JOIN` une tablas siguiendo las claves foráneas. Si el diseño está mal, el `JOIN` duplica filas e infla los totales.
 - Saber decir qué representa una fila es lo que más se usa en cualquier análisis, en las tres carreras.
 
 ## Preguntas de práctica

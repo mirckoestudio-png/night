@@ -3,7 +3,7 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.5, y un problema resuelto de la Unidad 2). Es donde se juntan los tres modelos de la unidad.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.5.1 y el problema de utilidad máxima de la sección 2.5, consultado el 2026-12-12. Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 7 (del 22 al 28 de enero de 2027). Antes: los modelos [lineales](2027-01-09_modelos-lineales.md), [exponenciales](2027-01-15_modelos-exponenciales.md) y [cuadráticos](2027-01-17_modelos-cuadraticos.md).
+- **Días del plan:** 21/1. Antes: los modelos [lineales](2027-01-09_modelos-lineales.md), [exponenciales](2027-01-15_modelos-exponenciales.md) y [cuadráticos](2027-01-17_modelos-cuadraticos.md).
 
 ## En palabras simples
 
@@ -21,7 +21,7 @@ La pregunta típica del ingreso es: **¿cuánto conviene producir para ganar lo 
 - **Demanda:** función que baja. Si es lineal, tiene pendiente **negativa**.
 - **Oferta:** función que sube. Si es lineal, tiene pendiente **positiva**.
 - **Punto de equilibrio:** donde la oferta y la demanda se cruzan, o sea, el precio en el que se quiere vender exactamente lo que se quiere comprar. Se encuentra igualando las dos fórmulas o con `Interseca` en GeoGebra. Este nombre no aparece en el cuadernillo 2027, pero es la idea de base del tema, y la técnica (buscar dónde se cruzan dos funciones) sí la usa.
-- **Costo total:** *C(q) = costo por unidad · q + costo fijo*. Es lineal, como en la semana 5.
+- **Costo total:** *C(q) = costo por unidad · q + costo fijo*. Es lineal, como en los modelos lineales.
 - **Ingreso por ventas:** ***I = p · q***, precio por cantidad. Si la demanda es lineal, al reemplazar *p* aparece un *q²*: **el ingreso es una parábola**.
 - **Utilidad (ganancia):** ***U = I − C***, ingreso menos costo. También es una parábola que abre hacia abajo. Su vértice da **la cantidad que conviene producir** y la utilidad máxima.
 - **Restricción de presupuesto:** si hay un tope de plata para producir, se plantea *C(q) ≤ presupuesto*. Es una **inecuación** (Unidad 2). Que **se pueda** producir más no quiere decir que **convenga**: lo que conviene lo dice el vértice de la utilidad.

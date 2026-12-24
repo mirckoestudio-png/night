@@ -13,14 +13,14 @@ const lineas = [`Agenda de Night para hoy, ${hoy} (hora de Argentina):`];
 
 try {
   const codigo = fs.readFileSync(path.join(raiz, 'app', 'plan.js'), 'utf8');
-  const { PLAN_SEMANAS, PLAN_DIAS } = vm.runInNewContext(codigo + '\n;({ PLAN_SEMANAS, PLAN_DIAS })', {});
+  const { PLAN_SEMANAS, PLAN_TEMAS, temasDe } = vm.runInNewContext(codigo + '\n;({ PLAN_SEMANAS, PLAN_TEMAS, temasDe })', {});
   const sem = PLAN_SEMANAS.find(s => s.desde <= hoy && hoy <= s.hasta);
   if (sem) lineas.push(`- Semana ${sem.n} de ${PLAN_SEMANAS.length}: ${sem.foco}.`);
   else if (hoy < PLAN_SEMANAS[0].desde) lineas.push(`- El plan empieza el ${PLAN_SEMANAS[0].desde}.`);
   else lineas.push('- El plan de preparación ya terminó.');
-  const dia = PLAN_DIAS[hoy];
-  if (dia) {
-    lineas.push(`- Tema del día: ${dia.tema}.`);
+  for (const id of temasDe(hoy)) {
+    const dia = PLAN_TEMAS[id];
+    lineas.push(`- Tema de hoy (${id}): ${dia.tema}.`);
     lineas.push(`- Qué hacer: ${dia.hacer}`);
     if (dia.extra) lineas.push(`- Además: ${dia.extra}`);
   }

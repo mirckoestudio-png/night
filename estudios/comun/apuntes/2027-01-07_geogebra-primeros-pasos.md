@@ -3,7 +3,7 @@
 - **Carreras:** LAyGD, ingreso 2027: el cuadernillo usa GeoGebra en todas las unidades. Sirve también para Cálculo I e Introducción al Álgebra, y para cualquier matemática con gráficos.
 - **Fuente:** elaboración propia para Night (2026-12-12). La recomendación de versión sale del cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.2, consultado el 2026-12-12. Descarga oficial: [geogebra.org/download](https://www.geogebra.org/download?lang=es).
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 4 (7 de enero de 2027), justo antes de empezar el cuadernillo. Después lo vas a usar en todos los apuntes de la LAyGD, desde [Funciones y modelos](../../LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md).
+- **Días del plan:** 11/1. Después lo vas a usar en todos los apuntes de la LAyGD, desde [Funciones y modelos](../../LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md).
 
 ## En palabras simples
 
@@ -53,7 +53,7 @@ Y una lista de puntos: `l = {(0, 1), (1, 3), (2, 5)}` y después `AjusteLineal(l
 
 ## Para qué te sirve
 
-- **En el ingreso:** las dos unidades del cuadernillo resuelven los problemas con GeoGebra y con Excel. Si lo usás desde el primer día, la semana 5 te resulta mucho más liviana.
+- **En el ingreso:** las dos unidades del cuadernillo resuelven los problemas con GeoGebra y con Excel. Si lo usás desde el primer día, el cuadernillo te resulta mucho más liviana.
 - **En la carrera:** Cálculo I e Introducción al Álgebra trabajan con gráficos de funciones, rectas y sistemas.
 - **Para pensar:** ver el gráfico te avisa cuando una cuenta dio algo raro. Si la solución es *x* = 10 pero las rectas se cortan cerca de 2, algo está mal.
 

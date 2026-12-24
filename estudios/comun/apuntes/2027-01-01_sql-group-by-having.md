@@ -3,7 +3,7 @@
 - **Carreras:** las tres. LAyGD: Laboratorio de Datos (2.º año) y las materias de estadística. UNdeC: Bases de Datos I (1.er año de las dos tecnicaturas).
 - **Fuente:** elaboración propia para Night. Base: las fichas 07 ([funciones de agregación](https://thesqlbooklet.com/es/referencia/aggregate-functions/)) y 08 ([GROUP BY y HAVING](https://thesqlbooklet.com/es/referencia/group-by-having/)) de The SQL Booklet, en español, consultadas el 2026-12-12 (el sitio lo pasó la persona ese día). The SQL Booklet usa SQL Server; acá todo está adaptado a SQLite, y las consultas se probaron en la base de práctica de `estudios/sql/` el 2026-12-12.
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 4 (del 1 al 7 de enero). Ejercicios: nivel 3 de [`ejercicios.md`](../../sql/ejercicios.md) (del 10 al 15). Antes conviene repasar el [apunte de SQL I](2026-12-25_sql-select-where-order-by.md).
+- **Días del plan:** 15, 16 y 18/1. Ejercicios: nivel 3 de [`ejercicios.md`](../../sql/ejercicios.md) (del 10 al 15). Antes conviene repasar el [apunte de SQL I](2026-12-25_sql-select-where-order-by.md).
 
 ## En palabras simples
 
@@ -103,10 +103,10 @@ Paso a paso, en el orden real:
 
 ## Para qué te sirve
 
-- **Excel, en la misma semana 4:** una **tabla dinámica** es un `GROUP BY` con el mouse. Lo que ponés en "Filas" es el `GROUP BY`; lo que ponés en "Valores" ("Suma de minutos", "Cuenta de tema") son las funciones de agregación; los filtros de la tabla dinámica se parecen al `WHERE`. Si entendés uno, entendés el otro.
+- **Excel:** una **tabla dinámica** es un `GROUP BY` con el mouse. Lo que ponés en "Filas" es el `GROUP BY`; lo que ponés en "Valores" ("Suma de minutos", "Cuenta de tema") son las funciones de agregación; los filtros de la tabla dinámica se parecen al `WHERE`. Si entendés uno, entendés el otro.
 - **Estadística:** el promedio, el mínimo y el máximo son las primeras **medidas resumen** de cualquier materia de estadística de la LAyGD. `AVG` es la media.
 - **El trabajo con datos:** casi todos los informes son "cuánto hay de cada cosa": ventas por mes, inscriptos por carrera, horas por materia. Eso es `GROUP BY`.
-- **Lo que viene:** en la semana 5 llega `JOIN`, para mostrar la sigla de la carrera en vez del número (`carrera_id`).
+- **Lo que viene:** después llega `JOIN`, para mostrar la sigla de la carrera en vez del número (`carrera_id`).
 
 ## Preguntas de práctica
 

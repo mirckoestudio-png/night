@@ -19,7 +19,7 @@ description: Escribe un apunte de estudio con el formato de Night (encabezado, r
 - **Carreras:** <LAyGD / Ciencia de Datos / Desarrollo Web / ingreso…>
 - **Fuente:** <link y fecha de consulta, o "lo mandó la persona el AAAA-MM-DD">
 - **Fecha:** AAAA-MM-DD
-- **Días del plan:** <semana y días de PLAN_DIAS, si ya los tiene>
+- **Días del plan:** <las fechas de sus temas en PLAN_TEMAS, si ya los tiene>
 
 ## En palabras simples
 <3 a 6 oraciones, como para alguien que nunca lo vio. Sin tecnicismos sin explicar.>

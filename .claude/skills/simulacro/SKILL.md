@@ -1,6 +1,6 @@
 ---
 name: simulacro
-description: Arma y corrige un simulacro de examen con el estilo del ingreso (cuestionario de opción múltiple, verdadero o falso y completar huecos, más un "problema a desarrollar" con datos y pronóstico), con tiempo y corrección por criterios. Usala cuando la persona diga "/simulacro", "tomame un examen", "quiero practicar para el ingreso", "examen de prueba", o en la semana 9 del plan.
+description: Arma y corrige un simulacro de examen con el estilo del ingreso (cuestionario de opción múltiple, verdadero o falso y completar huecos, más un "problema a desarrollar" con datos y pronóstico), con tiempo y corrección por criterios. Usala cuando la persona diga "/simulacro", "tomame un examen", "quiero practicar para el ingreso", "examen de prueba", o en los días de simulacro del plan (semanas 6, 7 y 11).
 ---
 
 # Simulacro de examen

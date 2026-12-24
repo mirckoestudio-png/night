@@ -95,7 +95,7 @@ Fuente: [Apertura del período de preinscripciones 2027](https://www.undec.edu.a
 
 ### Ingreso: apuntes (`ingreso/apuntes/`)
 Del ingreso, todavía nada: primero hay que confirmar a qué ingreso vas.
-- Apuntes: están todos en el [índice de apuntes](../comun/README.md). Para estas carreras sirven lógica, conjuntos, Excel, modelado y SQL (la base de Bases de Datos I), y para la clase 3 del módulo de Lógica del ingreso, los de ecuaciones y sistemas.
+- Apuntes: están todos en el [índice de apuntes](../comun/README.md). Ya están los del ingreso (números, resolver problemas, ecuaciones, sistemas y vida universitaria) y los de las materias del 1.er cuatrimestre de las dos tecnicaturas.
 
 ### Ingreso: práctica (`ingreso/practica/`)
 Todavía nada.

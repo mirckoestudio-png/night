@@ -6,110 +6,120 @@
       "tema": "Lógica I",
       "pregunta": "¿Qué es una proposición?",
       "respuesta": "Una frase que puede ser verdadera o falsa, pero no las dos cosas a la vez. Ejemplo: \"Hoy estudié una hora\".",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-002",
       "tema": "Lógica I",
       "pregunta": "¿\"¿Qué hora es?\" es una proposición? ¿Y \"Cerrá la puerta\"?",
       "respuesta": "No. Una pregunta y una orden no son ni verdaderas ni falsas.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-003",
       "tema": "Lógica I",
       "pregunta": "¿\"x + 2 = 5\" es una proposición?",
       "respuesta": "No, mientras no se sepa cuánto vale x: su valor depende de x. Se llama proposición abierta (o función proposicional). Con x = 3 pasa a ser una proposición verdadera.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-004",
       "tema": "Lógica I",
       "pregunta": "Si p es verdadera, ¿qué valor tiene NO p (¬p)?",
       "respuesta": "Falsa. La negación da vuelta el valor: lo verdadero pasa a falso y lo falso a verdadero.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-005",
       "tema": "Lógica I",
       "pregunta": "¿Cuándo es verdadera la conjunción \"p Y q\" (p ∧ q)?",
       "respuesta": "Solo cuando las dos son verdaderas. Alcanza con que una sea falsa para que todo sea falso.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-006",
       "tema": "Lógica I",
       "pregunta": "¿Cuándo es falsa la disyunción \"p O q\" (p ∨ q)?",
       "respuesta": "Solo cuando las dos son falsas. Si al menos una es verdadera, la disyunción es verdadera.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-007",
       "tema": "Lógica I",
       "pregunta": "\"Estudié SQL y estudié Excel\": si estudiaste SQL pero no Excel, ¿es verdadera o falsa?",
       "respuesta": "Falsa, porque es una Y y una de las dos partes es falsa.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-008",
       "tema": "Lógica I",
       "pregunta": "¿Qué símbolos se usan para Y, O y NO?",
       "respuesta": "Y: ∧. O: ∨. NO: ¬ (también se escribe ~).",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-009",
       "tema": "Lógica I",
       "pregunta": "¿Qué diferencia hay entre la O inclusiva y la O exclusiva?",
       "respuesta": "La inclusiva (∨) es verdadera si al menos una es verdadera, también si lo son las dos. La exclusiva (⊻) es verdadera solo si exactamente una lo es. En lógica, la O sin aclarar es la inclusiva.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-i-010",
       "tema": "Lógica I",
-      "pregunta": "¿Para qué te sirve la lógica de esta semana en SQL?",
+      "pregunta": "¿Para qué te sirve la lógica proposicional en SQL?",
       "respuesta": "El WHERE de SQL combina condiciones con AND, OR y NOT, que funcionan como Y, O y NO. La diferencia aparece con los datos vacíos (NULL), que vas a ver en la semana 5.",
-      "fuente": "Plan de Night, semana 1 (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
+      "fuente": "Plan de Night (2026-12-11). Es la Unidad 1 de Introducción al Álgebra (LAyGD)",
       "creada": "2026-12-11",
       "caja": 0,
-      "proxima": "2026-12-12",
-      "historial": []
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "logica-1"
     },
     {
       "id": "logica-ii-001",
@@ -119,9 +129,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "logica-ii-002",
@@ -131,9 +141,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "logica-ii-003",
@@ -143,9 +153,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "logica-ii-004",
@@ -155,9 +165,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "logica-ii-005",
@@ -167,9 +177,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "logica-ii-006",
@@ -179,9 +189,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-11_logica-proposicional.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-13",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-12"
+      "plan": "logica-2"
     },
     {
       "id": "excel-i-001",
@@ -191,9 +201,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-15",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-14"
+      "plan": "excel-1"
     },
     {
       "id": "excel-i-002",
@@ -203,9 +213,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-15",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-14"
+      "plan": "excel-1"
     },
     {
       "id": "excel-i-003",
@@ -215,9 +225,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-15",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-14"
+      "plan": "excel-1"
     },
     {
       "id": "excel-i-004",
@@ -227,9 +237,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-15",
+      "proxima": "2026-12-30",
       "historial": [],
-      "dia": "2026-12-14"
+      "plan": "excel-1"
     },
     {
       "id": "conjuntos-i-001",
@@ -239,9 +249,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-16",
+      "proxima": "2026-12-31",
       "historial": [],
-      "dia": "2026-12-15"
+      "plan": "conjuntos-1"
     },
     {
       "id": "conjuntos-i-002",
@@ -251,9 +261,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-16",
+      "proxima": "2026-12-31",
       "historial": [],
-      "dia": "2026-12-15"
+      "plan": "conjuntos-1"
     },
     {
       "id": "conjuntos-i-003",
@@ -263,9 +273,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-16",
+      "proxima": "2026-12-31",
       "historial": [],
-      "dia": "2026-12-15"
+      "plan": "conjuntos-1"
     },
     {
       "id": "conjuntos-i-004",
@@ -275,9 +285,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-16",
+      "proxima": "2026-12-31",
       "historial": [],
-      "dia": "2026-12-15"
+      "plan": "conjuntos-1"
     },
     {
       "id": "conjuntos-ii-001",
@@ -287,9 +297,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-17",
+      "proxima": "2027-01-03",
       "historial": [],
-      "dia": "2026-12-16"
+      "plan": "conjuntos-2"
     },
     {
       "id": "conjuntos-ii-002",
@@ -299,9 +309,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-17",
+      "proxima": "2027-01-03",
       "historial": [],
-      "dia": "2026-12-16"
+      "plan": "conjuntos-2"
     },
     {
       "id": "conjuntos-ii-003",
@@ -311,9 +321,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-15_conjuntos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-17",
+      "proxima": "2027-01-03",
       "historial": [],
-      "dia": "2026-12-16"
+      "plan": "conjuntos-2"
     },
     {
       "id": "excel-ii-001",
@@ -323,9 +333,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-18",
+      "proxima": "2027-01-02",
       "historial": [],
-      "dia": "2026-12-17"
+      "plan": "excel-2"
     },
     {
       "id": "excel-ii-002",
@@ -335,9 +345,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-18",
+      "proxima": "2027-01-02",
       "historial": [],
-      "dia": "2026-12-17"
+      "plan": "excel-2"
     },
     {
       "id": "excel-ii-003",
@@ -347,9 +357,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-18",
+      "proxima": "2027-01-02",
       "historial": [],
-      "dia": "2026-12-17"
+      "plan": "excel-2"
     },
     {
       "id": "excel-ii-004",
@@ -359,9 +369,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-14_excel-formulas-y-tablas.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-18",
+      "proxima": "2027-01-02",
       "historial": [],
-      "dia": "2026-12-17"
+      "plan": "excel-2"
     },
     {
       "id": "modelado-i-001",
@@ -371,9 +381,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-19",
+      "proxima": "2027-01-05",
       "historial": [],
-      "dia": "2026-12-18"
+      "plan": "modelado-1"
     },
     {
       "id": "modelado-i-002",
@@ -383,9 +393,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-19",
+      "proxima": "2027-01-05",
       "historial": [],
-      "dia": "2026-12-18"
+      "plan": "modelado-1"
     },
     {
       "id": "modelado-i-003",
@@ -395,9 +405,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-19",
+      "proxima": "2027-01-05",
       "historial": [],
-      "dia": "2026-12-18"
+      "plan": "modelado-1"
     },
     {
       "id": "modelado-ii-001",
@@ -407,9 +417,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-20",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-19"
+      "plan": "modelado-2"
     },
     {
       "id": "modelado-ii-002",
@@ -419,9 +429,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-20",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-19"
+      "plan": "modelado-2"
     },
     {
       "id": "modelado-ii-003",
@@ -431,9 +441,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-20",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-19"
+      "plan": "modelado-2"
     },
     {
       "id": "modelado-ii-004",
@@ -443,9 +453,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-20",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-19"
+      "plan": "modelado-2"
     },
     {
       "id": "excel-iii-001",
@@ -455,9 +465,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-22",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-21"
+      "plan": "excel-3"
     },
     {
       "id": "excel-iii-002",
@@ -467,9 +477,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-22",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-21"
+      "plan": "excel-3"
     },
     {
       "id": "excel-iii-003",
@@ -479,9 +489,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-22",
+      "proxima": "2027-01-06",
       "historial": [],
-      "dia": "2026-12-21"
+      "plan": "excel-3"
     },
     {
       "id": "modelado-iii-001",
@@ -491,9 +501,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-23",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-22"
+      "plan": "modelado-3"
     },
     {
       "id": "modelado-iii-002",
@@ -503,9 +513,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-23",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-22"
+      "plan": "modelado-3"
     },
     {
       "id": "modelado-iii-003",
@@ -515,9 +525,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-23",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-22"
+      "plan": "modelado-3"
     },
     {
       "id": "modelado-iii-004",
@@ -527,9 +537,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-18_modelado-de-datos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-23",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-22"
+      "plan": "modelado-3"
     },
     {
       "id": "excel-iv-001",
@@ -539,9 +549,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-24",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-23"
+      "plan": "excel-4"
     },
     {
       "id": "excel-iv-002",
@@ -551,9 +561,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-24",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-23"
+      "plan": "excel-4"
     },
     {
       "id": "excel-iv-003",
@@ -563,9 +573,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-21_excel-buscarx-y-sumar-si-conjunto.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-24",
+      "proxima": "2027-01-08",
       "historial": [],
-      "dia": "2026-12-23"
+      "plan": "excel-4"
     },
     {
       "id": "sql-i-001",
@@ -575,9 +585,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-27",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2026-12-26"
+      "plan": "sql-2"
     },
     {
       "id": "sql-i-002",
@@ -587,9 +597,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-27",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2026-12-26"
+      "plan": "sql-2"
     },
     {
       "id": "sql-i-003",
@@ -599,9 +609,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-27",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2026-12-26"
+      "plan": "sql-2"
     },
     {
       "id": "sql-i-004",
@@ -611,9 +621,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-27",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2026-12-26"
+      "plan": "sql-2"
     },
     {
       "id": "sql-i-005",
@@ -623,9 +633,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-29",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2026-12-28"
+      "plan": "sql-3"
     },
     {
       "id": "sql-i-006",
@@ -635,9 +645,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-29",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2026-12-28"
+      "plan": "sql-3"
     },
     {
       "id": "sql-i-007",
@@ -647,9 +657,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-29",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2026-12-28"
+      "plan": "sql-3"
     },
     {
       "id": "sql-i-008",
@@ -659,9 +669,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-29",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2026-12-28"
+      "plan": "sql-3"
     },
     {
       "id": "sql-i-009",
@@ -671,9 +681,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-30",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2026-12-29"
+      "plan": "sql-4"
     },
     {
       "id": "sql-i-010",
@@ -683,9 +693,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-30",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2026-12-29"
+      "plan": "sql-4"
     },
     {
       "id": "sql-i-011",
@@ -695,9 +705,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-30",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2026-12-29"
+      "plan": "sql-4"
     },
     {
       "id": "sql-i-012",
@@ -707,9 +717,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2026-12-25_sql-select-where-order-by.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2026-12-30",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2026-12-29"
+      "plan": "sql-4"
     },
     {
       "id": "sql-ii-001",
@@ -719,9 +729,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-02",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-01"
+      "plan": "sql-6"
     },
     {
       "id": "sql-ii-002",
@@ -731,9 +741,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-02",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-01"
+      "plan": "sql-6"
     },
     {
       "id": "sql-ii-003",
@@ -743,9 +753,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-02",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-01"
+      "plan": "sql-6"
     },
     {
       "id": "sql-ii-004",
@@ -755,9 +765,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-03",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-02"
+      "plan": "sql-7"
     },
     {
       "id": "sql-ii-005",
@@ -767,9 +777,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-03",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-02"
+      "plan": "sql-7"
     },
     {
       "id": "sql-ii-006",
@@ -779,9 +789,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-06",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-05"
+      "plan": "sql-8"
     },
     {
       "id": "sql-ii-007",
@@ -791,9 +801,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-06",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-05"
+      "plan": "sql-8"
     },
     {
       "id": "sql-ii-008",
@@ -803,9 +813,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-01_sql-group-by-having.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-06",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-05"
+      "plan": "sql-8"
     },
     {
       "id": "excel-v-001",
@@ -815,9 +825,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-05",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-04"
+      "plan": "excel-5"
     },
     {
       "id": "excel-v-002",
@@ -827,9 +837,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-05",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-04"
+      "plan": "excel-5"
     },
     {
       "id": "excel-v-003",
@@ -839,9 +849,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-05",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-04"
+      "plan": "excel-5"
     },
     {
       "id": "excel-v-004",
@@ -851,9 +861,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-05",
+      "proxima": "2027-01-16",
       "historial": [],
-      "dia": "2027-01-04"
+      "plan": "excel-5"
     },
     {
       "id": "excel-vi-001",
@@ -863,9 +873,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-07",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-06"
+      "plan": "excel-6"
     },
     {
       "id": "excel-vi-002",
@@ -875,9 +885,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-07",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-06"
+      "plan": "excel-6"
     },
     {
       "id": "excel-vi-003",
@@ -887,9 +897,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-07",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-06"
+      "plan": "excel-6"
     },
     {
       "id": "excel-vi-004",
@@ -899,9 +909,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-07",
+      "proxima": "2027-01-17",
       "historial": [],
-      "dia": "2027-01-06"
+      "plan": "excel-6"
     },
     {
       "id": "geogebra-i-001",
@@ -911,9 +921,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-08",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2027-01-07"
+      "plan": "geogebra-1"
     },
     {
       "id": "geogebra-i-002",
@@ -923,9 +933,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-08",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2027-01-07"
+      "plan": "geogebra-1"
     },
     {
       "id": "geogebra-i-003",
@@ -935,9 +945,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-08",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2027-01-07"
+      "plan": "geogebra-1"
     },
     {
       "id": "geogebra-i-004",
@@ -947,9 +957,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-08",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2027-01-07"
+      "plan": "geogebra-1"
     },
     {
       "id": "geogebra-i-005",
@@ -959,9 +969,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md (2026-12-12)",
       "creada": "2026-12-12",
       "caja": 0,
-      "proxima": "2027-01-08",
+      "proxima": "2027-01-12",
       "historial": [],
-      "dia": "2027-01-07"
+      "plan": "geogebra-1"
     },
     {
       "id": "funciones-001",
@@ -971,9 +981,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-09",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2027-01-08"
+      "plan": "funciones-1"
     },
     {
       "id": "funciones-002",
@@ -983,9 +993,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-09",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2027-01-08"
+      "plan": "funciones-1"
     },
     {
       "id": "funciones-003",
@@ -995,9 +1005,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-09",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2027-01-08"
+      "plan": "funciones-1"
     },
     {
       "id": "funciones-004",
@@ -1007,9 +1017,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-09",
+      "proxima": "2027-01-13",
       "historial": [],
-      "dia": "2027-01-08"
+      "plan": "funciones-1"
     },
     {
       "id": "modelos-lineales-i-001",
@@ -1019,9 +1029,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-10",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2027-01-09"
+      "plan": "lineales-1"
     },
     {
       "id": "modelos-lineales-i-002",
@@ -1031,9 +1041,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-10",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2027-01-09"
+      "plan": "lineales-1"
     },
     {
       "id": "modelos-lineales-i-003",
@@ -1043,9 +1053,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-10",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2027-01-09"
+      "plan": "lineales-1"
     },
     {
       "id": "modelos-lineales-i-004",
@@ -1055,9 +1065,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-10",
+      "proxima": "2027-01-14",
       "historial": [],
-      "dia": "2027-01-09"
+      "plan": "lineales-1"
     },
     {
       "id": "modelos-lineales-ii-001",
@@ -1067,9 +1077,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-12",
+      "proxima": "2027-01-15",
       "historial": [],
-      "dia": "2027-01-11"
+      "plan": "lineales-2"
     },
     {
       "id": "modelos-lineales-ii-002",
@@ -1079,9 +1089,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-12",
+      "proxima": "2027-01-15",
       "historial": [],
-      "dia": "2027-01-11"
+      "plan": "lineales-2"
     },
     {
       "id": "modelos-lineales-ii-003",
@@ -1091,9 +1101,9 @@
       "fuente": "Apunte estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-12",
+      "proxima": "2027-01-15",
       "historial": [],
-      "dia": "2027-01-11"
+      "plan": "lineales-2"
     },
     {
       "id": "sql-iii-001",
@@ -1103,9 +1113,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-11",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-10"
+      "plan": "sql-9"
     },
     {
       "id": "sql-iii-002",
@@ -1115,9 +1125,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-11",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-10"
+      "plan": "sql-9"
     },
     {
       "id": "sql-iii-003",
@@ -1127,9 +1137,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-11",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-10"
+      "plan": "sql-9"
     },
     {
       "id": "sql-iii-004",
@@ -1139,9 +1149,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-11",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-10"
+      "plan": "sql-9"
     },
     {
       "id": "sql-iii-005",
@@ -1151,9 +1161,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-13",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-12"
+      "plan": "sql-10"
     },
     {
       "id": "sql-iii-006",
@@ -1163,9 +1173,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-13",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-12"
+      "plan": "sql-10"
     },
     {
       "id": "sql-iii-007",
@@ -1175,9 +1185,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-13",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-12"
+      "plan": "sql-10"
     },
     {
       "id": "sql-iii-008",
@@ -1187,9 +1197,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-10_sql-join-y-null.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-13",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-12"
+      "plan": "sql-10"
     },
     {
       "id": "estadistica-i-001",
@@ -1199,9 +1209,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-14",
+      "proxima": "2027-01-22",
       "historial": [],
-      "dia": "2027-01-13"
+      "plan": "estadistica-1"
     },
     {
       "id": "estadistica-i-002",
@@ -1211,9 +1221,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-14",
+      "proxima": "2027-01-22",
       "historial": [],
-      "dia": "2027-01-13"
+      "plan": "estadistica-1"
     },
     {
       "id": "estadistica-i-003",
@@ -1223,9 +1233,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-14",
+      "proxima": "2027-01-22",
       "historial": [],
-      "dia": "2027-01-13"
+      "plan": "estadistica-1"
     },
     {
       "id": "estadistica-i-004",
@@ -1235,9 +1245,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-14",
+      "proxima": "2027-01-22",
       "historial": [],
-      "dia": "2027-01-13"
+      "plan": "estadistica-1"
     },
     {
       "id": "estadistica-i-005",
@@ -1247,9 +1257,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-15",
+      "proxima": "2027-01-23",
       "historial": [],
-      "dia": "2027-01-14"
+      "plan": "estadistica-2"
     },
     {
       "id": "estadistica-i-006",
@@ -1259,9 +1269,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-15",
+      "proxima": "2027-01-23",
       "historial": [],
-      "dia": "2027-01-14"
+      "plan": "estadistica-2"
     },
     {
       "id": "estadistica-i-007",
@@ -1271,9 +1281,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-15",
+      "proxima": "2027-01-23",
       "historial": [],
-      "dia": "2027-01-14"
+      "plan": "estadistica-2"
     },
     {
       "id": "estadistica-i-008",
@@ -1283,9 +1293,9 @@
       "fuente": "Apunte estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md (2026-12-24)",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-15",
+      "proxima": "2027-01-23",
       "historial": [],
-      "dia": "2027-01-14"
+      "plan": "estadistica-2"
     },
     {
       "id": "modelos-exponenciales-001",
@@ -1295,9 +1305,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-16",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-15"
+      "plan": "exponenciales-1"
     },
     {
       "id": "modelos-exponenciales-002",
@@ -1307,9 +1317,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-16",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-15"
+      "plan": "exponenciales-1"
     },
     {
       "id": "modelos-exponenciales-003",
@@ -1319,9 +1329,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-16",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-15"
+      "plan": "exponenciales-1"
     },
     {
       "id": "modelos-exponenciales-004",
@@ -1331,9 +1341,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-16",
+      "proxima": "2027-01-19",
       "historial": [],
-      "dia": "2027-01-15"
+      "plan": "exponenciales-1"
     },
     {
       "id": "normalizacion-i-001",
@@ -1343,9 +1353,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-17",
+      "proxima": "2027-01-24",
       "historial": [],
-      "dia": "2027-01-16"
+      "plan": "normalizacion-1"
     },
     {
       "id": "normalizacion-i-002",
@@ -1355,9 +1365,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-17",
+      "proxima": "2027-01-24",
       "historial": [],
-      "dia": "2027-01-16"
+      "plan": "normalizacion-1"
     },
     {
       "id": "normalizacion-i-003",
@@ -1367,9 +1377,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-17",
+      "proxima": "2027-01-24",
       "historial": [],
-      "dia": "2027-01-16"
+      "plan": "normalizacion-1"
     },
     {
       "id": "normalizacion-i-004",
@@ -1379,9 +1389,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-17",
+      "proxima": "2027-01-24",
       "historial": [],
-      "dia": "2027-01-16"
+      "plan": "normalizacion-1"
     },
     {
       "id": "modelos-cuadraticos-001",
@@ -1391,9 +1401,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-18",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-17"
+      "plan": "cuadraticos-1"
     },
     {
       "id": "modelos-cuadraticos-002",
@@ -1403,9 +1413,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-18",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-17"
+      "plan": "cuadraticos-1"
     },
     {
       "id": "modelos-cuadraticos-003",
@@ -1415,9 +1425,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-18",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-17"
+      "plan": "cuadraticos-1"
     },
     {
       "id": "modelos-cuadraticos-004",
@@ -1427,9 +1437,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-18",
+      "proxima": "2027-01-20",
       "historial": [],
-      "dia": "2027-01-17"
+      "plan": "cuadraticos-1"
     },
     {
       "id": "elegir-el-modelo-001",
@@ -1439,9 +1449,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-19",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-18"
+      "plan": "modelos-1"
     },
     {
       "id": "elegir-el-modelo-002",
@@ -1451,9 +1461,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-19",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-18"
+      "plan": "modelos-1"
     },
     {
       "id": "elegir-el-modelo-003",
@@ -1463,9 +1473,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-19",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-18"
+      "plan": "modelos-1"
     },
     {
       "id": "elegir-el-modelo-004",
@@ -1475,9 +1485,9 @@
       "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-19",
+      "proxima": "2027-01-21",
       "historial": [],
-      "dia": "2027-01-18"
+      "plan": "modelos-1"
     },
     {
       "id": "normalizacion-ii-001",
@@ -1487,9 +1497,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-20",
+      "proxima": "2027-01-26",
       "historial": [],
-      "dia": "2027-01-19"
+      "plan": "normalizacion-2"
     },
     {
       "id": "normalizacion-ii-002",
@@ -1499,9 +1509,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-20",
+      "proxima": "2027-01-26",
       "historial": [],
-      "dia": "2027-01-19"
+      "plan": "normalizacion-2"
     },
     {
       "id": "normalizacion-ii-003",
@@ -1511,9 +1521,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-20",
+      "proxima": "2027-01-26",
       "historial": [],
-      "dia": "2027-01-19"
+      "plan": "normalizacion-2"
     },
     {
       "id": "normalizacion-ii-004",
@@ -1523,9 +1533,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-16_normalizacion.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-20",
+      "proxima": "2027-01-26",
       "historial": [],
-      "dia": "2027-01-19"
+      "plan": "normalizacion-2"
     },
     {
       "id": "estadistica-ii-001",
@@ -1535,9 +1545,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-21",
+      "proxima": "2027-01-27",
       "historial": [],
-      "dia": "2027-01-20"
+      "plan": "estadistica-3"
     },
     {
       "id": "estadistica-ii-002",
@@ -1547,9 +1557,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-21",
+      "proxima": "2027-01-27",
       "historial": [],
-      "dia": "2027-01-20"
+      "plan": "estadistica-3"
     },
     {
       "id": "estadistica-ii-003",
@@ -1559,9 +1569,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-21",
+      "proxima": "2027-01-27",
       "historial": [],
-      "dia": "2027-01-20"
+      "plan": "estadistica-3"
     },
     {
       "id": "estadistica-ii-004",
@@ -1571,9 +1581,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-21",
+      "proxima": "2027-01-27",
       "historial": [],
-      "dia": "2027-01-20"
+      "plan": "estadistica-3"
     },
     {
       "id": "estadistica-ii-005",
@@ -1583,9 +1593,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-22",
+      "proxima": "2027-01-28",
       "historial": [],
-      "dia": "2027-01-21"
+      "plan": "estadistica-4"
     },
     {
       "id": "estadistica-ii-006",
@@ -1595,9 +1605,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-22",
+      "proxima": "2027-01-28",
       "historial": [],
-      "dia": "2027-01-21"
+      "plan": "estadistica-4"
     },
     {
       "id": "estadistica-ii-007",
@@ -1607,9 +1617,9 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
-      "proxima": "2027-01-22",
+      "proxima": "2027-01-28",
       "historial": [],
-      "dia": "2027-01-21"
+      "plan": "estadistica-4"
     },
     {
       "id": "estadistica-ii-008",
@@ -1619,9 +1629,1845 @@
       "fuente": "estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md",
       "creada": "2026-12-24",
       "caja": 0,
+      "proxima": "2027-01-28",
+      "historial": [],
+      "plan": "estadistica-4"
+    },
+    {
+      "id": "numeros-001",
+      "tema": "Números",
+      "pregunta": "¿Qué números son racionales?",
+      "respuesta": "Los que se pueden escribir como fracción de enteros, con denominador distinto de 0. Sus decimales terminan (0,75) o se repiten (0,333…).",
+      "fuente": "estudios/comun/apuntes/2026-12-28_conjuntos-numericos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "numeros-1"
+    },
+    {
+      "id": "numeros-002",
+      "tema": "Números",
+      "pregunta": "¿√9 es irracional?",
+      "respuesta": "No: vale 3, que es natural. Primero se calcula y después se clasifica. √5 sí es irracional.",
+      "fuente": "estudios/comun/apuntes/2026-12-28_conjuntos-numericos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "numeros-1"
+    },
+    {
+      "id": "numeros-003",
+      "tema": "Números",
+      "pregunta": "¿Por qué la resta no es cerrada en los naturales?",
+      "respuesta": "Porque el resultado puede salirse del conjunto: 5 − 7 = −2, que no es natural. En los enteros sí es cerrada.",
+      "fuente": "estudios/comun/apuntes/2026-12-28_conjuntos-numericos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "numeros-1"
+    },
+    {
+      "id": "numeros-004",
+      "tema": "Números",
+      "pregunta": "¿Qué pasa al sacar un paréntesis con un menos adelante?",
+      "respuesta": "Cambian todos los signos de adentro: a − (b − c) = a − b + c.",
+      "fuente": "estudios/comun/apuntes/2026-12-28_conjuntos-numericos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-29",
+      "historial": [],
+      "plan": "numeros-1"
+    },
+    {
+      "id": "numeros-005",
+      "tema": "Números",
+      "pregunta": "¿Cuánto da −3 − 5, y por qué no es +8?",
+      "respuesta": "Da −8. La regla \"menos por menos, más\" es para multiplicar y dividir. En la suma, dos deudas juntas son una deuda más grande.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-31",
+      "historial": [],
+      "plan": "numeros-2"
+    },
+    {
+      "id": "numeros-006",
+      "tema": "Números",
+      "pregunta": "¿Qué diferencia hay entre (−3)⁴ y −3⁴?",
+      "respuesta": "(−3)⁴ = 81: se eleva todo el −3. −3⁴ = −81: la potencia agarra solo al 3 y el menos queda afuera.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-31",
+      "historial": [],
+      "plan": "numeros-2"
+    },
+    {
+      "id": "numeros-007",
+      "tema": "Números",
+      "pregunta": "¿Cómo sabés rápido si un número es divisible por 3?",
+      "respuesta": "Sumás sus cifras: si da múltiplo de 3, es divisible. 213: 2 + 1 + 3 = 6, sí.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-31",
+      "historial": [],
+      "plan": "numeros-2"
+    },
+    {
+      "id": "numeros-008",
+      "tema": "Números",
+      "pregunta": "¿8 y 15 son coprimos?",
+      "respuesta": "Sí: solo comparten el 1 como divisor. No hace falta que sean primos.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2026-12-31",
+      "historial": [],
+      "plan": "numeros-2"
+    },
+    {
+      "id": "numeros-009",
+      "tema": "Números",
+      "pregunta": "¿Cómo se calculan el MCD y el mcm con los números factorizados?",
+      "respuesta": "MCD: factores comunes, con el menor exponente. mcm: todos los factores, con el mayor exponente.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-01",
+      "historial": [],
+      "plan": "numeros-3"
+    },
+    {
+      "id": "numeros-010",
+      "tema": "Números",
+      "pregunta": "Dos alarmas suenan cada 60 y cada 45 minutos. ¿Para saber cuándo coinciden usás MCD o mcm?",
+      "respuesta": "mcm: buscás cuándo vuelven a coincidir cosas que se repiten. Da 180 minutos.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-01",
+      "historial": [],
+      "plan": "numeros-3"
+    },
+    {
+      "id": "numeros-011",
+      "tema": "Números",
+      "pregunta": "¿Cuándo se usa el MCD en un problema?",
+      "respuesta": "Cuando partís en grupos iguales lo más grandes posible, o en la mayor cantidad de grupos, sin que sobre nada.",
+      "fuente": "estudios/comun/apuntes/2026-12-30_enteros-y-divisibilidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-01",
+      "historial": [],
+      "plan": "numeros-3"
+    },
+    {
+      "id": "numeros-012",
+      "tema": "Números",
+      "pregunta": "¿Cuánto es 2³ · 2⁴ y por qué?",
+      "respuesta": "2⁷: se suman los exponentes, porque son tres 2 y cuatro 2 multiplicados: siete en total.",
+      "fuente": "estudios/comun/apuntes/2027-01-02_potencias-raices-y-operaciones-combinadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-03",
+      "historial": [],
+      "plan": "numeros-4"
+    },
+    {
+      "id": "numeros-013",
+      "tema": "Números",
+      "pregunta": "¿√(16 + 9) es igual a √16 + √9?",
+      "respuesta": "No. √25 = 5, y 4 + 3 = 7. La raíz y la potencia no se reparten en sumas ni en restas.",
+      "fuente": "estudios/comun/apuntes/2027-01-02_potencias-raices-y-operaciones-combinadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-03",
+      "historial": [],
+      "plan": "numeros-4"
+    },
+    {
+      "id": "numeros-014",
+      "tema": "Números",
+      "pregunta": "¿En qué orden se resuelve un ejercicio combinado?",
+      "respuesta": "Separar en términos, paréntesis, potencias y raíces, multiplicaciones y divisiones, y al final sumas y restas de izquierda a derecha.",
+      "fuente": "estudios/comun/apuntes/2027-01-02_potencias-raices-y-operaciones-combinadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-03",
+      "historial": [],
+      "plan": "numeros-4"
+    },
+    {
+      "id": "numeros-015",
+      "tema": "Números",
+      "pregunta": "¿Por qué para sumar fracciones hace falta el mismo denominador?",
+      "respuesta": "Porque hay que sumar porciones del mismo tamaño. Se usa el mcm. Para multiplicar no hace falta.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-05",
+      "historial": [],
+      "plan": "numeros-5"
+    },
+    {
+      "id": "numeros-016",
+      "tema": "Números",
+      "pregunta": "¿Cómo se dividen dos fracciones?",
+      "respuesta": "Se multiplica la primera por el inverso de la segunda: 5/2 ÷ 7/3 = 5/2 · 3/7 = 15/14.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-05",
+      "historial": [],
+      "plan": "numeros-5"
+    },
+    {
+      "id": "numeros-017",
+      "tema": "Números",
+      "pregunta": "¿Cómo comparás 5/8 y 7/12 sin decimales?",
+      "respuesta": "Multiplicás en cruz: 5 · 12 = 60 y 8 · 7 = 56. Como 60 es mayor, 5/8 es mayor.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-05",
+      "historial": [],
+      "plan": "numeros-5"
+    },
+    {
+      "id": "numeros-018",
+      "tema": "Números",
+      "pregunta": "¿Cuánto es 3⁻²?",
+      "respuesta": "1/9. El exponente negativo da vuelta la base; no hace negativo al resultado.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "numeros-6"
+    },
+    {
+      "id": "numeros-019",
+      "tema": "Números",
+      "pregunta": "¿Qué quiere decir 8^(2/3)?",
+      "respuesta": "Raíz cúbica de 8, elevada al cuadrado: 2² = 4. El de abajo es el índice y el de arriba, la potencia.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "numeros-6"
+    },
+    {
+      "id": "numeros-020",
+      "tema": "Números",
+      "pregunta": "¿Cómo se racionaliza 6/(2 + √3)?",
+      "respuesta": "Se multiplica arriba y abajo por el conjugado, 2 − √3. Abajo queda 4 − 3 = 1, sin raíces.",
+      "fuente": "estudios/comun/apuntes/2027-01-04_fracciones-y-racionalizar.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "numeros-6"
+    },
+    {
+      "id": "resolver-problemas-001",
+      "tema": "Resolver problemas",
+      "pregunta": "¿Cuáles son las etapas del pensamiento computacional?",
+      "respuesta": "Descomponer, reconocer patrones, abstraer, armar el algoritmo, evaluar y depurar, y resolver.",
+      "fuente": "estudios/comun/apuntes/2027-01-06_pensamiento-computacional-y-sucesiones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "problemas-1"
+    },
+    {
+      "id": "resolver-problemas-002",
+      "tema": "Resolver problemas",
+      "pregunta": "Una sucesión: ¿qué probás primero para descubrir la regla?",
+      "respuesta": "Las diferencias entre vecinos. Si son iguales, es aritmética. Si no, probás dividir (geométrica), mirar las diferencias de las diferencias o separar una sí y una no.",
+      "fuente": "estudios/comun/apuntes/2027-01-06_pensamiento-computacional-y-sucesiones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "problemas-1"
+    },
+    {
+      "id": "resolver-problemas-003",
+      "tema": "Resolver problemas",
+      "pregunta": "¿Cuál es el término 50 de 7, 11, 15, 19…?",
+      "respuesta": "203: 7 + 4 · 49. Se suma 49 veces, porque el primero ya lo tenés.",
+      "fuente": "estudios/comun/apuntes/2027-01-06_pensamiento-computacional-y-sucesiones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-07",
+      "historial": [],
+      "plan": "problemas-1"
+    },
+    {
+      "id": "resolver-problemas-004",
+      "tema": "Resolver problemas",
+      "pregunta": "El 32 % eran hombres y había 51 mujeres. ¿Cuántas personas hay?",
+      "respuesta": "75. Las 51 mujeres son el 68 % que queda: 51 ÷ 0,68 = 75.",
+      "fuente": "estudios/comun/apuntes/2027-01-08_razonamiento-y-acertijos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-09",
+      "historial": [],
+      "plan": "problemas-2"
+    },
+    {
+      "id": "resolver-problemas-005",
+      "tema": "Resolver problemas",
+      "pregunta": "Un campo triangular tiene 5 árboles por lado, contando los vértices. ¿Cuántos hay?",
+      "respuesta": "12: 3 · 5 son 15, pero cada vértice se contó dos veces, así que se restan 3.",
+      "fuente": "estudios/comun/apuntes/2027-01-08_razonamiento-y-acertijos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-09",
+      "historial": [],
+      "plan": "problemas-2"
+    },
+    {
+      "id": "resolver-problemas-006",
+      "tema": "Resolver problemas",
+      "pregunta": "Con bidones de 5 y 3 litros, ¿cómo medís 4?",
+      "respuesta": "Lleno el de 5 y paso 3: quedan 2. Vacío el de 3 y paso esos 2. Lleno el de 5 y completo el de 3, que necesita 1: quedan 4.",
+      "fuente": "estudios/comun/apuntes/2027-01-08_razonamiento-y-acertijos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-10",
+      "historial": [],
+      "plan": "problemas-3"
+    },
+    {
+      "id": "resolver-problemas-007",
+      "tema": "Resolver problemas",
+      "pregunta": "¿Qué dos cosas conviene escribir para resolver un acertijo de pasos?",
+      "respuesta": "El estado (cómo está todo ahora) y los movimientos posibles desde ahí.",
+      "fuente": "estudios/comun/apuntes/2027-01-08_razonamiento-y-acertijos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-10",
+      "historial": [],
+      "plan": "problemas-3"
+    },
+    {
+      "id": "oferta-y-demanda-001",
+      "tema": "Oferta y demanda",
+      "pregunta": "¿Qué es el punto de equilibrio entre oferta y demanda?",
+      "respuesta": "El precio al que se quiere comprar justo lo que se quiere vender. En el gráfico, donde se cortan las dos rectas.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md",
+      "creada": "2026-12-24",
+      "caja": 0,
       "proxima": "2027-01-22",
       "historial": [],
-      "dia": "2027-01-21"
+      "plan": "oferta-1"
+    },
+    {
+      "id": "oferta-y-demanda-002",
+      "tema": "Oferta y demanda",
+      "pregunta": "¿Cómo se calcula la utilidad?",
+      "respuesta": "Ingreso menos costo: U(q) = p · q − C(q). Si el precio baja con la cantidad, queda una parábola y el máximo está en el vértice.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-22",
+      "historial": [],
+      "plan": "oferta-1"
+    },
+    {
+      "id": "oferta-y-demanda-003",
+      "tema": "Oferta y demanda",
+      "pregunta": "En los gráficos de oferta y demanda, ¿qué va en el eje vertical?",
+      "respuesta": "El precio. La cantidad va en el horizontal.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-22",
+      "historial": [],
+      "plan": "oferta-1"
+    },
+    {
+      "id": "del-enunciado-a-la-ecuacion-001",
+      "tema": "Del enunciado a la ecuación",
+      "pregunta": "¿Cómo se escribe \"el doble de la suma de un número y 3\"?",
+      "respuesta": "2 · (x + 3). El paréntesis importa: 2x + 3 es \"la suma del doble de un número y 3\".",
+      "fuente": "estudios/comun/apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-23",
+      "historial": [],
+      "plan": "enunciado-1"
+    },
+    {
+      "id": "del-enunciado-a-la-ecuacion-002",
+      "tema": "Del enunciado a la ecuación",
+      "pregunta": "¿Qué es lo primero que escribís en un problema con ecuaciones?",
+      "respuesta": "Qué es la incógnita y en qué unidad está: \"x = la edad de Ana, en años\".",
+      "fuente": "estudios/comun/apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-23",
+      "historial": [],
+      "plan": "enunciado-1"
+    },
+    {
+      "id": "del-enunciado-a-la-ecuacion-003",
+      "tema": "Del enunciado a la ecuación",
+      "pregunta": "¿Cómo controlás si tradujiste bien una frase?",
+      "respuesta": "Probás con un número cualquiera: hacés la cuenta siguiendo la frase y siguiendo la fórmula, y tienen que dar lo mismo.",
+      "fuente": "estudios/comun/apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-23",
+      "historial": [],
+      "plan": "enunciado-1"
+    },
+    {
+      "id": "ecuaciones-001",
+      "tema": "Ecuaciones",
+      "pregunta": "¿Cuándo dos ecuaciones son equivalentes?",
+      "respuesta": "Cuando tienen exactamente las mismas soluciones.",
+      "fuente": "estudios/comun/apuntes/2027-01-26_ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-24",
+      "historial": [],
+      "plan": "ecuaciones-1"
+    },
+    {
+      "id": "ecuaciones-002",
+      "tema": "Ecuaciones",
+      "pregunta": "¿Por qué es peligroso dividir los dos lados por x?",
+      "respuesta": "Porque si x es 0 estás dividiendo por cero, y perdés esa solución. En x² = 5x, se perdería x = 0.",
+      "fuente": "estudios/comun/apuntes/2027-01-26_ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-24",
+      "historial": [],
+      "plan": "ecuaciones-1"
+    },
+    {
+      "id": "ecuaciones-003",
+      "tema": "Ecuaciones",
+      "pregunta": "¿Qué puede pasar al elevar al cuadrado los dos lados?",
+      "respuesta": "Pueden aparecer soluciones que no eran de la original. Por eso hay que verificar en la primera ecuación.",
+      "fuente": "estudios/comun/apuntes/2027-01-26_ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-24",
+      "historial": [],
+      "plan": "ecuaciones-1"
+    },
+    {
+      "id": "ecuaciones-004",
+      "tema": "Ecuaciones",
+      "pregunta": "¿Cuál es el último paso de un problema con ecuaciones?",
+      "respuesta": "Verificar en el enunciado (no solo en la ecuación) y contestar la pregunta con su unidad.",
+      "fuente": "estudios/comun/apuntes/2027-01-26_ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-26",
+      "historial": [],
+      "plan": "ecuaciones-2"
+    },
+    {
+      "id": "ecuaciones-005",
+      "tema": "Ecuaciones",
+      "pregunta": "Hoy A tiene el triple que B. ¿Cómo escribís las edades de hace 5 años?",
+      "respuesta": "Si B tiene x, A tiene 3x. Hace 5 años: x − 5 y 3x − 5. Se les resta a los dos.",
+      "fuente": "estudios/comun/apuntes/2027-01-26_ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-26",
+      "historial": [],
+      "plan": "ecuaciones-2"
+    },
+    {
+      "id": "proporcionalidad-001",
+      "tema": "Proporcionalidad",
+      "pregunta": "¿Cómo distinguís proporcionalidad directa de inversa?",
+      "respuesta": "Con la prueba del doble: si una se duplica y la otra también, es directa; si la otra baja a la mitad, inversa.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-27",
+      "historial": [],
+      "plan": "proporcionalidad-1"
+    },
+    {
+      "id": "proporcionalidad-002",
+      "tema": "Proporcionalidad",
+      "pregunta": "¿Qué se mantiene constante en cada una?",
+      "respuesta": "En la directa, el cociente y/x. En la inversa, el producto x · y.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-27",
+      "historial": [],
+      "plan": "proporcionalidad-1"
+    },
+    {
+      "id": "proporcionalidad-003",
+      "tema": "Proporcionalidad",
+      "pregunta": "4 personas tardan 6 días. ¿Cuánto tardan 8, al mismo ritmo?",
+      "respuesta": "3 días. Es inversa: 4 · 6 = 24, y 24 ÷ 8 = 3.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-27",
+      "historial": [],
+      "plan": "proporcionalidad-1"
+    },
+    {
+      "id": "proporcionalidad-004",
+      "tema": "Proporcionalidad",
+      "pregunta": "Un precio sube 10 % y después otro 10 %. ¿Cuánto subió en total?",
+      "respuesta": "21 %: se multiplica por 1,1 dos veces, y 1,1 · 1,1 = 1,21.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-28",
+      "historial": [],
+      "plan": "proporcionalidad-2"
+    },
+    {
+      "id": "proporcionalidad-005",
+      "tema": "Proporcionalidad",
+      "pregunta": "Algo sube 20 % y después baja 20 %. ¿Vuelve al precio original?",
+      "respuesta": "No: 1,2 · 0,8 = 0,96. Queda 4 % más barato, porque la baja se calcula sobre un número más grande.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-28",
+      "historial": [],
+      "plan": "proporcionalidad-2"
+    },
+    {
+      "id": "proporcionalidad-006",
+      "tema": "Proporcionalidad",
+      "pregunta": "Una tasa pasa de 10 % a 12 %. ¿Cuánto subió?",
+      "respuesta": "2 puntos porcentuales, que son un aumento del 20 %.",
+      "fuente": "estudios/comun/apuntes/2027-01-29_proporcionalidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-28",
+      "historial": [],
+      "plan": "proporcionalidad-2"
+    },
+    {
+      "id": "inecuaciones-001",
+      "tema": "Inecuaciones",
+      "pregunta": "¿Cuándo se da vuelta el signo de una inecuación?",
+      "respuesta": "Al multiplicar o dividir los dos lados por un número negativo.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "inecuaciones-1"
+    },
+    {
+      "id": "inecuaciones-002",
+      "tema": "Inecuaciones",
+      "pregunta": "¿Cómo se escriben \"al menos 10\" y \"como máximo 10\"?",
+      "respuesta": "Al menos: x ≥ 10. Como máximo: x ≤ 10.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "inecuaciones-1"
+    },
+    {
+      "id": "inecuaciones-003",
+      "tema": "Inecuaciones",
+      "pregunta": "¿Cómo controlás la solución de una inecuación?",
+      "respuesta": "Probás un número de adentro, que tiene que cumplir, y uno de afuera, que no.",
+      "fuente": "estudios/LAyGD/ingreso/apuntes/2027-01-31_inecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "inecuaciones-1"
+    },
+    {
+      "id": "sistemas-de-ecuaciones-001",
+      "tema": "Sistemas de ecuaciones",
+      "pregunta": "¿Qué significa la solución de un sistema de 2 × 2 en el gráfico?",
+      "respuesta": "El punto donde se cortan las dos rectas: el único que está en las dos.",
+      "fuente": "estudios/comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-30",
+      "historial": [],
+      "plan": "sistemas-1"
+    },
+    {
+      "id": "sistemas-de-ecuaciones-002",
+      "tema": "Sistemas de ecuaciones",
+      "pregunta": "¿Cuándo conviene sustitución y cuándo reducción?",
+      "respuesta": "Sustitución, si una incógnita ya está sola o es fácil de despejar. Reducción, si al sumar o restar las ecuaciones se va una incógnita.",
+      "fuente": "estudios/comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-30",
+      "historial": [],
+      "plan": "sistemas-1"
+    },
+    {
+      "id": "sistemas-de-ecuaciones-003",
+      "tema": "Sistemas de ecuaciones",
+      "pregunta": "Al resolver un sistema llegás a 0 = 5. ¿Qué significa?",
+      "respuesta": "Que no tiene solución: las rectas son paralelas.",
+      "fuente": "estudios/comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sistemas-2"
+    },
+    {
+      "id": "sistemas-de-ecuaciones-004",
+      "tema": "Sistemas de ecuaciones",
+      "pregunta": "Al resolver un sistema llegás a 0 = 0. ¿Qué significa?",
+      "respuesta": "Que tiene infinitas soluciones: las dos ecuaciones son la misma recta.",
+      "fuente": "estudios/comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sistemas-2"
+    },
+    {
+      "id": "sistemas-de-ecuaciones-005",
+      "tema": "Sistemas de ecuaciones",
+      "pregunta": "En un corral hay 50 cabezas y 134 patas, entre gallinas y conejos. ¿Qué sistema escribís?",
+      "respuesta": "g + c = 50 y 2g + 4c = 134. Da 33 gallinas y 17 conejos.",
+      "fuente": "estudios/comun/apuntes/2027-02-02_sistemas-de-ecuaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sistemas-2"
+    },
+    {
+      "id": "sql-iv-001",
+      "tema": "SQL IV",
+      "pregunta": "¿Qué diferencia hay entre PRIMARY KEY y UNIQUE?",
+      "respuesta": "Las dos prohíben repetidos. La clave primaria además no puede estar vacía y hay una sola por tabla.",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "sql-11"
+    },
+    {
+      "id": "sql-iv-002",
+      "tema": "SQL IV",
+      "pregunta": "¿Para qué sirve REFERENCES en un CREATE TABLE?",
+      "respuesta": "Crea una clave foránea: el valor tiene que existir en la otra tabla. En SQLite hay que encenderlas con PRAGMA foreign_keys = ON.",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "sql-11"
+    },
+    {
+      "id": "sql-iv-003",
+      "tema": "SQL IV",
+      "pregunta": "¿Qué regla usás para que los minutos sean siempre mayores que 0?",
+      "respuesta": "CHECK (minutos > 0).",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-29",
+      "historial": [],
+      "plan": "sql-11"
+    },
+    {
+      "id": "sql-iv-004",
+      "tema": "SQL IV",
+      "pregunta": "¿Qué hace UPDATE sesiones SET minutos = 60; ?",
+      "respuesta": "Pone 60 en TODAS las filas, porque no tiene WHERE.",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-30",
+      "historial": [],
+      "plan": "sql-12"
+    },
+    {
+      "id": "sql-iv-005",
+      "tema": "SQL IV",
+      "pregunta": "¿Qué hacés siempre antes de un DELETE?",
+      "respuesta": "Un SELECT con el mismo WHERE, para ver qué filas se van a borrar.",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-30",
+      "historial": [],
+      "plan": "sql-12"
+    },
+    {
+      "id": "sql-iv-006",
+      "tema": "SQL IV",
+      "pregunta": "¿Qué diferencia hay entre DELETE FROM t y DROP TABLE t?",
+      "respuesta": "DELETE borra las filas y deja la tabla vacía. DROP hace desaparecer la tabla entera.",
+      "fuente": "estudios/comun/apuntes/2027-01-28_sql-crear-tablas-y-modificar-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-30",
+      "historial": [],
+      "plan": "sql-12"
+    },
+    {
+      "id": "sql-v-001",
+      "tema": "SQL V",
+      "pregunta": "¿Por qué no se puede escribir WHERE minutos > AVG(minutos)?",
+      "respuesta": "Porque el WHERE mira fila por fila, antes de que exista el promedio. Va en una subconsulta: (SELECT AVG(minutos) FROM sesiones).",
+      "fuente": "estudios/comun/apuntes/2027-01-30_sql-subconsultas-y-cte.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sql-13"
+    },
+    {
+      "id": "sql-v-002",
+      "tema": "SQL V",
+      "pregunta": "¿Qué pasa con NOT IN si la lista tiene un NULL?",
+      "respuesta": "Devuelve cero filas. NOT EXISTS no tiene ese problema.",
+      "fuente": "estudios/comun/apuntes/2027-01-30_sql-subconsultas-y-cte.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sql-13"
+    },
+    {
+      "id": "sql-v-003",
+      "tema": "SQL V",
+      "pregunta": "¿Qué necesita siempre una subconsulta en el FROM?",
+      "respuesta": "Un alias, porque hace de tabla: FROM (SELECT …) AS por_dia.",
+      "fuente": "estudios/comun/apuntes/2027-01-30_sql-subconsultas-y-cte.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-01-31",
+      "historial": [],
+      "plan": "sql-13"
+    },
+    {
+      "id": "sql-v-004",
+      "tema": "SQL V",
+      "pregunta": "¿Qué es una CTE?",
+      "respuesta": "Una consulta con nombre, escrita arriba con WITH, que se usa abajo como si fuera una tabla.",
+      "fuente": "estudios/comun/apuntes/2027-01-30_sql-subconsultas-y-cte.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-02",
+      "historial": [],
+      "plan": "sql-14"
+    },
+    {
+      "id": "sql-v-005",
+      "tema": "SQL V",
+      "pregunta": "¿Cuándo preferís una CTE a una subconsulta?",
+      "respuesta": "Cuando hay varios pasos, cuando usás el mismo paso dos veces o cuando lo va a leer otra persona.",
+      "fuente": "estudios/comun/apuntes/2027-01-30_sql-subconsultas-y-cte.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-02",
+      "historial": [],
+      "plan": "sql-14"
+    },
+    {
+      "id": "probabilidad-001",
+      "tema": "Probabilidad",
+      "pregunta": "¿Cuándo vale \"casos favorables sobre casos posibles\"?",
+      "respuesta": "Solo si todos los casos son igual de probables.",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-02",
+      "historial": [],
+      "plan": "probabilidad-1"
+    },
+    {
+      "id": "probabilidad-002",
+      "tema": "Probabilidad",
+      "pregunta": "¿Cómo calculás la probabilidad de \"al menos uno\"?",
+      "respuesta": "Con el complemento: 1 menos la probabilidad de ninguno.",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-02",
+      "historial": [],
+      "plan": "probabilidad-1"
+    },
+    {
+      "id": "probabilidad-003",
+      "tema": "Probabilidad",
+      "pregunta": "En P(A o B), ¿por qué se resta P(A y B)?",
+      "respuesta": "Porque lo que está en los dos se contó dos veces.",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-02",
+      "historial": [],
+      "plan": "probabilidad-1"
+    },
+    {
+      "id": "probabilidad-004",
+      "tema": "Probabilidad",
+      "pregunta": "¿Qué quiere decir P(A | B)?",
+      "respuesta": "La probabilidad de A sabiendo que pasó B. El total pasa a ser solo B: P(A y B) ÷ P(B).",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-03",
+      "historial": [],
+      "plan": "probabilidad-2"
+    },
+    {
+      "id": "probabilidad-005",
+      "tema": "Probabilidad",
+      "pregunta": "Salieron 5 caras seguidas. ¿Es más probable que ahora salga ceca?",
+      "respuesta": "No: cada tiro es independiente. Sigue siendo 1/2.",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-03",
+      "historial": [],
+      "plan": "probabilidad-2"
+    },
+    {
+      "id": "probabilidad-006",
+      "tema": "Probabilidad",
+      "pregunta": "¿Dos eventos mutuamente excluyentes son independientes?",
+      "respuesta": "No. Si pasó uno, sabés que el otro no pasó: uno cambia al otro.",
+      "fuente": "estudios/comun/apuntes/2027-02-01_probabilidad-basica.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-03",
+      "historial": [],
+      "plan": "probabilidad-2"
+    },
+    {
+      "id": "vida-universitaria-001",
+      "tema": "Vida universitaria",
+      "pregunta": "¿Qué diferencia hay entre regularizar y promocionar?",
+      "respuesta": "Regularizar: cumpliste la cursada, pero falta el final. Promocionar: aprobaste sin final.",
+      "fuente": "estudios/comun/apuntes/2027-02-03_estudiar-en-la-universidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-04",
+      "historial": [],
+      "plan": "vida-1"
+    },
+    {
+      "id": "vida-universitaria-002",
+      "tema": "Vida universitaria",
+      "pregunta": "¿Dónde dice cómo se aprueba una materia?",
+      "respuesta": "En el programa de la materia, en las condiciones de aprobación.",
+      "fuente": "estudios/comun/apuntes/2027-02-03_estudiar-en-la-universidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-04",
+      "historial": [],
+      "plan": "vida-1"
+    },
+    {
+      "id": "vida-universitaria-003",
+      "tema": "Vida universitaria",
+      "pregunta": "¿Qué son las correlativas?",
+      "respuesta": "Las materias que necesitás tener antes de poder cursar o rendir otra.",
+      "fuente": "estudios/comun/apuntes/2027-02-03_estudiar-en-la-universidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-04",
+      "historial": [],
+      "plan": "vida-1"
+    },
+    {
+      "id": "combinatoria-001",
+      "tema": "Combinatoria",
+      "pregunta": "¿Qué dos preguntas te hacés en un problema de conteo?",
+      "respuesta": "¿Importa el orden? y ¿se puede repetir?",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-12",
+      "historial": [],
+      "plan": "contar-1"
+    },
+    {
+      "id": "combinatoria-002",
+      "tema": "Combinatoria",
+      "pregunta": "¿De cuántas maneras se ordenan las letras de CASA?",
+      "respuesta": "12: 4! ÷ 2!, porque la A está dos veces.",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-12",
+      "historial": [],
+      "plan": "contar-1"
+    },
+    {
+      "id": "combinatoria-003",
+      "tema": "Combinatoria",
+      "pregunta": "¿Cuándo se multiplica y cuándo se suma al contar?",
+      "respuesta": "Si elegís una cosa y después otra, se multiplica. Si elegís una o la otra, se suma.",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-12",
+      "historial": [],
+      "plan": "contar-1"
+    },
+    {
+      "id": "combinatoria-004",
+      "tema": "Combinatoria",
+      "pregunta": "¿Por qué en las combinaciones se divide por r!?",
+      "respuesta": "Porque el orden no importa, y cada grupo se había contado una vez por cada orden posible: r! veces.",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-13",
+      "historial": [],
+      "plan": "contar-2"
+    },
+    {
+      "id": "combinatoria-005",
+      "tema": "Combinatoria",
+      "pregunta": "¿Cómo se arma el triángulo de Pascal y para qué sirve?",
+      "respuesta": "Cada número es la suma de los dos de arriba. La fila n da los coeficientes de (a + b)ⁿ.",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-13",
+      "historial": [],
+      "plan": "contar-2"
+    },
+    {
+      "id": "combinatoria-006",
+      "tema": "Combinatoria",
+      "pregunta": "¿Qué tres propiedades tiene una relación de equivalencia?",
+      "respuesta": "Reflexiva, simétrica y transitiva. Parte el conjunto en grupos.",
+      "fuente": "estudios/comun/apuntes/2027-02-11_combinatoria-y-relaciones.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-13",
+      "historial": [],
+      "plan": "contar-2"
+    },
+    {
+      "id": "python-001",
+      "tema": "Python",
+      "pregunta": "En Python, ¿qué diferencia hay entre = y ==?",
+      "respuesta": "= guarda un valor en una variable. == pregunta si dos valores son iguales.",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-14",
+      "historial": [],
+      "plan": "algoritmos-1"
+    },
+    {
+      "id": "python-002",
+      "tema": "Python",
+      "pregunta": "¿Qué dan 17 // 5 y 17 % 5?",
+      "respuesta": "3 (el cociente entero) y 2 (el resto).",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-14",
+      "historial": [],
+      "plan": "algoritmos-1"
+    },
+    {
+      "id": "python-003",
+      "tema": "Python",
+      "pregunta": "¿Qué tipo de dato devuelve siempre input()?",
+      "respuesta": "Texto (str). Para hacer cuentas se convierte: int(input(…)).",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-14",
+      "historial": [],
+      "plan": "algoritmos-1"
+    },
+    {
+      "id": "python-004",
+      "tema": "Python",
+      "pregunta": "¿Qué números da range(1, 6)?",
+      "respuesta": "1, 2, 3, 4 y 5. El último no entra.",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-20",
+      "historial": [],
+      "plan": "algoritmos-2"
+    },
+    {
+      "id": "python-005",
+      "tema": "Python",
+      "pregunta": "¿Cuándo usás for y cuándo while?",
+      "respuesta": "for, cuando recorrés algo que ya tenés. while, cuando no sabés cuántas vueltas van a ser.",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-20",
+      "historial": [],
+      "plan": "algoritmos-2"
+    },
+    {
+      "id": "python-006",
+      "tema": "Python",
+      "pregunta": "¿Qué es una prueba de escritorio?",
+      "respuesta": "Seguir el programa con lápiz, anotando cuánto vale cada variable en cada paso.",
+      "fuente": "estudios/comun/apuntes/2027-02-13_algoritmos-y-python.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-20",
+      "historial": [],
+      "plan": "algoritmos-2"
+    },
+    {
+      "id": "python-007",
+      "tema": "Python",
+      "pregunta": "¿Qué diferencia hay entre return y print?",
+      "respuesta": "return entrega el resultado para seguir usándolo. print solo lo muestra en la pantalla.",
+      "fuente": "estudios/comun/apuntes/2027-02-26_funciones-y-recursividad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-27",
+      "historial": [],
+      "plan": "funciones-py-1"
+    },
+    {
+      "id": "python-008",
+      "tema": "Python",
+      "pregunta": "¿Qué dos partes tiene siempre una función recursiva?",
+      "respuesta": "El caso base, que frena, y el caso recursivo, que se llama con algo más chico.",
+      "fuente": "estudios/comun/apuntes/2027-02-26_funciones-y-recursividad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-27",
+      "historial": [],
+      "plan": "funciones-py-1"
+    },
+    {
+      "id": "python-009",
+      "tema": "Python",
+      "pregunta": "¿Qué diferencia hay entre una pila y una cola?",
+      "respuesta": "En la pila, el último que entra sale primero (deshacer). En la cola, el primero que entra sale primero (turnos).",
+      "fuente": "estudios/comun/apuntes/2027-03-05_estructuras-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-06",
+      "historial": [],
+      "plan": "estructuras-1"
+    },
+    {
+      "id": "python-010",
+      "tema": "Python",
+      "pregunta": "a = [1, 2]; b = a; b.append(3). ¿Cuánto vale a?",
+      "respuesta": "[1, 2, 3]: son dos nombres para la misma lista. Para copiar: b = a.copy().",
+      "fuente": "estudios/comun/apuntes/2027-03-05_estructuras-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-06",
+      "historial": [],
+      "plan": "estructuras-1"
+    },
+    {
+      "id": "python-011",
+      "tema": "Python",
+      "pregunta": "¿Cuándo usás un diccionario?",
+      "respuesta": "Cuando querés buscar un valor por su nombre o clave, como en una agenda.",
+      "fuente": "estudios/comun/apuntes/2027-03-05_estructuras-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-06",
+      "historial": [],
+      "plan": "estructuras-1"
+    },
+    {
+      "id": "vectores-001",
+      "tema": "Vectores",
+      "pregunta": "¿Cómo se calcula el vector que va del punto A al B?",
+      "respuesta": "Llegada menos salida: B − A, componente por componente.",
+      "fuente": "estudios/comun/apuntes/2027-02-15_vectores.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-16",
+      "historial": [],
+      "plan": "vectores-1"
+    },
+    {
+      "id": "vectores-002",
+      "tema": "Vectores",
+      "pregunta": "¿Cuánto mide el vector (3; 4)?",
+      "respuesta": "5: √(9 + 16), por Pitágoras.",
+      "fuente": "estudios/comun/apuntes/2027-02-15_vectores.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-16",
+      "historial": [],
+      "plan": "vectores-1"
+    },
+    {
+      "id": "vectores-003",
+      "tema": "Vectores",
+      "pregunta": "¿Qué te dice el signo del producto escalar?",
+      "respuesta": "Positivo: apuntan parecido. Cero: son perpendiculares. Negativo: apuntan para lados opuestos.",
+      "fuente": "estudios/comun/apuntes/2027-02-15_vectores.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-17",
+      "historial": [],
+      "plan": "vectores-2"
+    },
+    {
+      "id": "vectores-004",
+      "tema": "Vectores",
+      "pregunta": "¿El producto escalar da un número o un vector?",
+      "respuesta": "Un número. El que da un vector (perpendicular a los dos, en 3D) es el producto vectorial.",
+      "fuente": "estudios/comun/apuntes/2027-02-15_vectores.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-17",
+      "historial": [],
+      "plan": "vectores-2"
+    },
+    {
+      "id": "rectas-y-planos-001",
+      "tema": "Rectas y planos",
+      "pregunta": "¿Qué dos datos alcanzan para describir una recta?",
+      "respuesta": "Un punto por donde pasa y un vector de dirección.",
+      "fuente": "estudios/comun/apuntes/2027-02-22_rectas-y-planos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-23",
+      "historial": [],
+      "plan": "rectas-1"
+    },
+    {
+      "id": "rectas-y-planos-002",
+      "tema": "Rectas y planos",
+      "pregunta": "Una recta tiene pendiente 2. ¿Qué pendiente tiene una perpendicular?",
+      "respuesta": "−1/2: el producto de las dos pendientes es −1.",
+      "fuente": "estudios/comun/apuntes/2027-02-22_rectas-y-planos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-23",
+      "historial": [],
+      "plan": "rectas-1"
+    },
+    {
+      "id": "rectas-y-planos-003",
+      "tema": "Rectas y planos",
+      "pregunta": "En el plano 2x − y + 3z = 8, ¿cuál es el vector normal?",
+      "respuesta": "(2; −1; 3): los coeficientes de x, y, z. Es perpendicular al plano.",
+      "fuente": "estudios/comun/apuntes/2027-02-22_rectas-y-planos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-24",
+      "historial": [],
+      "plan": "rectas-2"
+    },
+    {
+      "id": "rectas-y-planos-004",
+      "tema": "Rectas y planos",
+      "pregunta": "¿Cómo se cortan, en general, dos planos?",
+      "respuesta": "En una recta. Por eso 2 ecuaciones con 3 incógnitas suelen tener infinitas soluciones.",
+      "fuente": "estudios/comun/apuntes/2027-02-22_rectas-y-planos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-24",
+      "historial": [],
+      "plan": "rectas-2"
+    },
+    {
+      "id": "limites-001",
+      "tema": "Límites",
+      "pregunta": "¿Qué pregunta responde un límite?",
+      "respuesta": "A qué valor se va acercando la función cuando x se acerca a un punto. No importa qué pasa justo en el punto.",
+      "fuente": "estudios/comun/apuntes/2027-02-17_limites-y-continuidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-18",
+      "historial": [],
+      "plan": "limites-1"
+    },
+    {
+      "id": "limites-002",
+      "tema": "Límites",
+      "pregunta": "Un límite te da 0/0. ¿Qué hacés?",
+      "respuesta": "Es una indeterminación: todavía no terminó. Factorizás y simplificás, o multiplicás por el conjugado.",
+      "fuente": "estudios/comun/apuntes/2027-02-17_limites-y-continuidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-18",
+      "historial": [],
+      "plan": "limites-1"
+    },
+    {
+      "id": "limites-003",
+      "tema": "Límites",
+      "pregunta": "¿Qué tres condiciones cumple una función continua en un punto?",
+      "respuesta": "Existe el valor en el punto, existe el límite y los dos son iguales.",
+      "fuente": "estudios/comun/apuntes/2027-02-17_limites-y-continuidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-19",
+      "historial": [],
+      "plan": "limites-2"
+    },
+    {
+      "id": "limites-004",
+      "tema": "Límites",
+      "pregunta": "¿Cuándo no existe el límite en un punto?",
+      "respuesta": "Por ejemplo, cuando por la izquierda y por la derecha se acerca a valores distintos: hay un salto.",
+      "fuente": "estudios/comun/apuntes/2027-02-17_limites-y-continuidad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-19",
+      "historial": [],
+      "plan": "limites-2"
+    },
+    {
+      "id": "derivadas-001",
+      "tema": "Derivadas",
+      "pregunta": "¿Qué mide la derivada en un punto?",
+      "respuesta": "Qué tan rápido cambia la función en ese instante. En el gráfico, la pendiente de la recta tangente.",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-25",
+      "historial": [],
+      "plan": "derivadas-1"
+    },
+    {
+      "id": "derivadas-002",
+      "tema": "Derivadas",
+      "pregunta": "T(t) es la temperatura y T′(3) = −2. ¿Qué significa?",
+      "respuesta": "Que a las 3 horas está bajando 2 grados por hora.",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-25",
+      "historial": [],
+      "plan": "derivadas-1"
+    },
+    {
+      "id": "derivadas-003",
+      "tema": "Derivadas",
+      "pregunta": "¿Cuál es la derivada de xⁿ?",
+      "respuesta": "n · xⁿ⁻¹. Por ejemplo, la de x³ es 3x².",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-26",
+      "historial": [],
+      "plan": "derivadas-2"
+    },
+    {
+      "id": "derivadas-004",
+      "tema": "Derivadas",
+      "pregunta": "¿Cómo se deriva (x² + 1)⁴?",
+      "respuesta": "Con la regla de la cadena: 4(x² + 1)³ · 2x = 8x(x² + 1)³.",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-26",
+      "historial": [],
+      "plan": "derivadas-2"
+    },
+    {
+      "id": "derivadas-005",
+      "tema": "Derivadas",
+      "pregunta": "¿Dónde buscás los máximos y mínimos de una función?",
+      "respuesta": "Donde la derivada es 0 o no existe, y en los extremos del intervalo.",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-04",
+      "historial": [],
+      "plan": "derivadas-3"
+    },
+    {
+      "id": "derivadas-006",
+      "tema": "Derivadas",
+      "pregunta": "¿Derivada 0 asegura un máximo o un mínimo?",
+      "respuesta": "No: en x³, la derivada en 0 es 0 y la función sigue creciendo. Hay que mirar si cambia el signo, o la segunda derivada.",
+      "fuente": "estudios/comun/apuntes/2027-02-24_derivadas.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-04",
+      "historial": [],
+      "plan": "derivadas-3"
+    },
+    {
+      "id": "modelo-logistico-001",
+      "tema": "Modelo logístico",
+      "pregunta": "¿Qué le agrega el modelo logístico al exponencial?",
+      "respuesta": "Un techo, K (la capacidad de carga). Al principio crecen casi igual; después el logístico se frena.",
+      "fuente": "estudios/comun/apuntes/2027-03-04_poblaciones-y-modelo-logistico.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-05",
+      "historial": [],
+      "plan": "crecimiento-1"
+    },
+    {
+      "id": "modelo-logistico-002",
+      "tema": "Modelo logístico",
+      "pregunta": "¿En qué momento crece más rápido una población logística?",
+      "respuesta": "Cuando llega a la mitad del techo, K/2.",
+      "fuente": "estudios/comun/apuntes/2027-03-04_poblaciones-y-modelo-logistico.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-05",
+      "historial": [],
+      "plan": "crecimiento-1"
+    },
+    {
+      "id": "integrales-001",
+      "tema": "Integrales",
+      "pregunta": "¿Qué calcula una integral definida?",
+      "respuesta": "Lo que se acumula entre dos valores. En el gráfico, el área bajo la curva, con signo negativo si está debajo del eje.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_integrales.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-17",
+      "historial": [],
+      "plan": "integrales-1"
+    },
+    {
+      "id": "integrales-002",
+      "tema": "Integrales",
+      "pregunta": "¿Cómo se aproxima el área bajo una curva?",
+      "respuesta": "Con rectángulos finitos: se suman base por altura. Cuantos más, mejor.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_integrales.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-17",
+      "historial": [],
+      "plan": "integrales-1"
+    },
+    {
+      "id": "integrales-003",
+      "tema": "Integrales",
+      "pregunta": "¿Qué dice la regla de Barrow?",
+      "respuesta": "La integral de f entre a y b es F(b) − F(a), donde F es una función cuya derivada es f.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_integrales.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-18",
+      "historial": [],
+      "plan": "integrales-2"
+    },
+    {
+      "id": "integrales-004",
+      "tema": "Integrales",
+      "pregunta": "¿Por qué se agrega + C en una integral indefinida?",
+      "respuesta": "Porque al derivar, las constantes desaparecen: x² + 1 y x² + 7 tienen la misma derivada.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_integrales.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-18",
+      "historial": [],
+      "plan": "integrales-2"
+    },
+    {
+      "id": "variables-aleatorias-001",
+      "tema": "Variables aleatorias",
+      "pregunta": "¿Qué es el valor esperado?",
+      "respuesta": "El promedio a la larga: cada valor por su probabilidad, todo sumado. Puede no ser un valor posible: el de un dado es 3,5.",
+      "fuente": "estudios/comun/apuntes/2027-02-20_variables-aleatorias.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-21",
+      "historial": [],
+      "plan": "aleatorias-1"
+    },
+    {
+      "id": "variables-aleatorias-002",
+      "tema": "Variables aleatorias",
+      "pregunta": "¿Qué cuenta una variable binomial?",
+      "respuesta": "Los aciertos en n intentos independientes, siempre con la misma probabilidad p. Su media es n · p.",
+      "fuente": "estudios/comun/apuntes/2027-02-20_variables-aleatorias.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-21",
+      "historial": [],
+      "plan": "aleatorias-1"
+    },
+    {
+      "id": "variables-aleatorias-003",
+      "tema": "Variables aleatorias",
+      "pregunta": "¿Qué dice la regla 68-95-99,7?",
+      "respuesta": "En una normal, cerca del 68 % está a 1 desvío de la media, el 95 % a 2 y el 99,7 % a 3.",
+      "fuente": "estudios/comun/apuntes/2027-02-20_variables-aleatorias.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-28",
+      "historial": [],
+      "plan": "aleatorias-2"
+    },
+    {
+      "id": "variables-aleatorias-004",
+      "tema": "Variables aleatorias",
+      "pregunta": "¿Para qué sirve el puntaje z?",
+      "respuesta": "Dice a cuántos desvíos de la media está un valor: (x − media) ÷ desvío. Sirve para comparar escalas distintas.",
+      "fuente": "estudios/comun/apuntes/2027-02-20_variables-aleatorias.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-02-28",
+      "historial": [],
+      "plan": "aleatorias-2"
+    },
+    {
+      "id": "estimacion-001",
+      "tema": "Estimación",
+      "pregunta": "¿Qué quiere decir \"95 % de confianza\"?",
+      "respuesta": "Que si repitieras el estudio muchas veces, cerca de 95 de cada 100 intervalos contendrían el valor verdadero.",
+      "fuente": "estudios/comun/apuntes/2027-03-06_estimacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-07",
+      "historial": [],
+      "plan": "estimacion-1"
+    },
+    {
+      "id": "estimacion-002",
+      "tema": "Estimación",
+      "pregunta": "¿Cuántos datos más hacen falta para bajar el error a la mitad?",
+      "respuesta": "Cuatro veces más, porque el error se divide por la raíz de n.",
+      "fuente": "estudios/comun/apuntes/2027-03-06_estimacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-07",
+      "historial": [],
+      "plan": "estimacion-1"
+    },
+    {
+      "id": "estimacion-003",
+      "tema": "Estimación",
+      "pregunta": "¿Una muestra muy grande arregla un sesgo?",
+      "respuesta": "No. Miles de respuestas del lugar equivocado siguen siendo del lugar equivocado.",
+      "fuente": "estudios/comun/apuntes/2027-03-06_estimacion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-07",
+      "historial": [],
+      "plan": "estimacion-1"
+    },
+    {
+      "id": "regresion-001",
+      "tema": "Regresión",
+      "pregunta": "¿Qué te dice r, el coeficiente de correlación?",
+      "respuesta": "Qué tan fuerte es la relación lineal, de −1 a 1. El signo da la dirección y el tamaño, la fuerza.",
+      "fuente": "estudios/comun/apuntes/2027-03-18_correlacion-y-regresion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-19",
+      "historial": [],
+      "plan": "regresion-1"
+    },
+    {
+      "id": "regresion-002",
+      "tema": "Regresión",
+      "pregunta": "Dos variables suben juntas. ¿Una causa la otra?",
+      "respuesta": "No necesariamente. Puede haber una variable oculta: helados y ahogamientos suben por el calor.",
+      "fuente": "estudios/comun/apuntes/2027-03-18_correlacion-y-regresion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-19",
+      "historial": [],
+      "plan": "regresion-1"
+    },
+    {
+      "id": "regresion-003",
+      "tema": "Regresión",
+      "pregunta": "¿Qué es extrapolar y por qué es riesgoso?",
+      "respuesta": "Predecir fuera del rango de los datos: no sabés si la relación sigue igual ahí.",
+      "fuente": "estudios/comun/apuntes/2027-03-18_correlacion-y-regresion.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-19",
+      "historial": [],
+      "plan": "regresion-1"
+    },
+    {
+      "id": "metodo-de-gauss-001",
+      "tema": "Método de Gauss",
+      "pregunta": "¿Qué tres operaciones podés hacer con las filas en Gauss?",
+      "respuesta": "Intercambiar dos, multiplicar una por un número distinto de 0 y sumarle a una un múltiplo de otra.",
+      "fuente": "estudios/comun/apuntes/2027-03-01_metodo-de-gauss.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-02",
+      "historial": [],
+      "plan": "gauss-1"
+    },
+    {
+      "id": "metodo-de-gauss-002",
+      "tema": "Método de Gauss",
+      "pregunta": "¿Qué buscás con el método de Gauss?",
+      "respuesta": "Una escalera de ceros abajo a la izquierda. La última ecuación queda con una sola incógnita, y de ahí se vuelve para arriba.",
+      "fuente": "estudios/comun/apuntes/2027-03-01_metodo-de-gauss.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-02",
+      "historial": [],
+      "plan": "gauss-1"
+    },
+    {
+      "id": "metodo-de-gauss-003",
+      "tema": "Método de Gauss",
+      "pregunta": "Después de Gauss, la última fila queda 0 0 0 = 5. ¿Qué tipo de sistema es?",
+      "respuesta": "Incompatible: no tiene solución, porque 0 no es 5.",
+      "fuente": "estudios/comun/apuntes/2027-03-01_metodo-de-gauss.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-03",
+      "historial": [],
+      "plan": "gauss-2"
+    },
+    {
+      "id": "metodo-de-gauss-004",
+      "tema": "Método de Gauss",
+      "pregunta": "¿Y si queda 0 0 0 = 0?",
+      "respuesta": "Esa ecuación sobraba. Con menos ecuaciones útiles que incógnitas, y sin contradicciones, hay infinitas soluciones.",
+      "fuente": "estudios/comun/apuntes/2027-03-01_metodo-de-gauss.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-03",
+      "historial": [],
+      "plan": "gauss-2"
+    },
+    {
+      "id": "matrices-001",
+      "tema": "Matrices",
+      "pregunta": "¿Cuándo se pueden multiplicar dos matrices?",
+      "respuesta": "Cuando las columnas de la primera son tantas como las filas de la segunda. (2 × 3)(3 × 4) da una de 2 × 4.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_matrices-y-determinantes.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-17",
+      "historial": [],
+      "plan": "matrices-1"
+    },
+    {
+      "id": "matrices-002",
+      "tema": "Matrices",
+      "pregunta": "¿A · B es igual a B · A en matrices?",
+      "respuesta": "En general, no.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_matrices-y-determinantes.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-17",
+      "historial": [],
+      "plan": "matrices-1"
+    },
+    {
+      "id": "matrices-003",
+      "tema": "Matrices",
+      "pregunta": "¿Cómo se calcula el determinante de una matriz de 2 × 2?",
+      "respuesta": "Con filas (a, b) y (c, d): a · d − b · c.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_matrices-y-determinantes.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-18",
+      "historial": [],
+      "plan": "matrices-2"
+    },
+    {
+      "id": "matrices-004",
+      "tema": "Matrices",
+      "pregunta": "¿Qué significa que el determinante sea 0?",
+      "respuesta": "Que la matriz no tiene inversa: una fila depende de las otras, y el sistema no tiene solución única.",
+      "fuente": "estudios/comun/apuntes/2027-03-16_matrices-y-determinantes.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-18",
+      "historial": [],
+      "plan": "matrices-2"
+    },
+    {
+      "id": "espacios-vectoriales-001",
+      "tema": "Espacios vectoriales",
+      "pregunta": "¿Qué es una base de un espacio vectorial?",
+      "respuesta": "Un conjunto de vectores que genera todo y donde ninguno sobra (son independientes).",
+      "fuente": "estudios/comun/apuntes/2027-03-18_espacios-vectoriales-y-valores-propios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-19",
+      "historial": [],
+      "plan": "espacios-1"
+    },
+    {
+      "id": "espacios-vectoriales-002",
+      "tema": "Espacios vectoriales",
+      "pregunta": "¿Qué es un vector propio de una matriz?",
+      "respuesta": "Uno distinto de cero que no cambia de dirección al transformarlo: A · v = λ · v. El λ es el valor propio.",
+      "fuente": "estudios/comun/apuntes/2027-03-18_espacios-vectoriales-y-valores-propios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-19",
+      "historial": [],
+      "plan": "espacios-1"
+    },
+    {
+      "id": "numeros-complejos-001",
+      "tema": "Números complejos",
+      "pregunta": "¿Cuánto vale i²?",
+      "respuesta": "−1. Así, x² = −1 tiene solución.",
+      "fuente": "estudios/comun/apuntes/2027-03-19_numeros-complejos-y-polinomios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-20",
+      "historial": [],
+      "plan": "complejos-1"
+    },
+    {
+      "id": "numeros-complejos-002",
+      "tema": "Números complejos",
+      "pregunta": "¿Cómo se dividen dos números complejos?",
+      "respuesta": "Se multiplica arriba y abajo por el conjugado del de abajo, que cambia el signo de la parte imaginaria.",
+      "fuente": "estudios/comun/apuntes/2027-03-19_numeros-complejos-y-polinomios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-20",
+      "historial": [],
+      "plan": "complejos-1"
+    },
+    {
+      "id": "polinomios-001",
+      "tema": "Polinomios",
+      "pregunta": "¿Cuál es el resto de dividir P(x) por (x − 2)?",
+      "respuesta": "P(2). Es el teorema del resto: no hace falta dividir.",
+      "fuente": "estudios/comun/apuntes/2027-03-19_numeros-complejos-y-polinomios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-20",
+      "historial": [],
+      "plan": "polinomios-1"
+    },
+    {
+      "id": "polinomios-002",
+      "tema": "Polinomios",
+      "pregunta": "¿Cómo buscás raíces enteras de un polinomio con coeficientes enteros?",
+      "respuesta": "Probás con los divisores del término independiente, positivos y negativos.",
+      "fuente": "estudios/comun/apuntes/2027-03-19_numeros-complejos-y-polinomios.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-20",
+      "historial": [],
+      "plan": "polinomios-1"
+    },
+    {
+      "id": "cts-001",
+      "tema": "CTS",
+      "pregunta": "¿Qué es la falsabilidad, según Popper?",
+      "respuesta": "Que se pueda imaginar una observación que contradiga la teoría. Si nada podría contradecirla, no es científica.",
+      "fuente": "estudios/comun/apuntes/2027-03-08_ciencia-tecnologia-y-sociedad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-09",
+      "historial": [],
+      "plan": "cts-1"
+    },
+    {
+      "id": "cts-002",
+      "tema": "CTS",
+      "pregunta": "¿Para qué sirve el grupo de control?",
+      "respuesta": "Para saber qué habría pasado sin el cambio, y poder atribuirle la diferencia.",
+      "fuente": "estudios/comun/apuntes/2027-03-08_ciencia-tecnologia-y-sociedad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-09",
+      "historial": [],
+      "plan": "cts-1"
+    },
+    {
+      "id": "cts-003",
+      "tema": "CTS",
+      "pregunta": "¿Cómo cambia la ciencia según Kuhn?",
+      "respuesta": "Ciencia normal dentro de un paradigma, anomalías, crisis y revolución: un paradigma nuevo reemplaza al anterior.",
+      "fuente": "estudios/comun/apuntes/2027-03-08_ciencia-tecnologia-y-sociedad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-10",
+      "historial": [],
+      "plan": "cts-2"
+    },
+    {
+      "id": "cts-004",
+      "tema": "CTS",
+      "pregunta": "¿Qué es el determinismo tecnológico y qué responde CTS?",
+      "respuesta": "La idea de que la tecnología avanza sola y la sociedad se adapta. CTS responde que resulta de decisiones y se puede orientar.",
+      "fuente": "estudios/comun/apuntes/2027-03-08_ciencia-tecnologia-y-sociedad.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-10",
+      "historial": [],
+      "plan": "cts-2"
+    },
+    {
+      "id": "etica-de-datos-001",
+      "tema": "Ética de datos",
+      "pregunta": "¿Qué datos son sensibles según la ley 25.326?",
+      "respuesta": "Origen racial y étnico, opiniones políticas, convicciones religiosas, filosóficas o morales, afiliación sindical, salud y vida sexual.",
+      "fuente": "estudios/comun/apuntes/2027-03-10_etica-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-11",
+      "historial": [],
+      "plan": "etica-1"
+    },
+    {
+      "id": "etica-de-datos-002",
+      "tema": "Ética de datos",
+      "pregunta": "¿Cómo tiene que ser el consentimiento para usar datos personales?",
+      "respuesta": "Libre, expreso e informado. La ley 25.326 trae excepciones, como las obligaciones legales.",
+      "fuente": "estudios/comun/apuntes/2027-03-10_etica-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-11",
+      "historial": [],
+      "plan": "etica-1"
+    },
+    {
+      "id": "etica-de-datos-003",
+      "tema": "Ética de datos",
+      "pregunta": "¿Sacar los nombres alcanza para que una tabla sea anónima?",
+      "respuesta": "No siempre: edad, pueblo y profesión juntos pueden señalar a una sola persona.",
+      "fuente": "estudios/comun/apuntes/2027-03-10_etica-de-datos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-11",
+      "historial": [],
+      "plan": "etica-1"
+    },
+    {
+      "id": "ingenieria-de-software-001",
+      "tema": "Ingeniería de software",
+      "pregunta": "¿Qué diferencia hay entre un requerimiento funcional y uno no funcional?",
+      "respuesta": "Funcional: qué hace (\"reservar un turno\"). No funcional: cómo de bien (\"abre en menos de 2 segundos\").",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingenieria-de-software.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "software-1"
+    },
+    {
+      "id": "ingenieria-de-software-002",
+      "tema": "Ingeniería de software",
+      "pregunta": "¿Qué tres cosas equilibra la gestión de un proyecto?",
+      "respuesta": "Alcance, tiempo y costo. Si cambia una, hay que compensar con alguna de las otras.",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingenieria-de-software.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "software-1"
+    },
+    {
+      "id": "ingenieria-de-software-003",
+      "tema": "Ingeniería de software",
+      "pregunta": "¿Qué problema tiene el ciclo en cascada?",
+      "respuesta": "Tolera mal los cambios: recién se ve algo funcionando al final.",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingenieria-de-software.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "software-1"
+    },
+    {
+      "id": "ingles-tecnico-001",
+      "tema": "Inglés técnico",
+      "pregunta": "¿Cómo se lee database table column?",
+      "respuesta": "Al revés: columna de la tabla de la base de datos. El importante es el último.",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingles-textos-tecnicos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "ingles-1"
+    },
+    {
+      "id": "ingles-tecnico-002",
+      "tema": "Inglés técnico",
+      "pregunta": "¿Qué diferencia hay entre must not y don't have to?",
+      "respuesta": "Must not: está prohibido. Don't have to: no hace falta, pero se puede.",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingles-textos-tecnicos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "ingles-1"
+    },
+    {
+      "id": "ingles-tecnico-003",
+      "tema": "Inglés técnico",
+      "pregunta": "¿Qué quieren decir actually, library y to support?",
+      "respuesta": "En realidad, biblioteca y admitir. Son falsos amigos.",
+      "fuente": "estudios/comun/apuntes/2027-03-20_ingles-textos-tecnicos.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-21",
+      "historial": [],
+      "plan": "ingles-1"
+    },
+    {
+      "id": "sql-vi-001",
+      "tema": "SQL VI",
+      "pregunta": "¿Qué diferencia hay entre GROUP BY y PARTITION BY?",
+      "respuesta": "GROUP BY junta cada grupo en una fila. PARTITION BY calcula por grupo, pero deja todas las filas.",
+      "fuente": "estudios/comun/apuntes/2027-03-12_sql-funciones-de-ventana.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-13",
+      "historial": [],
+      "plan": "sql-16"
+    },
+    {
+      "id": "sql-vi-002",
+      "tema": "SQL VI",
+      "pregunta": "Los valores son 60, 50, 50 y 40. ¿Qué dan RANK y DENSE_RANK?",
+      "respuesta": "RANK: 1, 2, 2, 4. DENSE_RANK: 1, 2, 2, 3.",
+      "fuente": "estudios/comun/apuntes/2027-03-12_sql-funciones-de-ventana.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-13",
+      "historial": [],
+      "plan": "sql-16"
+    },
+    {
+      "id": "sql-vi-003",
+      "tema": "SQL VI",
+      "pregunta": "¿Cómo sacás \"el mejor de cada grupo\" con SQL?",
+      "respuesta": "ROW_NUMBER() OVER (PARTITION BY grupo ORDER BY valor DESC) en una CTE, y afuera filtrás las que tienen 1.",
+      "fuente": "estudios/comun/apuntes/2027-03-12_sql-funciones-de-ventana.md",
+      "creada": "2026-12-24",
+      "caja": 0,
+      "proxima": "2027-03-13",
+      "historial": [],
+      "plan": "sql-16"
     }
   ]
 }

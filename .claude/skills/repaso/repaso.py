@@ -9,15 +9,15 @@ Cómo decide cuándo vuelve una tarjeta (sistema de cajas de Leitner):
 - Días de espera por caja: 1, 3, 7, 14, 30, 60, 120.
 - "bien": sube una caja.  "duda": se queda y vuelve en la mitad del tiempo.
   "mal": vuelve a la caja 0 y aparece mañana.
-- Una tarjeta puede estar atada a un día del plan (campo "dia"). Esa tarjeta
+- Una tarjeta puede estar atada a un tema del plan (campo "plan", el id de PLAN_TEMAS). Esa tarjeta
   "duerme" hasta que marcás ese tema como hecho en la pestaña Temas de Night:
   no tiene sentido repasar algo que todavía no estudiaste.
 
 Uso (desde la raíz del repositorio):
-  python3 .claude/skills/repaso/repaso.py hoy [--max 15] [--hechos 2026-12-11,2026-12-12]
+  python3 .claude/skills/repaso/repaso.py hoy [--max 15] [--hechos logica-1,numeros-1]
   python3 .claude/skills/repaso/repaso.py ver <id>
   python3 .claude/skills/repaso/repaso.py responder <id> bien|duda|mal
-  python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica I" --pregunta "..." --respuesta "..." --fuente "..." [--dia 2026-12-12]
+  python3 .claude/skills/repaso/repaso.py agregar --tema "Lógica I" --pregunta "..." --respuesta "..." --fuente "..." [--plan logica-2]
   python3 .claude/skills/repaso/repaso.py editar <id> [--pregunta "..."] [--respuesta "..."]
   python3 .claude/skills/repaso/repaso.py resumen [--corto]
 Todas aceptan --fecha AAAA-MM-DD para probar con otro día.
@@ -71,8 +71,8 @@ def buscar(datos, id_):
 
 
 def despierta(t, hechos):
-    # Sin la lista de días hechos (hechos = None), solo cuenta la fecha.
-    return hechos is None or not t.get('dia') or t['dia'] in hechos
+    # Sin la lista de temas hechos (hechos = None), solo cuenta la fecha.
+    return hechos is None or not t.get('plan') or t['plan'] in hechos
 
 
 def vencidas(datos, dia, hechos=None):
@@ -133,13 +133,22 @@ def slug(texto):
     return re.sub(r'[^a-z0-9]+', '-', texto.lower()).strip('-') or 'tema'
 
 
+def fecha_del_tema(id_):
+    # Lee la fecha del tema en app/plan.js. Así un id mal escrito se descubre acá.
+    with open(os.path.join(RAIZ, 'app', 'plan.js'), encoding='utf-8') as f:
+        m = re.search(r"^  '" + re.escape(id_) + r"': \{\n    fecha: '([\d-]+)'", f.read(), re.M)
+    if not m:
+        sys.exit(f'No hay ningún tema "{id_}" en app/plan.js.')
+    return m.group(1)
+
+
 def cmd_agregar(args):
     datos = cargar()
     dia = hoy(args)
-    # Si la tarjeta es de un día del plan, aparece por primera vez al día siguiente de ese día.
+    # Si la tarjeta es de un tema del plan, aparece por primera vez al día siguiente de ese tema.
     primera = dia + timedelta(days=INTERVALOS[0])
-    if args.dia:
-        primera = max(primera, date.fromisoformat(args.dia) + timedelta(days=1))
+    if args.plan:
+        primera = max(primera, date.fromisoformat(fecha_del_tema(args.plan)) + timedelta(days=1))
     base = slug(args.tema)
     usados = [int(m.group(1)) for t in datos['tarjetas'] if (m := re.fullmatch(re.escape(base) + r'-(\d+)', t['id']))]
     id_ = f'{base}-{(max(usados) if usados else 0) + 1:03d}'
@@ -154,11 +163,11 @@ def cmd_agregar(args):
         'proxima': primera.isoformat(),
         'historial': [],
     }
-    if args.dia:
-        nueva['dia'] = args.dia
+    if args.plan:
+        nueva['plan'] = args.plan
     datos['tarjetas'].append(nueva)
     guardar(datos)
-    print(f'Tarjeta [{id_}] agregada. La primera vez aparece el {primera.isoformat()}' + (f', si ya marcaste el tema del {args.dia}.' if args.dia else '.'))
+    print(f'Tarjeta [{id_}] agregada. La primera vez aparece el {primera.isoformat()}' + (f', si ya marcaste el tema {args.plan}.' if args.plan else '.'))
 
 
 def cmd_editar(args):
@@ -201,13 +210,13 @@ def main():
     p.add_argument('--fecha', help='usar otro día (AAAA-MM-DD), para probar')
     sub = p.add_subparsers(dest='cmd', required=True)
     s = sub.add_parser('hoy'); s.add_argument('--max', type=int, default=15)
-    s.add_argument('--hechos', help='días del plan marcados como hechos en Temas, separados por coma'); s.set_defaults(f=cmd_hoy)
+    s.add_argument('--hechos', help='id de los temas marcados como hechos en Temas, separados por coma'); s.set_defaults(f=cmd_hoy)
     s = sub.add_parser('ver'); s.add_argument('id'); s.set_defaults(f=cmd_ver)
     s = sub.add_parser('responder'); s.add_argument('id'); s.add_argument('resultado', choices=['bien', 'duda', 'mal']); s.set_defaults(f=cmd_responder)
     s = sub.add_parser('agregar')
     s.add_argument('--tema', required=True); s.add_argument('--pregunta', required=True)
     s.add_argument('--respuesta', required=True); s.add_argument('--fuente', default='')
-    s.add_argument('--dia', help='día del plan (AAAA-MM-DD): la tarjeta duerme hasta que marques ese tema')
+    s.add_argument('--plan', help='id del tema en app/plan.js (por ejemplo sql-3): la tarjeta duerme hasta que lo marques')
     s.set_defaults(f=cmd_agregar)
     s = sub.add_parser('editar'); s.add_argument('id')
     s.add_argument('--pregunta'); s.add_argument('--respuesta'); s.set_defaults(f=cmd_editar)

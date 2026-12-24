@@ -16,10 +16,10 @@ Claude lee este archivo en cada sesión. Mantenelo corto: el detalle va en `docs
 ## Mapa
 
 - `app/`: Night, publicada como artifact (slug `800f8b98-52a6-4bed-aa08-87187962c089`, https://claude.ai/artifact/GpBZWsUukribm1ruHxLtik). Para republicar: `publish_files` con los archivos de `app/` que cambiaron. **Antes de abrir un archivo de `app/`, mirá `docs/mapa-del-codigo.md`** y leé solo esa parte.
-  - `plan.js`: semanas y días del plan (`PLAN_DIAS`, cada día con su `apunte`). `carreras.js`: fechas, pendientes de la persona, materias y documentos.
+  - `plan.js`: semanas y temas del plan (`PLAN_TEMAS`: cada tema con su id, `fecha` y `apunte`; `temasDe(fecha)` da los de un día). `carreras.js`: fechas, pendientes de la persona, materias y documentos.
   - `cerebro.js` **no se edita a mano**: lo arma el guardián con las tarjetas y los `.md` de `estudios/`.
 - `estudios/`: el material, una carpeta por carrera más `comun/`. **El índice único de apuntes** está en `estudios/comun/README.md`.
-- `estudios/repaso/tarjetas.json`: las tarjetas. Solo con `.claude/skills/repaso/repaso.py`; las de días futuros llevan `--dia` y duermen hasta que la persona marca ese día en Temas.
+- `estudios/repaso/tarjetas.json`: las tarjetas. Solo con `.claude/skills/repaso/repaso.py`; las de temas futuros llevan `--plan <id del tema>` y duermen hasta que la persona lo marca en Temas.
 - `estudios/sql/`: la base de práctica (`datos.sql`) y 20 ejercicios.
 - `docs/`: `plan-2027.md` (estrategia y calendario), `hoja-de-ruta.md` (qué sumar a Night: leelo antes de proponer funciones), `proximo-paso.md` (lo muestra el gancho de inicio; máximo 12 líneas con guion), `historial.md`, `accesos.md` (qué sitios se pueden leer y cómo), `skills-y-plugins.md`.
 - `.claude/`: habilidades (material, apunte, tutor, feynman, repaso, sql, simulacro), agentes (corrector, verificador, bibliotecario), gancho de inicio y plugins. Ponytail está apagado por defecto: usalo para programar en `app/` y pasá `/ponytail-review` antes de republicar.
@@ -41,7 +41,7 @@ Claude lee este archivo en cada sesión. Mantenelo corto: el detalle va en `docs
 - **El repositorio es público:** nada de PDFs, libros con derechos de autor (Bibliografía, CONAMAT, Stewart, Sullivan, Spiegel, Anton), datos personales (DNI, trámites, formularios, notas, mails personales), nombres de personas ni el link del grupo de WhatsApp. Del material ajeno, solo el link y un resumen propio; avisale a la persona.
 - **No inventes datos de las instituciones:** lo no confirmado va **por confirmar**, con su fuente. Siempre anotá la fuente.
 - Archivos en minúsculas, con guiones y sin tildes; fechas AAAA-MM-DD.
-- **No cambies** las fechas de `PLAN_DIAS` que ya pasaron ni los `id` de los pendientes de `carreras.js`: lo que la persona marcó está guardado con esas claves. Para sumar días, agregá fechas nuevas.
+- **No cambies** los `id` de `PLAN_TEMAS` ni los de los pendientes de `carreras.js`: lo que la persona marcó y las tarjetas están guardados con esas claves. La `fecha` de un tema sí se puede mover. El plan arrancó de cero el 28/12/2026.
 - **Cerebro:** lo que la persona contesta en Night va a la tabla `repasos` con `sync: false`. En `/repaso`, pasalo al mazo y marcalo `sync: true` solo después de republicar.
 
 ## Cuidar el uso

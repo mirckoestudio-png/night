@@ -124,12 +124,12 @@ const vacio = texto => el('li', { className: 'vacio', textContent: texto });
 
 /* ---------- 6. La luna: tu progreso del día ---------- */
 
-// 40 % prioridades cumplidas + 40 % estudio (90 minutos = completo) + 20 % cierre.
+// 40 % prioridades cumplidas + 40 % estudio (180 minutos = completo) + 20 % cierre.
 function progresoDelDia() {
   const h = hoy();
   const prios = filasDe('prioridades', h);
   const pPrio = prios.length ? prios.filter(p => p.hecha).length / prios.length : 0;
-  const pEstudio = Math.min(suma(filasDe('estudio', h), 'minutos') / 90, 1);
+  const pEstudio = Math.min(suma(filasDe('estudio', h), 'minutos') / 180, 1);
   const pCierre = E.cierres.some(c => c.fecha === h) ? 1 : 0;
   return 0.4 * pPrio + 0.4 * pEstudio + 0.2 * pCierre;
 }
@@ -170,51 +170,50 @@ function renderHoy() {
   renderFoco();
 }
 
-// Los temas del plan que marcaste como hechos se guardan en la tabla "temas": una fila por día, con id = la fecha.
-const temaHecho = f => E.temas.some(t => t.id === f && t.hecho);
-// Los días del plan hasta hoy que todavía no marcaste, del más viejo al más nuevo.
-const temasPendientes = h => Object.keys(PLAN_DIAS).filter(f => f <= h && !temaHecho(f)).sort();
-function marcarTema(f, hecho) {
-  Datos.guardar('temas', f, { fecha: f, hecho, cambiado: Date.now() })
+// Los temas del plan que marcaste como hechos se guardan en la tabla "temas": una fila por tema, con su mismo id ('logica-1').
+const temaHecho = id => E.temas.some(t => t.id === id && t.hecho);
+// Los temas del plan hasta hoy que todavía no marcaste, del más viejo al más nuevo (así vienen en plan.js).
+const temasPendientes = h => Object.keys(PLAN_TEMAS).filter(id => PLAN_TEMAS[id].fecha <= h && !temaHecho(id));
+function marcarTema(id, hecho) {
+  Datos.guardar('temas', id, { fecha: PLAN_TEMAS[id].fecha, hecho, cambiado: Date.now() })
     .catch(() => avisar('No se pudo guardar. Revisá tu conexión.'));
 }
 
-// La tarjeta principal de Hoy. Lo más viejo primero: si quedó un tema pendiente de otro día, va antes que el de hoy.
+// La tarjeta principal de Hoy muestra un tema por vez, el más viejo primero: lo pendiente de otro día
+// va antes que lo de hoy, y cuando marcás el primer tema del día pasa al segundo.
 function renderFoco() {
-  const h = hoy(), antes = h < PLAN_SEMANAS[0].desde; // antes = todavía no empezó el plan: mostramos el primer día
-  const pend = antes ? [] : temasPendientes(h);
-  const fecha = antes ? PLAN_SEMANAS[0].desde : (pend[0] || h);
-  const sem = semanaDe(fecha), dia = PLAN_DIAS[fecha], deHoy = PLAN_DIAS[h], manana = PLAN_DIAS[sumarDias(h, 1)];
-  const hecho = !!dia && temaHecho(fecha), atrasados = pend.filter(f => f < h).length;
+  const h = hoy(), antes = h < PLAN_SEMANAS[0].desde; // antes = todavía no empezó el plan: mostramos el primer tema
+  const deHoy = temasDe(h), pend = antes ? [] : temasPendientes(h);
+  const id = antes ? Object.keys(PLAN_TEMAS)[0] : pend[0] || deHoy[deHoy.length - 1];
+  const tema = PLAN_TEMAS[id], fecha = tema ? tema.fecha : h, sem = semanaDe(fecha);
+  const hecho = !!tema && temaHecho(id), atrasados = pend.filter(p => PLAN_TEMAS[p].fecha < h).length;
+  const nombres = ids => ids.map(i => PLAN_TEMAS[i].tema).join(' · ');
   if (antes) $('foco-semana').textContent = 'Tu plan empieza el ' + fechaLarga(fecha);
   else if (fecha < h) $('foco-semana').textContent = 'Te quedó pendiente del ' + fechaLarga(fecha);
-  else $('foco-semana').textContent = sem ? 'Semana ' + sem.n + ' de ' + PLAN_SEMANAS.length + ' · ' + sem.foco : 'Terminaste el plan de preparación';
+  else $('foco-semana').textContent = sem ? 'Semana ' + sem.n + ' de ' + PLAN_SEMANAS.length + (deHoy.length > 1 ? ' · Tema ' + (deHoy.indexOf(id) + 1) + ' de ' + deHoy.length + ' de hoy' : '') : 'Terminaste el plan de preparación';
 
   const b = $('foco-hecho');
-  b.hidden = !dia || antes;
+  b.hidden = !tema || antes;
   b.textContent = hecho ? 'Desmarcar' : 'Ya lo hice';
-  b.dataset.fecha = fecha;
-  const ap = $('foco-apunte'), ruta = dia && dia.apunte && MAZO.apuntes.some(a => a.ruta === dia.apunte) ? dia.apunte : '';
+  b.dataset.tema = id || '';
+  const ap = $('foco-apunte'), ruta = tema && tema.apunte && MAZO.apuntes.some(a => a.ruta === tema.apunte) ? tema.apunte : '';
   ap.hidden = !ruta;
   ap.dataset.ruta = ruta;
 
-  if (dia) {
-    $('foco-tema').textContent = (antes ? 'Primer día: ' : fecha < h ? '' : 'Hoy: ') + dia.tema;
-    $('foco-hacer').textContent = hecho ? 'Ya lo marcaste como hecho.' : dia.hacer;
-    // Si es de otro día: cuántos quedaron atrasados y qué tocaba hoy (con su trámite, si tiene).
+  if (tema) {
+    const otros = deHoy.filter(i => i !== id && !temaHecho(i)), manana = temasDe(sumarDias(h, 1));
+    $('foco-tema').textContent = (antes ? 'Primer tema: ' : fecha < h ? '' : 'Hoy: ') + tema.tema;
+    $('foco-hacer').textContent = !hecho ? tema.hacer : deHoy.length > 1 ? 'Ya hiciste los ' + deHoy.length + ' temas de hoy.' : 'Ya lo marcaste como hecho.';
+    // Si es de otro día: cuántos quedaron atrasados y qué toca hoy (con su aviso, si tiene).
     $('foco-extra').textContent = fecha < h
-      ? (atrasados === 1 ? 'Tenés 1 tema atrasado.' : 'Tenés ' + atrasados + ' temas atrasados.') + (deHoy ? ' Hoy tocaba: ' + deHoy.tema + '; va después de este.' : '') + (deHoy && deHoy.extra ? ' ' + deHoy.extra : '')
-      : [dia.extra, hecho && manana && 'Mañana: ' + manana.tema + '.'].filter(Boolean).join(' ');
-  } else if (sem) {
-    $('foco-tema').textContent = 'Esta semana: ' + sem.foco;
-    $('foco-hacer').textContent = 'Elegí uno de los temas de la semana y dedicale tu bloque de estudio de hoy.';
-    $('foco-extra').textContent = '';
+      ? (atrasados === 1 ? 'Tenés 1 tema atrasado.' : 'Tenés ' + atrasados + ' temas atrasados.') + (otros.length ? ' Después, lo de hoy: ' + nombres(otros) + '.' : '') + otros.map(i => PLAN_TEMAS[i].extra ? ' ' + PLAN_TEMAS[i].extra : '').join('')
+      : [!antes && tema.extra, antes ? '' : otros.length ? 'Después: ' + nombres(otros) + '.' : hecho && manana.length && 'Mañana: ' + nombres(manana) + '.'].filter(Boolean).join(' ');
   } else {
     $('foco-tema').textContent = 'Empieza la cursada';
     $('foco-hacer').textContent = 'Terminó el plan de preparación. Armá el plan de tu primer cuatrimestre: pedíselo a Claude con tu plan de estudios a mano.';
     $('foco-extra').textContent = '';
   }
-  $('foco-prompt').textContent = promptEstudio(dia ? dia.tema : (sem ? sem.foco : 'cómo organizar mi primer cuatrimestre'), dia && dia.pista);
+  $('foco-prompt').textContent = promptEstudio(tema ? tema.tema : 'cómo organizar mi primer cuatrimestre', tema && tema.pista);
 }
 
 /* ---------- 8. Pantalla ESTUDIAR ---------- */
@@ -344,15 +343,15 @@ function contextoDelDia() {
   const corto = (t, max) => String(t || '').replace(/\s+/g, ' ').slice(0, max || 200);
   const ses = filasDe('estudio', h), prios = filasDe('prioridades', h), caps = filasDe('capturas', h);
   const pendientes = E.capturas.filter(c => c.tipo === 'tarea' && !c.hecha);
-  const sem = semanaDe(h), dia = PLAN_DIAS[h], diaManana = PLAN_DIAS[manana], semManana = semanaDe(manana);
+  const sem = semanaDe(h), semManana = semanaDe(manana);
   const energia = elegido('c-energia'), animo = elegido('c-animo'), sueno = $('c-sueno').value;
   const anteriores = E.cierres.filter(c => c.fecha < h).sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 5);
 
   const L = ['DATOS DE HOY (' + fechaLarga(h) + ')'];
   if (sem) L.push('Plan: semana ' + sem.n + '. Foco: ' + sem.foco);
-  if (dia) L.push('Tarea de estudio planificada para hoy: ' + dia.tema + (temaHecho(h) ? ' (la marcó como hecha)' : ' (todavía no la marcó como hecha)'));
-  const atrasados = temasPendientes(h).filter(f => f < h);
-  if (atrasados.length) L.push('Temas del plan de días anteriores que quedaron pendientes (del más viejo al más nuevo): ' + atrasados.map(f => PLAN_DIAS[f].tema).join('; '));
+  for (const id of temasDe(h)) L.push('Tarea de estudio planificada para hoy: ' + PLAN_TEMAS[id].tema + (temaHecho(id) ? ' (la marcó como hecha)' : ' (todavía no la marcó como hecha)'));
+  const atrasados = temasPendientes(h).filter(id => PLAN_TEMAS[id].fecha < h);
+  if (atrasados.length) L.push('Temas del plan de días anteriores que quedaron pendientes (del más viejo al más nuevo): ' + atrasados.map(id => PLAN_TEMAS[id].tema).join('; '));
   L.push('Estudio de hoy: ' + (ses.length
     ? suma(ses, 'minutos') + ' minutos en ' + ses.length + (ses.length === 1 ? ' sesión. ' : ' sesiones. ') + ses.map(s => s.tema + ' ' + s.minutos + ' min' +
         (s.concentracion ? ', concentración ' + s.concentracion + '/5' : '') + (s.nota ? ', anotó: "' + corto(s.nota) + '"' : '')).join('; ')
@@ -361,8 +360,8 @@ function contextoDelDia() {
   if (caps.length) L.push('Capturas de hoy: ' + caps.map(c => '(' + c.tipo + ') ' + corto(c.texto, 120)).join('; '));
   if (pendientes.length) L.push('Tareas pendientes: ' + pendientes.slice(0, 10).map(c => corto(c.texto, 100)).join('; '));
   L.push('Cómo está: energía ' + (energia ? energia + '/5' : 'sin dato') + ', ánimo ' + (animo ? animo + '/5' : 'sin dato') + (sueno !== '' ? ', durmió ' + sueno + ' h' : ''));
-  if (diaManana) L.push('Tarea de estudio planificada para mañana: ' + diaManana.tema);
-  else if (semManana) L.push('Foco de estudio para mañana: ' + semManana.foco);
+  for (const id of temasDe(manana)) L.push('Tarea de estudio planificada para mañana: ' + PLAN_TEMAS[id].tema);
+  if (!temasDe(manana).length && semManana) L.push('Foco de estudio para mañana: ' + semManana.foco);
   if (anteriores.length) {
     L.push('', 'DÍAS ANTERIORES');
     for (const c of anteriores) {
@@ -507,7 +506,7 @@ function renderSemana() {
   $('sem-numeros').replaceChildren(
     numero(minutosTexto(minPorDia.reduce((a, b) => a + b, 0)), 'de estudio en 7 días'),
     numero(n + (n === 1 ? ' día' : ' días'), 'seguidos con cierre'),
-    numero(Object.keys(PLAN_DIAS).filter(temaHecho).length + ' de ' + Object.keys(PLAN_DIAS).length, 'temas del plan hechos'),
+    numero(Object.keys(PLAN_TEMAS).filter(temaHecho).length + ' de ' + Object.keys(PLAN_TEMAS).length, 'temas del plan hechos'),
     numero(prom('energia') + ' / 5', 'energía promedio'),
     numero(prom('sueno_horas') + ' h', 'sueño promedio'));
 
@@ -559,12 +558,12 @@ function estadoTarjetas() {
   });
 }
 
-// Una tarjeta con "dia" es de un tema del plan: duerme hasta que marcás ese tema en Temas
+// Una tarjeta con "plan" (el id del tema) es de un tema del plan: duerme hasta que marcás ese tema en Temas
 // (no tiene sentido repasar lo que todavía no estudiaste). Si lo marcás tarde,
 // la primera vez aparece al día siguiente de marcarlo, como cualquier tarjeta nueva.
 function despertar(t) {
-  if (!t.dia) return t;
-  const fila = E.temas.find(x => x.id === t.dia && x.hecho);
+  if (!t.plan) return t;
+  const fila = E.temas.find(x => x.id === t.plan && x.hecho);
   if (!fila) { t.dormida = true; return t; }
   if (!t.historial.length && fila.cambiado) {
     const primera = sumarDias(fechaISO(new Date(fila.cambiado)), 1);
@@ -643,12 +642,13 @@ function abrirDocumento(ruta) {
 // Convierte el texto de un documento .md en elementos de la página (siempre como texto, nunca como HTML).
 function mdANodos(md, ruta) {
   const enLinea = t => {
-    const partes = [], re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|<(https?:\/\/[^>\s]+)>/g;
+    const partes = [], re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|<(https?:\/\/[^>\s]+)>|\*([^*\s](?:[^*]*[^*\s])?)\*/g;
     let desde = 0, m;
     while ((m = re.exec(t))) {
       if (m.index > desde) partes.push(t.slice(desde, m.index));
       if (m[1] != null) partes.push(el('b', { textContent: m[1] }));
       else if (m[2] != null) partes.push(el('code', { textContent: m[2] }));
+      else if (m[6] != null) partes.push(el('i', { textContent: m[6] }));
       else if (m[5] != null) partes.push(el('a', { href: m[5], target: '_blank', rel: 'noopener', textContent: m[5] }));
       else if (/^https?:\/\//.test(m[4])) partes.push(el('a', { href: m[4], target: '_blank', rel: 'noopener', textContent: m[3].replace(/`/g, '') }));
       else {
@@ -677,10 +677,10 @@ function mdANodos(md, ruta) {
     if (l.startsWith('|')) {
       const filas = [];
       for (; i < L.length && L[i].startsWith('|'); i++) {
-        if (!/^\|[\s:|-]+$/.test(L[i].trim())) filas.push(L[i].trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim().replace(/\*\*|`/g, '')));
+        if (!/^\|[\s:|-]+$/.test(L[i].trim())) filas.push(L[i].trim().replace(/^\||\|$/g, '').split(/(?<!\\)\|/).map(c => c.trim().replace(/\\\|/g, '|')));
       }
       if (filas.length) {
-        const tabla = tablaSimple(filas[0], filas.slice(1));
+        const tabla = tablaSimple(filas[0].map(c => c.replace(/\*\*|`/g, '')), filas.slice(1), enLinea);
         if (filas[0].length <= 2) tabla.firstChild.classList.remove('stack'); // con 2 columnas entra bien en el celular
         nodos.push(tabla);
       }
@@ -768,36 +768,36 @@ function renderPlan() {
         diasDeSemana(s)))]).filter(Boolean));
 }
 
-// Los días cargados de una semana, con su tema. Si todavía no hay, lo avisa.
+// Los días de una semana, con sus temas.
 function diasDeSemana(s) {
-  const dias = Object.keys(PLAN_DIAS).filter(d => d >= s.desde && d <= s.hasta).sort();
-  if (!dias.length) return el('p', { className: 'nota', textContent: 'El detalle día por día se carga antes de que empiece la semana.' });
-  return el('ul', { className: 'nota' }, ...dias.map(d => el('li', { textContent: diaCorto(d) + ': ' + PLAN_DIAS[d].tema })));
+  const dias = [...new Set(Object.values(PLAN_TEMAS).map(t => t.fecha))].filter(f => f >= s.desde && f <= s.hasta);
+  return el('ul', { className: 'nota' }, ...dias.map(f => el('li', { textContent: diaCorto(f) + ': ' + temasDe(f).map(id => PLAN_TEMAS[id].tema).join(' · ') })));
 }
 
-// Pestaña Temas: cada día del plan con un casillero.
+// Pestaña Temas: cada tema del plan con un casillero.
 // Lo que no marcaste de días anteriores queda arriba, en "Te quedó pendiente", hasta que lo hagas.
 function renderTemas() {
-  const h = hoy(), dias = Object.keys(PLAN_DIAS).sort();
-  const item = (f, detalle) => {
-    const d = PLAN_DIAS[f], hecho = temaHecho(f);
-    return el('li', { className: hecho ? 'hecha' : '' }, casillero(hecho, () => marcarTema(f, !hecho), 'Marcar como hecho: ' + d.tema),
+  const h = hoy(), ids = Object.keys(PLAN_TEMAS), fecha = id => PLAN_TEMAS[id].fecha;
+  const item = (id, detalle) => {
+    const d = PLAN_TEMAS[id], hecho = temaHecho(id);
+    return el('li', { className: hecho ? 'hecha' : '' }, casillero(hecho, () => marcarTema(id, !hecho), 'Marcar como hecho: ' + d.tema),
       el('span', { className: 'txt' },
         el('b', { className: 'bloque', textContent: d.tema }),
-        el('span', { className: 'nota bloque', textContent: diaCorto(f) + (detalle ? ' · ' + d.hacer : '') })));
+        el('span', { className: 'nota bloque', textContent: diaCorto(d.fecha) + (detalle ? ' · ' + d.hacer : '') })));
   };
-  const lista = (titulo, fs, detalle) => fs.length ? [el('h3', { textContent: titulo }), el('ul', { className: 'lista' }, ...fs.map(f => item(f, detalle)))] : [];
-  const atrasados = dias.filter(f => f < h && !temaHecho(f));
-  const proximos = dias.filter(f => f > h && !temaHecho(f));
-  const hechos = dias.filter(f => f !== h && temaHecho(f));
-  $('temas-cuenta').textContent = dias.filter(temaHecho).length + ' de ' + dias.length + ' temas hechos'
+  const lista = (titulo, ls, detalle) => ls.length ? [el('h3', { textContent: titulo }), el('ul', { className: 'lista' }, ...ls.map(id => item(id, detalle)))] : [];
+  const atrasados = ids.filter(id => fecha(id) < h && !temaHecho(id));
+  const proximos = ids.filter(id => fecha(id) > h && !temaHecho(id));
+  const hechos = ids.filter(id => fecha(id) !== h && temaHecho(id));
+  $('temas-cuenta').textContent = ids.filter(temaHecho).length + ' de ' + ids.length + ' temas hechos'
     + (atrasados.length ? ' · ' + atrasados.length + (atrasados.length === 1 ? ' atrasado' : ' atrasados') : '') + '.';
   $('temas').replaceChildren(...[
     ...lista(atrasados.length === 1 ? 'Te quedó pendiente' : 'Te quedaron pendientes', atrasados, true),
-    ...lista('Hoy', PLAN_DIAS[h] ? [h] : [], true),
-    ...lista('Lo que viene', proximos, false),
-    !proximos.length && el('p', { className: 'nota', textContent: 'Los temas día por día de lo que sigue todavía no están cargados. Pedíselos a Claude y van a aparecer acá.' }),
-    hechos.length > 0 && seccion('temas-hechos', [el('h3', { textContent: 'Hechos · ' + hechos.length })], el('ul', { className: 'lista' }, ...hechos.map(f => item(f, false)))),
+    ...lista('Hoy', temasDe(h), true),
+    // Las dos semanas que siguen a la vista; el resto, plegado: son más de cien temas.
+    ...lista('Lo que viene', proximos.filter(id => fecha(id) <= sumarDias(h, 14)), false),
+    proximos.some(id => fecha(id) > sumarDias(h, 14)) && seccion('temas-despues', [el('h3', { textContent: 'Más adelante · ' + proximos.filter(id => fecha(id) > sumarDias(h, 14)).length })], el('ul', { className: 'lista' }, ...proximos.filter(id => fecha(id) > sumarDias(h, 14)).map(id => item(id, false)))),
+    hechos.length > 0 && seccion('temas-hechos', [el('h3', { textContent: 'Hechos · ' + hechos.length })], el('ul', { className: 'lista' }, ...hechos.map(id => item(id, false)))),
   ].filter(Boolean));
 }
 
@@ -846,11 +846,12 @@ function chipsSueltos(id, etiqueta, opciones, actual, alElegir) {
   }
   return cont;
 }
-function tablaSimple(cabeza, filas) {
+// dibujar: cómo se arma el texto de cada celda (los apuntes traen links y negritas).
+function tablaSimple(cabeza, filas, dibujar = t => [t]) {
   return el('div', { className: 'scroll' }, el('table', { className: 'stack' },
     el('thead', null, el('tr', null, ...cabeza.map(t => el('th', { textContent: t })))),
     el('tbody', null, ...filas.map(f => el('tr', null, ...f.map((t, i) => {
-      const td = el('td', { textContent: t });
+      const td = el('td', null, ...dibujar(t));
       td.dataset.l = cabeza[i] || ''; // en el celular, cada dato lleva el nombre de su columna
       return td;
     }))))));
@@ -1147,10 +1148,10 @@ async function iniciar() {
   grupo('car-elegir', [{ texto: 'LAyGD', valor: 'laygd' }, { texto: 'UNdeC', valor: 'undec' }, { texto: 'Comparar', valor: 'comparar' }], v => {
     Car.vista = v; recordar('night-carrera', v); renderCarreras();
   });
-  const area = PLAN_DIAS[hoy()] && PLAN_DIAS[hoy()].area;
-  if (area) elegir('sesion-tema', area);
+  const [primero] = temasDe(hoy());
+  if (primero) elegir('sesion-tema', PLAN_TEMAS[primero].area);
   armarDocumentos();
-  $('foco-hecho').addEventListener('click', ev => { const f = ev.currentTarget.dataset.fecha; marcarTema(f, !temaHecho(f)); });
+  $('foco-hecho').addEventListener('click', ev => { const id = ev.currentTarget.dataset.tema; marcarTema(id, !temaHecho(id)); });
   // "Leer el apunte": va a Cerebro y abre el apunte del tema (después de que la pestaña vuelve arriba).
   $('foco-apunte').addEventListener('click', ev => {
     const ruta = ev.currentTarget.dataset.ruta;

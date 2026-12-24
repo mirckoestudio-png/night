@@ -1,9 +1,9 @@
 # Conjuntos: unión, intersección, diferencia y el puente hacia SQL
 
 - **Carreras:** las tres. Es la matemática de las bases de datos: una tabla es un conjunto de filas. LAyGD: que se vea en Introducción al Álgebra está **por confirmar** (el programa 2026 del sitio de estudiantes, que no es oficial, nombra lógica, relaciones y combinatoria, vectores y sistemas).
-- **Fuente:** elaboración propia para Night, a partir del plan (semana 1). Para leer más (consultado el 2026-12-12): [Lógica y conjuntos, Facultad de Ingeniería de la Universidad de la República (Uruguay)](https://www.fing.edu.uy/tecnoinf/mvd/cursos/mdl1/material/teo/buceo_noct/mdl1-logicaConjuntos.pdf).
+- **Fuente:** elaboración propia para Night, a partir del plan. Para leer más (consultado el 2026-12-12): [Lógica y conjuntos, Facultad de Ingeniería de la Universidad de la República (Uruguay)](https://www.fing.edu.uy/tecnoinf/mvd/cursos/mdl1/material/teo/buceo_noct/mdl1-logicaConjuntos.pdf).
 - **Fecha:** 2026-12-12
-- **Días del plan:** 15 (Conjuntos I) y 16 de diciembre (Conjuntos II)
+- **Días del plan:** 30/12 y 2/1.
 
 ## En palabras simples
 
@@ -11,7 +11,7 @@ Un **conjunto** es una colección de cosas distintas, sin orden y sin repetidos:
 
 Con dos conjuntos se pueden hacer tres preguntas básicas: ¿qué hay en alguno de los dos? (**unión**), ¿qué hay en los dos a la vez? (**intersección**) y ¿qué hay en uno pero no en el otro? (**diferencia**). Se dibujan con **diagramas de Venn**: dos círculos que se pisan.
 
-Estas operaciones son la lógica de la semana 1 con otra ropa: la unión es un O, la intersección es un Y y el complemento es un NO.
+Estas operaciones son la lógica proposicional con otra ropa: la unión es un O, la intersección es un Y y el complemento es un NO.
 
 ## Conceptos clave
 
@@ -40,7 +40,7 @@ B = temas que estudia otra persona del ingreso = {SQL, Modelado, Estadística, R
 
 - **SQL:** una tabla es un conjunto de filas, y una consulta elige un subconjunto. Filtrar con `WHERE a AND b` es quedarte con la intersección; con `OR`, con la unión; con `NOT`, con el complemento. Ojo: las filas con el dato vacío (NULL) no entran ni con la condición ni con su `NOT`; eso se ve en enero.
 - SQL también tiene las operaciones con esos nombres: `UNION` (unión), `INTERSECT` (intersección) y `EXCEPT` (diferencia). `UNION` saca los repetidos, como un conjunto; `UNION ALL` los deja.
-- **Estadística:** la probabilidad (semana 7) se calcula con estas mismas operaciones. La fórmula del cardinal de la unión vuelve casi igual.
+- **Estadística:** la probabilidad se calcula con estas mismas operaciones. La fórmula del cardinal de la unión vuelve casi igual.
 
 ## Preguntas de práctica
 

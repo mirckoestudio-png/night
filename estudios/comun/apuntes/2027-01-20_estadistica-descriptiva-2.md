@@ -3,7 +3,7 @@
 - **Carreras:** las tres. LAyGD: Introducción al Análisis y Gestión de Datos (2.º cuatrimestre de 1.er año). UNdeC: Probabilidad y Estadística (Ciencia de Datos, 1.er cuatrimestre).
 - **Fuente:** elaboración propia para Night. Los minutos salen de la tabla `sesiones` de la base de práctica (son datos inventados) y las cuentas se comprobaron con un programa el 2026-12-24. Para practicar más: la unidad 1 de la [Guía de Estudio de Probabilidad y Estadística 2026](http://hdl.handle.net/11086/560226) de la UNC (ejercicios, casi sin teoría; no se volvió a consultar para este apunte).
 - **Fecha:** 2026-12-24
-- **Días del plan:** semana 6 (20 y 21 de enero de 2027). Antes: [Estadística descriptiva I](2027-01-13_estadistica-descriptiva-1.md).
+- **Días del plan:** 26 y 27/1. Antes: [Estadística descriptiva I](2027-01-13_estadistica-descriptiva-1.md).
 
 ## En palabras simples
 

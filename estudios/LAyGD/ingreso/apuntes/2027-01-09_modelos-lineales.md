@@ -3,7 +3,7 @@
 - **Carreras:** LAyGD, ingreso 2027 (Unidad 1 del cuadernillo, sección 1.2). Vuelve en Cálculo I y en las materias de estadística, como regresión lineal.
 - **Fuente:** elaboración propia para Night. Base: el cuadernillo 2027 de la LAyGD, *Matemática para ingresantes* (Pochulu, Camaño, Galdeano y Zakowicz, UNSL, 2026), [en Drive](https://drive.google.com/file/d/1EiqUtQJti__SIFMS5CTBZvB6cdbcnFwZ/view), sección 1.2 y Trabajo Práctico 1, consultado el 2026-12-12. Apoyo: la función lineal del capítulo 2 de [Antromática](https://sedici.unlp.edu.ar/handle/10915/61142) (UNLP). Ficha del cuadernillo: [`2026-12-11_cuadernillo-ingreso-2027.md`](../material/2026-12-11_cuadernillo-ingreso-2027.md).
 - **Fecha:** 2026-12-12
-- **Días del plan:** semana 5 (del 8 al 14 de enero de 2027). Antes: [funciones y modelos](2027-01-08_funciones-y-modelos.md). Para la parte de Excel: [fórmulas y tablas](../../../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md).
+- **Días del plan:** 13 y 14/1. Antes: [funciones y modelos](2027-01-08_funciones-y-modelos.md). Para la parte de Excel: [fórmulas y tablas](../../../comun/apuntes/2026-12-14_excel-formulas-y-tablas.md).
 
 ## En palabras simples
 
@@ -27,7 +27,7 @@ Con un modelo lineal podés hacer **pronósticos**: si sabés cómo cambia algo,
 - **Pendiente con dos puntos:** si conocés dos puntos (x₁; y₁) y (x₂; y₂):
   **a = (y₂ − y₁) ÷ (x₂ − x₁)**. "Cuánto cambió la salida, dividido cuánto cambió la entrada". Después, *b* sale de reemplazar uno de los puntos en *y = ax + b*.
 - **Costo fijo y costo variable:** *costo total = costo por unidad · cantidad + costo fijo*. El costo por unidad es la pendiente y el costo fijo es la ordenada al origen.
-- **Depreciación lineal:** cuando algo pierde **un porcentaje del valor de compra** por año, pierde siempre la misma cantidad de pesos, así que es lineal. Ojo: perder un porcentaje del **valor que tiene en ese momento** ya no es lineal (es exponencial, el tema de la semana 6).
+- **Depreciación lineal:** cuando algo pierde **un porcentaje del valor de compra** por año, pierde siempre la misma cantidad de pesos, así que es lineal. Ojo: perder un porcentaje del **valor que tiene en ese momento** ya no es lineal (es exponencial, el tema de modelos exponenciales).
 - **Pronóstico:**
   - **interpolar** es estimar entre los datos que tenés;
   - **extrapolar** es estimar más allá de los datos. Es más arriesgado, porque nadie asegura que la tendencia siga igual.
@@ -95,7 +95,7 @@ El cuadernillo trabaja así, y el ingreso también. Ejemplo: un envío cuesta se
 
 ## Para qué te sirve
 
-- **En el ingreso:** es el modelo de varios problemas del Trabajo Práctico 1 (costos, depreciación y demanda), y es la base de oferta y demanda (semana 7).
+- **En el ingreso:** es el modelo de varios problemas del Trabajo Práctico 1 (costos, depreciación y demanda), y es la base de oferta y demanda.
 - **En la carrera:** ajustar una recta a datos es la **regresión lineal**, el primer modelo de predicción que se ve en estadística. La línea de tendencia de Excel ya es una regresión.
 - **En datos:** la pendiente es lo que buscás cuando preguntás "¿cuánto cambia esto por cada…?" (ventas por mes, gasto por persona).
 

@@ -3,7 +3,7 @@
 - **Carreras:** las tres. SQL está en Laboratorio de Datos (LAyGD) y en Bases de Datos I de las dos tecnicaturas.
 - **Fuente:** los datos están en [`datos.sql`](datos.sql). Las carreras y las materias son reales, de los planes de estudio. Las sesiones de estudio son **inventadas** para practicar.
 - **Fecha:** 2026-12-11
-- **Días del plan:** semanas 3 (niveles 1 y 2), 4 (nivel 3) y 5 (niveles 4 y 5). Lo que ya hiciste se marca en Night → Temas.
+- **Días del plan:** niveles 1 y 2, del 11 al 14/1; nivel 3, del 15 al 18/1; niveles 4 y 5, el 19 y 20/1. Lo que ya hiciste se marca en Night → Temas.
 
 ## Cómo practicar
 
@@ -72,7 +72,7 @@
 3. Ordenar es `ORDER BY` con la columna. Para lo de las tildes, mirá en qué lugar quedan y pensá cómo guarda la computadora cada letra.
 4. Son dos condiciones que se tienen que cumplir **las dos**: ¿Y u O?
 5. Un texto va entre comillas simples: `'Bases de datos'`. Tiene que estar escrito igual que en la tabla, con la mayúscula.
-6. Probá primero sin paréntesis y contá cuántas filas salen. Acordate de la lógica de la semana 1: en `p Y q O r`, ¿qué se resuelve primero?
+6. Probá primero sin paréntesis y contá cuántas filas salen. Acordate de la lógica proposicional: en `p Y q O r`, ¿qué se resuelve primero?
 7. "Distinto de" se escribe `<>`. También podés usar `NOT`.
 8. Ordená de mayor a menor (`DESC`) y quedate con las primeras con `LIMIT`.
 9. `LIKE` busca un pedazo de texto. El `%` quiere decir "cualquier cosa, o nada".

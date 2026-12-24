@@ -2,7 +2,7 @@
 
 - **Carreras:** las tres.
 - **Fuente:** el plan de Night (`docs/plan-2027.md`), el temario del cuadernillo del ingreso LAyGD, los cuadernillos de la UNdeC y los planes de estudio de `estudios/`. Armada el 2026-12-12.
-- **Estado:** en curso. Tildá cada tema cuando le pases material a Claude. Un tema tildado ya tiene apunte: está en el [índice de todos los apuntes](README.md).
+- **Estado:** completa (2026-12-24): todos los temas de los ingresos y del 1.er cuatrimestre ya tienen apunte propio. Los números de semana de esta lista son los del plan viejo; las fechas que valen están en el índice. Queda como lista de fuentes para mejorar un apunte. Tildá cada tema cuando le pases material a Claude. Un tema tildado ya tiene apunte: está en el [índice de todos los apuntes](README.md).
 
 ## Cómo funciona
 
@@ -30,7 +30,7 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 - Ojo: es una guía de **preguntas y ejercicios**, casi sin teoría ni respuestas. La teoría la pone el apunte de Night, y los ejercicios de la guía sirven para practicar después. Las unidades 3 a 6 (modelos, estimación, pruebas de hipótesis y regresión) son de las materias de estadística de 1.º y 2.º año.
 - Para la probabilidad de la semana 7, también sirve el capítulo 1 de [Probabilidades y estadística: análisis de datos](https://sedici.unlp.edu.ar/handle/10915/74877) (UNLP, 2019, Libros de Cátedra de SEDICI), que trae las resoluciones de los ejercicios al final. No tiene estadística descriptiva. El resto (variables aleatorias, inferencia y regresión) es para 1.º y 2.º año.
 
-Van en el orden en que se estudian. Lo más urgente es la semana 7, que empieza el 22/1.
+Van en el orden en que se estudian. Ya están todos.
 
 | Semana | Tema | Qué buscar | Para qué |
 |---|---|---|---|
@@ -41,9 +41,9 @@ Van en el orden en que se estudian. Lo más urgente es la semana 7, que empieza 
 | 5 | [x] **Estadística descriptiva I** (ya tiene [apunte](apuntes/2027-01-13_estadistica-descriptiva-1.md)) | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
 | 6 | [x] **Normalización** (ya tiene [apunte](apuntes/2027-01-16_normalizacion.md)) | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
 | 6 | [x] **Estadística descriptiva II** (ya tiene [apunte](apuntes/2027-01-20_estadistica-descriptiva-2.md)) | Rango, varianza y desvío estándar, cuartiles y percentiles, diagrama de caja (boxplot), valores atípicos | Lo mismo que Estadística I |
-| 7 | [ ] **SQL: crear tablas y modificar datos** | `CREATE TABLE` con tipos y restricciones (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`, `FOREIGN KEY`), `INSERT`, `UPDATE` y `DELETE` (y por qué siempre van con `WHERE`), `DROP TABLE`. The SQL Booklet tiene una ficha para cada uno | Bases de Datos I (UNdeC) y Laboratorio de Datos (LAyGD) |
-| 7 | [ ] **Subconsultas y CTE** | Una consulta dentro de otra (en el WHERE y en el FROM), WITH (CTE), IN y EXISTS | SQL de nivel intermedio |
-| 7 | [ ] **Probabilidad básica** | Experimento aleatorio, espacio muestral, regla de Laplace, probabilidad de la unión y de la intersección, complemento y probabilidad condicional | Probabilidad Aplicada (LAyGD) y Probabilidad y Estadística (UNdeC) |
+| 7 | [x] **SQL: crear tablas y modificar datos** | `CREATE TABLE` con tipos y restricciones (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`, `FOREIGN KEY`), `INSERT`, `UPDATE` y `DELETE` (y por qué siempre van con `WHERE`), `DROP TABLE`. The SQL Booklet tiene una ficha para cada uno | Bases de Datos I (UNdeC) y Laboratorio de Datos (LAyGD) |
+| 7 | [x] **Subconsultas y CTE** | Una consulta dentro de otra (en el WHERE y en el FROM), WITH (CTE), IN y EXISTS | SQL de nivel intermedio |
+| 7 | [x] **Probabilidad básica** | Experimento aleatorio, espacio muestral, regla de Laplace, probabilidad de la unión y de la intersección, complemento y probabilidad condicional | Probabilidad Aplicada (LAyGD) y Probabilidad y Estadística (UNdeC) |
 
 ## 2. El ingreso de la LAyGD (semanas 5 a 9): es eliminatorio
 
@@ -86,25 +86,25 @@ Hasta que la UNdeC confirme, buscá esto **después** de lo de arriba. La parte 
 
 ### Matemática: el campo numérico
 
-- [ ] **Los conjuntos numéricos:** naturales, enteros, racionales, irracionales y reales, y para qué existe cada uno.
-- [ ] **Propiedades de las operaciones**, potencias y raíces con sus propiedades.
-- [ ] **Enteros:** valor absoluto, regla de los signos, criterios de divisibilidad, primos y coprimos, MCD y mcm por factorización (con problemas).
-- [ ] **Operaciones combinadas:** el orden en que se resuelven.
-- [ ] **Racionales:** fracciones y sus operaciones, potencias con exponente negativo y fraccionario, simplificar radicales y racionalizar denominadores.
+- [x] **Los conjuntos numéricos:** naturales, enteros, racionales, irracionales y reales, y para qué existe cada uno.
+- [x] **Propiedades de las operaciones**, potencias y raíces con sus propiedades.
+- [x] **Enteros:** valor absoluto, regla de los signos, criterios de divisibilidad, primos y coprimos, MCD y mcm por factorización (con problemas).
+- [x] **Operaciones combinadas:** el orden en que se resuelven.
+- [x] **Racionales:** fracciones y sus operaciones, potencias con exponente negativo y fraccionario, simplificar radicales y racionalizar denominadores.
 
 ### Lógica: resolución de problemas (no es lógica proposicional)
 
-- [ ] **Pensamiento computacional y sucesiones** de números y de letras.
-- [ ] **Razonamiento abstracto y numérico:** matrices de figuras, porcentajes y cuadros numéricos.
-- [ ] **Acertijos de ingenio:** de trasvasar líquidos, de cruzar un río y cuadrados o triángulos mágicos.
+- [x] **Pensamiento computacional y sucesiones** de números y de letras.
+- [x] **Razonamiento abstracto y numérico:** matrices de figuras, porcentajes y cuadros numéricos.
+- [x] **Acertijos de ingenio:** de trasvasar líquidos, de cruzar un río y cuadrados o triángulos mágicos.
 
 ## 4. El 1.er cuatrimestre de la LAyGD (desde el 22/3): para la semana 15
 
 Para mirar los temas una vez antes de la primera clase (pre-estudio). No hace falta antes de marzo.
 
-- [ ] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte. Fuente abierta para más adelante: [Álgebra lineal: teoría, práctica (2023)](http://hdl.handle.net/11086/548508), de la UNC, con ejercicios (va más allá del 1.er cuatrimestre). Para la lógica y la combinatoria, en SEDICI: [Lógica para Informática](https://sedici.unlp.edu.ar/handle/10915/61426) (2017) y [Notas de álgebra y matemática discreta](https://sedici.unlp.edu.ar/handle/10915/35236) (2014).
-- [ ] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva). Fuente abierta: [Al infinito y más allá](https://sedici.unlp.edu.ar/handle/10915/161687) (UNLP, 2023), el libro de Matemática 2 de la Facultad de Informática.
-- [ ] **Ciencia, Tecnología y Sociedad:** qué es la ciencia y el método científico, y el uso ético de los datos (privacidad).
+- [x] **Introducción al Álgebra:** combinatoria (permutaciones, variaciones y combinaciones), vectores, rectas y planos, y sistemas de ecuaciones con el método de Gauss. La lógica ya tiene apunte. Fuente abierta para más adelante: [Álgebra lineal: teoría, práctica (2023)](http://hdl.handle.net/11086/548508), de la UNC, con ejercicios (va más allá del 1.er cuatrimestre). Para la lógica y la combinatoria, en SEDICI: [Lógica para Informática](https://sedici.unlp.edu.ar/handle/10915/61426) (2017) y [Notas de álgebra y matemática discreta](https://sedici.unlp.edu.ar/handle/10915/35236) (2014).
+- [x] **Cálculo I:** límites, derivadas (qué miden y cómo encontrar máximos y mínimos) e integrales (área bajo una curva). Fuente abierta: [Al infinito y más allá](https://sedici.unlp.edu.ar/handle/10915/161687) (UNLP, 2023), el libro de Matemática 2 de la Facultad de Informática.
+- [x] **Ciencia, Tecnología y Sociedad:** qué es la ciencia y el método científico, y el uso ético de los datos (privacidad).
 
 ## Para más adelante (todavía no)
 

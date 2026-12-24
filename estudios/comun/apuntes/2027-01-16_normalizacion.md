@@ -3,7 +3,7 @@
 - **Carreras:** las tres. Bases de Datos I (las dos tecnicaturas de la UNdeC) y Laboratorio de Datos (LAyGD).
 - **Fuente:** elaboración propia para Night. El ejemplo es inventado, y la consulta final se comprobó con SQLite el 2026-12-24. Para leer más: los módulos de Bases de Datos de la [UOC, de acceso abierto](https://openaccess.uoc.edu/handle/10609/200) (no se volvieron a consultar para este apunte).
 - **Fecha:** 2026-12-24
-- **Días del plan:** semana 6 (16 y 19 de enero de 2027). Antes: [modelado de datos](2026-12-18_modelado-de-datos.md) y [SQL III: JOIN](2027-01-10_sql-join-y-null.md).
+- **Días del plan:** 23 y 25/1. Antes: [modelado de datos](2026-12-18_modelado-de-datos.md) y [SQL III: JOIN](2027-01-10_sql-join-y-null.md).
 
 ## En palabras simples
 

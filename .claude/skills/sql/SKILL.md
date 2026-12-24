@@ -1,6 +1,6 @@
 ---
 name: sql
-description: Práctica de SQL con una base de datos real (SQLite) armada con las carreras, materias y sesiones de estudio de la persona. Usala cuando diga "/sql", "quiero practicar SQL", "probemos una consulta", "SELECT", "GROUP BY", "JOIN", o cuando el plan del día sea de SQL (semanas 3 a 7).
+description: Práctica de SQL con una base de datos real (SQLite) armada con las carreras, materias y sesiones de estudio de la persona. Usala cuando diga "/sql", "quiero practicar SQL", "probemos una consulta", "SELECT", "GROUP BY", "JOIN", o cuando el plan del día sea de SQL (desde la semana 2).
 ---
 
 # Laboratorio de SQL
@@ -15,12 +15,12 @@ SQL es la base de la meta de la persona (especialista en bases de datos) y **no 
 
 ## Cómo dar la práctica
 
-1. Preguntá qué nivel toca, o mirá el plan del día. Nivel 1 y 2 son la semana 3, el 3 es la semana 4, y el 4 y el 5 la semana 5.
+1. Preguntá qué nivel toca, o mirá el plan del día. Los niveles 1 a 3 son de las semanas 2 a 4, y el 4 y el 5, de la semana 4.
 2. Presentá **un ejercicio por vez**. No muestres la solución.
 3. La persona escribe la consulta. Corrérsela siempre con `consultar.py` y mostrale el resultado real, aunque esté mal: ver el error enseña.
 4. Si se equivoca, primero preguntá qué esperaba que saliera. Después, las pistas de a una: la de `ejercicios.md` y, si hace falta, una más concreta. La solución solo al final, o si la pide.
 5. Cuando le sale, pedile que explique con sus palabras qué hace cada parte (técnica Feynman).
-6. Relacioná con la lógica de la semana 1 siempre que se pueda: AND, OR y NOT son Y, O y NO; NULL es "no sé".
+6. Relacioná con la lógica proposicional siempre que se pueda: AND, OR y NOT son Y, O y NO; NULL es "no sé".
 7. Al terminar, ofrecé crear tarjetas de repaso con lo que costó (habilidad `repaso`).
 
 ## Reglas
