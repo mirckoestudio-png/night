@@ -155,3 +155,5 @@ Las entradas nuevas van al final, con la fecha en negrita.
 - **2026-12-12:** se instaló Ponytail 5.3.3 para este proyecto (se carga en la sesión siguiente, apagado por defecto). En `docs/skills-y-plugins.md` quedó qué mide cada comando (`/ponytail-gain`, `/ponytail-audit`, `/ponytail-debt`) y dónde guarda el registro de costos. Se republicó Night.
 
 - **2026-12-12:** primera copia de los datos de Night en el Drive de la persona (`night-copia-2026-12-12.json`); cómo repetirla, en `docs/accesos.md`. La documentación de la UNdeC quedó para el lunes 14/12, con aviso en el calendario.
+
+- **2026-12-24:** se sumó `app/portada.js`: Night puede abrirse dentro de la app 2027 y le avisa qué toca hoy (tema, atrasados, prioridades, tarjetas y progreso). Además, Night pasa sola al día nuevo aunque quede abierta a medianoche. Night republicada: versión 1798095524-781b.

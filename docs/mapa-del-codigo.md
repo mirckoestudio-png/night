@@ -65,7 +65,7 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L11 IA, L16 QUIEN_SOS, L25 REGLAS_COACH, L38 responderCoach, L46 proponerPrioridades, L74 ERRORES_PERMANENTES, L77 mensajeErrorIA
 
-## app/index.html (298 líneas)
+## app/index.html (299 líneas)
 
 - L20 <header>
 - L36 <nav> #tabs
@@ -80,3 +80,6 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 ## app/plan.js (277 líneas)
 
 - **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 APUNTES, L54 PLAN_DIAS, L265 semanaDe, L271 promptEstudio
+
+## app/portada.js (65 líneas)
+
