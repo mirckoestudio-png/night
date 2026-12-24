@@ -41,8 +41,8 @@ Night ya usa: base de datos, preguntarle a Claude, dictado por voz y tu usuario.
 | 1 | **Tarjetas con repaso espaciado** | Preguntas y respuestas que vuelven justo antes de que te olvides. "Hoy tenés 12 tarjetas" | Cómo un algoritmo decide fechas, y tablas con fechas |
 | 2 | **Tutor socrático** | Te ayuda con un ejercicio dando primero pistas, de a una, y la solución al final | — |
 | 3 | **Modo Feynman con voz** | Explicás un tema hablando. Claude te dice qué faltó y qué estuvo bien | — |
-| 4 | **Simulacros cronometrados** | Un cuestionario y un "problema a desarrollar", con el estilo de los exámenes de años anteriores, corregidos con una grilla | — |
-| 5 | **Foto → explicación** | Le sacás una foto a un ejercicio del cuadernillo y te lo explica paso a paso | — |
+| 4 | **Simulacros cronometrados** (**hecho el 2026-12-24**, en Estudiar) | Un cuestionario y un "problema a desarrollar", con el estilo de los exámenes de años anteriores, corregidos con una grilla | — |
+| 5 | **Foto → explicación** (**hecho el 2026-12-24**, en Estudiar, con pistas de a una) | Le sacás una foto a un ejercicio del cuadernillo y te lo explica paso a paso | — |
 | 6 | **Google Calendar** | Los bloques de estudio y las fechas clave van a tu calendario, con avisos | — |
 | 7 | **Vigía del mail** | Una tarea programada que cada mañana busca en Gmail mails de undec.edu.ar y unsl.edu.ar y te avisa | — |
 
@@ -50,7 +50,7 @@ Night ya usa: base de datos, preguntarle a Claude, dictado por voz y tu usuario.
 
 ## Fase 2 (enero y febrero): el proyecto estrella
 
-- **Laboratorio de SQL dentro de Night.** Es una base de datos de verdad (SQLite) que corre en el navegador, con ejercicios graduados. Lo mejor: las consultas son **sobre tus propios datos de estudio**. Por ejemplo: "¿qué día de la semana te concentrás más?". **Por confirmar:** hay que probar que el artifact permita WebAssembly, que es la tecnología que usa SQLite en el navegador.
+- **Laboratorio de SQL dentro de Night** (**hecho el 2026-12-24**, en Estudiar; usa la versión de SQLite en JavaScript puro, sin WebAssembly). Es una base de datos de verdad (SQLite) que corre en el navegador, con ejercicios graduados. Lo mejor: las consultas son **sobre tus propios datos de estudio**. Por ejemplo: "¿qué día de la semana te concentrás más?". **Por confirmar:** hay que probar que el artifact permita WebAssembly, que es la tecnología que usa SQLite en el navegador.
 - **Laboratorio de Excel con Google Sheets.** Planillas de práctica que se corrigen solas, para lo que pide el ingreso.
 - **Estadística de tu propio estudio.** Gráficos de tus minutos, tu concentración y tus horarios. Es la estadística descriptiva de Introducción al AyGD, aprendida con datos tuyos.
 - **Mapa de temas.** Cada tema con su estado (pendiente, estudiado o repasado) y qué temas necesita antes, igual que las correlativas.

@@ -7,6 +7,8 @@ description: Práctica de SQL con una base de datos real (SQLite) armada con las
 
 SQL es la base de la meta de la persona (especialista en bases de datos) y **no se negocia** aunque el plan se atrase.
 
+Los 20 ejercicios también están en Night (Estudiar → SQL), que los corrige y guarda cuáles salieron. Esta habilidad es para cuando la persona quiere practicar conversando o se trabó.
+
 ## Herramientas
 
 - `python3 .claude/skills/sql/consultar.py "<consulta>"` corre la consulta en una base nueva armada con `estudios/sql/datos.sql`. Siempre arranca de cero, así que nada se rompe.

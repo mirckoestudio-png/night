@@ -56,6 +56,7 @@ function html(lineas) {
 }
 
 for (const nombre of fs.readdirSync(carpeta).sort()) {
+  if (nombre === 'lib') continue; // programas de otros (SQLite): no se tocan
   const texto = fs.readFileSync(path.join(carpeta, nombre), 'utf8');
   const lineas = texto.split('\n');
   const total = lineas.length - (texto.endsWith('\n') ? 1 : 0);

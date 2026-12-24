@@ -53,7 +53,7 @@
       <h2 id="foco-tema"></h2>
       <p id="foco-hacer"></p>
       <p class="nota" id="foco-extra"></p>
-      <div class="fila"><a class="btn" href="#estudiar">Ir a estudiar</a><button type="button" class="btn sec" id="foco-apunte" hidden>Leer el apunte</button><button type="button" class="btn sec" id="foco-hecho" hidden>Ya lo hice</button></div>
+      <div class="fila"><a class="btn" href="#estudiar" id="foco-estudiar">Ir a estudiar</a><button type="button" class="btn sec" id="foco-apunte" hidden>Leer el apunte</button><button type="button" class="btn sec" id="foco-hecho" hidden>Ya lo hice</button></div>
       <details>
         <summary>Estudiar este tema con Claude</summary>
         <p class="nota">Copiá esta pregunta y pegala en un chat nuevo de Claude:</p>
@@ -103,6 +103,8 @@
 
   <!-- ============ ESTUDIAR ============ -->
   <section id="v-estudiar" class="vista dos" hidden>
+    <div class="chips ancho" id="est-modo" role="radiogroup" aria-label="Qué hacer"></div>
+
     <form class="card" id="form-sesion">
       <p class="etiqueta">Sesión de estudio</p>
       <h2>¿Qué vas a estudiar?</h2>
@@ -133,10 +135,59 @@
       <button class="btn grande" id="sesion-guardar">Guardar sesión</button>
     </form>
 
-    <article class="card">
+    <article class="card" id="sesiones-card">
       <h2>Sesiones de hoy</h2>
       <ul id="sesiones" class="lista"></ul>
     </article>
+
+    <!-- Las tres herramientas de práctica: las maneja practica.js -->
+    <div id="m-simulacro" class="ancho vista" hidden></div>
+
+    <div id="m-sql" class="ancho vista" hidden>
+      <article class="card">
+        <p class="etiqueta" id="sql-cuenta"></p>
+        <h2>Práctica de SQL</h2>
+        <label class="lbl" for="sql-ej">Ejercicio</label>
+        <select id="sql-ej"></select>
+        <div class="md enunciado" id="sql-enunciado"></div>
+        <details><summary>Ver las tablas</summary><div id="sql-tablas" class="nota"></div></details>
+        <label class="lbl" for="sql-texto">Tu consulta</label>
+        <textarea id="sql-texto" class="codigo" rows="5" placeholder="SELECT ... FROM ..." spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea>
+        <div class="fila">
+          <button type="button" class="btn" id="sql-correr" disabled>Correr</button>
+          <button type="button" class="btn sec" id="sql-pista">Pista</button>
+          <button type="button" class="btn sec" id="sql-solucion" disabled>Ver solución</button>
+          <button type="button" class="btn sec" id="sql-reiniciar" hidden>Volver a los datos originales</button>
+        </div>
+        <p id="sql-estado" role="status"></p>
+        <div id="sql-salida"></div>
+        <button type="button" class="btn sec" id="sql-duda" hidden>Preguntarle a Claude</button>
+        <div id="sql-ayuda"></div>
+      </article>
+    </div>
+
+    <div id="m-foto" class="ancho vista" hidden>
+      <article class="card">
+        <p class="etiqueta">Pistas, no respuestas</p>
+        <h2>Foto de un ejercicio</h2>
+        <p>Sacale una foto al ejercicio y Claude te ayuda a resolverlo por tu cuenta, con una pista por vez.</p>
+        <p class="nota">Que se vea el enunciado completo y ningún dato personal. La foto se le manda a Claude, pero Night no la guarda.</p>
+        <input type="file" id="foto-archivo" accept="image/*" hidden>
+        <button type="button" class="btn" id="foto-elegir">Sacar o elegir una foto</button>
+        <img id="foto-vista" class="foto" alt="El ejercicio que elegiste" hidden>
+        <div id="foto-pasos" hidden>
+          <div class="chat" id="foto-charla" aria-live="polite"></div>
+          <label class="lbl" for="foto-intento">¿Qué hiciste o pensaste hasta ahora?</label>
+          <textarea id="foto-intento" rows="3" placeholder="Opcional para las pistas. Por ejemplo: probé despejar x y me quedó 5."></textarea>
+          <div class="fila">
+            <button type="button" class="btn" id="foto-pista">Dame una pista</button>
+            <button type="button" class="btn sec" id="foto-revisar">Revisá lo que hice</button>
+            <button type="button" class="btn sec" id="foto-solucion" disabled>Ver la solución</button>
+          </div>
+          <p class="nota" id="foto-nota"></p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <!-- ============ CIERRE ============ -->
@@ -293,6 +344,8 @@
 <script src="cerebro.js"></script>
 <script src="datos.js"></script>
 <script src="ia.js"></script>
+<script src="simulacros.js"></script>
+<script src="practica.js"></script>
 <script src="app.js"></script>
 <script src="portada.js"></script>
 </body>

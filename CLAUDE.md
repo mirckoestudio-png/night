@@ -17,6 +17,7 @@ Claude lee este archivo en cada sesión. Mantenelo corto: el detalle va en `docs
 
 - `app/`: Night, publicada como artifact (slug `800f8b98-52a6-4bed-aa08-87187962c089`, https://claude.ai/artifact/GpBZWsUukribm1ruHxLtik). Para republicar: `publish_files` con los archivos de `app/` que cambiaron. **Antes de abrir un archivo de `app/`, mirá `docs/mapa-del-codigo.md`** y leé solo esa parte.
   - `plan.js`: semanas y temas del plan (`PLAN_TEMAS`: cada tema con su id, `fecha` y `apunte`; `temasDe(fecha)` da los de un día). `carreras.js`: fechas, pendientes de la persona, materias y documentos.
+  - `simulacros.js` (preguntas; al tocarlas corré `node .claude/hooks/probar-simulacros.js`) y `practica.js` (simulacro, SQL y foto, en Estudiar). `lib/` es SQLite: no se toca.
   - `cerebro.js` **no se edita a mano**: lo arma el guardián con las tarjetas y los `.md` de `estudios/`.
 - `estudios/`: el material, una carpeta por carrera más `comun/`. **El índice único de apuntes** está en `estudios/comun/README.md`.
 - `estudios/repaso/tarjetas.json`: las tarjetas. Solo con `.claude/skills/repaso/repaso.py`; las de temas futuros llevan `--plan <id del tema>` y duermen hasta que la persona lo marca en Temas.

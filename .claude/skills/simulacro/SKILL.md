@@ -5,6 +5,8 @@ description: Arma y corrige un simulacro de examen con el estilo del ingreso (cu
 
 # Simulacro de examen
 
+Night ya tiene tres simulacros del ingreso (Estudiar → Simulacro): si la persona no hizo el que toca, mandala ahí. Esta habilidad es para armar otros o para comentar los resultados. No repitas las preguntas de `app/simulacros.js`.
+
 ## Antes de armarlo
 
 1. Preguntá **para qué examen** (ingreso de la LAyGD, ingreso de la UNdeC o una materia) y **qué temas**. Si no sabe, mirá el plan (`app/plan.js`) y lo que ya estudió.

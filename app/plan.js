@@ -230,7 +230,7 @@ const PLAN_TEMAS = {
   'sql-1': {
     fecha: '2027-01-09', area: 'SQL', apunte: APUNTES.sql1,
     tema: 'SQL I: qué es SQL y las tablas de tu base de práctica',
-    hacer: 'Pedile a Claude "/sql" y mirá las 3 tablas de la base de práctica: carreras, materias y sesiones. Para cada una, contestá: ¿qué representa una fila?',
+    hacer: 'Entrá a Estudiar → SQL, elegí Práctica libre y mirá las 3 tablas de la base de práctica: carreras, materias y sesiones. Para cada una, contestá: ¿qué representa una fila?',
     pista: 'Explicame qué es SQL y qué es una consulta con el ejemplo de pedirle algo a quien atiende una biblioteca, sin escribir código todavía.',
   },
   'problemas-3': {
@@ -249,7 +249,7 @@ const PLAN_TEMAS = {
   'sql-2': {
     fecha: '2027-01-11', area: 'SQL', apunte: APUNTES.sql1,
     tema: 'SQL I: SELECT, FROM y ORDER BY',
-    hacer: 'Con "/sql", hacé los ejercicios 1 a 3 (nivel 1): mostrá una tabla entera, después solo dos columnas y después las materias en orden alfabético. Fijate dónde quedan "Álgebra" y "Ética" y pensá por qué.',
+    hacer: 'En Estudiar → SQL, hacé los ejercicios 1 a 3 (nivel 1): mostrá una tabla entera, después solo dos columnas y después las materias en orden alfabético. Fijate dónde quedan "Álgebra" y "Ética" y pensá por qué.',
     pista: 'Explicame SELECT, FROM y ORDER BY con la tabla carreras de mi base de práctica. Dame un ejemplo y después dejame escribir a mí.',
   },
   'geogebra-1': {
@@ -262,7 +262,7 @@ const PLAN_TEMAS = {
   'sql-3': {
     fecha: '2027-01-12', area: 'SQL', apunte: APUNTES.sql1,
     tema: 'SQL I: filtrar con WHERE, AND y OR',
-    hacer: 'Con "/sql", hacé los ejercicios 4 a 6 (nivel 2). En el 6 tienen que salir 5 materias: si te salen más, revisá los paréntesis. Es la misma lógica de Y y O de la semana 1.',
+    hacer: 'En Estudiar → SQL, hacé los ejercicios 4 a 6 (nivel 2). En el 6 tienen que salir 5 materias: si te salen más, revisá los paréntesis. Es la misma lógica de Y y O de la semana 1.',
     pista: 'Explicame WHERE, AND y OR, y por qué "A AND B OR C" no es lo mismo que "A AND (B OR C)". Usá las tablas de verdad que ya vi.',
   },
   'funciones-1': {
@@ -275,7 +275,7 @@ const PLAN_TEMAS = {
   'sql-4': {
     fecha: '2027-01-13', area: 'SQL', apunte: APUNTES.sql1,
     tema: 'SQL I: NOT, LIMIT y LIKE',
-    hacer: 'Con "/sql", hacé los ejercicios 7 a 9 (nivel 2): lo que NO es del primer cuatrimestre, las 2 sesiones más largas y las materias con "Datos" en el nombre.',
+    hacer: 'En Estudiar → SQL, hacé los ejercicios 7 a 9 (nivel 2): lo que NO es del primer cuatrimestre, las 2 sesiones más largas y las materias con "Datos" en el nombre.',
     pista: 'Explicame NOT, LIMIT y LIKE con el comodín %, con un ejemplo de cada uno en mi base de práctica.',
   },
   'lineales-1': {
@@ -287,7 +287,7 @@ const PLAN_TEMAS = {
   'sql-5': {
     fecha: '2027-01-14', area: 'SQL', apunte: APUNTES.sql1,
     tema: 'SQL I: tus propias preguntas a la base',
-    hacer: 'Escribí en castellano 5 preguntas que te interesen sobre tus carreras y tus sesiones ("¿qué materias de Estadística hay en 2.º año?"). Traducilas a SQL con "/sql" y corré cada una. Si una no se puede contestar con lo que sabés, anotala: la semana que viene seguro que sí.',
+    hacer: 'Escribí en castellano 5 preguntas que te interesen sobre tus carreras y tus sesiones ("¿qué materias de Estadística hay en 2.º año?"). Traducilas a SQL en Estudiar → SQL (Práctica libre) y corré cada una. Si una no se puede contestar con lo que sabés, anotala: la semana que viene seguro que sí.',
     pista: 'Ayudame a traducir mis preguntas a SQL con SELECT, WHERE y ORDER BY. Dame pistas de a una, no la consulta entera.',
   },
   'lineales-2': {
@@ -300,7 +300,7 @@ const PLAN_TEMAS = {
   'sql-6': {
     fecha: '2027-01-15', area: 'SQL', apunte: APUNTES.sql2,
     tema: 'SQL II: resumir con COUNT, SUM, AVG, MIN y MAX',
-    hacer: 'Leé "En palabras simples" y "Conceptos clave" del apunte de SQL II. Después, con "/sql", hacé los ejercicios 10 y 11 (nivel 3).',
+    hacer: 'Leé "En palabras simples" y "Conceptos clave" del apunte de SQL II. Después, en Estudiar → SQL, hacé los ejercicios 10 y 11 (nivel 3).',
     pista: 'Explicame qué hace una función de agregación con un ejemplo de mi base de práctica, y la diferencia entre COUNT(*) y COUNT(columna).',
   },
   'excel-5': {
@@ -313,7 +313,7 @@ const PLAN_TEMAS = {
   'sql-7': {
     fecha: '2027-01-16', area: 'SQL', apunte: APUNTES.sql2,
     tema: 'SQL II: GROUP BY, un resumen por grupo',
-    hacer: 'Con "/sql", hacé el ejercicio 12 (minutos por área). Antes de correrlo, escribí en un papel qué grupos esperás ver. Después probá la "regla de oro": poné en el SELECT una columna que no esté en el GROUP BY y fijate qué pasa.',
+    hacer: 'En Estudiar → SQL, hacé el ejercicio 12 (minutos por área). Antes de correrlo, escribí en un papel qué grupos esperás ver. Después probá la "regla de oro": poné en el SELECT una columna que no esté en el GROUP BY y fijate qué pasa.',
     pista: 'Explicame GROUP BY con la idea de separar fotocopias en pilas y contar cada pila. Después dame un ejercicio con mi tabla de sesiones.',
   },
   'excel-6': {
@@ -332,7 +332,7 @@ const PLAN_TEMAS = {
   'sql-8': {
     fecha: '2027-01-18', area: 'SQL', apunte: APUNTES.sql2,
     tema: 'SQL II: HAVING y la diferencia con WHERE',
-    hacer: 'Con "/sql", hacé los ejercicios 13 a 15 (nivel 3). En cada uno, antes de escribir, decidí si la condición va en el WHERE (filtra filas) o en el HAVING (filtra grupos).',
+    hacer: 'En Estudiar → SQL, hacé los ejercicios 13 a 15 (nivel 3). En cada uno, antes de escribir, decidí si la condición va en el WHERE (filtra filas) o en el HAVING (filtra grupos).',
     pista: 'Explicame la diferencia entre WHERE y HAVING con el orden en que la base lee la consulta: FROM, WHERE, GROUP BY, HAVING, SELECT.',
   },
   'exponenciales-1': {
@@ -345,7 +345,7 @@ const PLAN_TEMAS = {
   'sql-9': {
     fecha: '2027-01-19', area: 'SQL', apunte: APUNTES.sql3,
     tema: 'SQL III: JOIN, unir dos tablas',
-    hacer: 'Leé "En palabras simples", "Conceptos clave" y el ejemplo 1 del apunte de JOIN. Después, con "/sql", hacé los ejercicios 16 y 17 (nivel 4).',
+    hacer: 'Leé "En palabras simples", "Conceptos clave" y el ejemplo 1 del apunte de JOIN. Después, en Estudiar → SQL, hacé los ejercicios 16 y 17 (nivel 4).',
     pista: 'Explicame JOIN con una lista de alumnos y una lista de cursos. Después dame un ejercicio con mis tablas de carreras y materias, con pistas de a una.',
   },
   'cuadraticos-1': {
@@ -357,7 +357,7 @@ const PLAN_TEMAS = {
   'sql-10': {
     fecha: '2027-01-20', area: 'SQL', apunte: APUNTES.sql3,
     tema: 'SQL III: LEFT JOIN y los datos que faltan (NULL)',
-    hacer: 'Leé los ejemplos 2 y 3 del apunte de JOIN. Con "/sql", hacé los ejercicios 18 a 20 (nivel 5) y la pregunta 5 del apunte: qué carrera no tiene ninguna materia de Inglés.',
+    hacer: 'Leé los ejemplos 2 y 3 del apunte de JOIN. En Estudiar → SQL, hacé los ejercicios 18 a 20 (nivel 5) y la pregunta 5 del apunte: qué carrera no tiene ninguna materia de Inglés.',
     pista: 'Mostrame consultas cortas con LEFT JOIN y NULL, y antes de correrlas preguntame cuántas filas van a salir y por qué.',
   },
   'modelos-1': {
@@ -443,7 +443,7 @@ const PLAN_TEMAS = {
   'estadistica-4': {
     fecha: '2027-01-27', area: 'Estadística', apunte: APUNTES.estadistica2,
     tema: 'Estadística II: cuartiles, diagrama de caja y valores atípicos',
-    hacer: 'Leé los ejemplos 2 y 3. Calculá en papel Q1, Q3 y el RIC de los 13 tiempos, y comprobalos en Excel con CUARTIL.INC. Después, la pregunta 4 y, con "/sql", la 5.',
+    hacer: 'Leé los ejemplos 2 y 3. Calculá en papel Q1, Q3 y el RIC de los 13 tiempos, y comprobalos en Excel con CUARTIL.INC. Después, la pregunta 4 y, en Estudiar → SQL, la 5.',
     pista: 'Dame una lista corta de datos y guiame con preguntas para encontrar los cuartiles y decidir si hay un valor atípico.',
   },
   'proporcionalidad-2': {
@@ -455,7 +455,7 @@ const PLAN_TEMAS = {
   'sql-11': {
     fecha: '2027-01-28', area: 'SQL', apunte: APUNTES.sql4,
     tema: 'SQL IV: crear tablas con CREATE TABLE',
-    hacer: 'Leé el apunte hasta "Cargar y cambiar datos". Con "/sql", creá la tabla de trámites del ejemplo y tratá de romper cada regla: un dato vacío, uno repetido y uno que apunta a algo que no existe.',
+    hacer: 'Leé el apunte hasta "Cargar y cambiar datos". En Estudiar → SQL, creá la tabla de trámites del ejemplo y tratá de romper cada regla: un dato vacío, uno repetido y uno que apunta a algo que no existe.',
     pista: 'Pedime que diseñe una tabla y preguntame qué regla (PRIMARY KEY, NOT NULL, UNIQUE, CHECK) le pondría a cada columna y por qué.',
   },
   'inecuaciones-1': {
@@ -468,7 +468,7 @@ const PLAN_TEMAS = {
   'sql-12': {
     fecha: '2027-01-29', area: 'SQL', apunte: APUNTES.sql4,
     tema: 'SQL IV: INSERT, UPDATE y DELETE',
-    hacer: 'Leé la segunda mitad del apunte. Con "/sql", cargá 3 trámites, cambiá uno y borrá otro. Antes de cada UPDATE y DELETE, corré un SELECT con el mismo WHERE. Después, las 5 preguntas.',
+    hacer: 'Leé la segunda mitad del apunte. En Estudiar → SQL, cargá 3 trámites, cambiá uno y borrá otro. Antes de cada UPDATE y DELETE, corré un SELECT con el mismo WHERE. Después, las 5 preguntas.',
     pista: 'Mostrame un UPDATE o un DELETE por vez y preguntame a cuántas filas afecta antes de correrlo.',
   },
   'sistemas-1': {
@@ -481,7 +481,7 @@ const PLAN_TEMAS = {
   'sql-13': {
     fecha: '2027-01-30', area: 'SQL', apunte: APUNTES.sql5,
     tema: 'SQL V: subconsultas',
-    hacer: 'Leé el apunte hasta "CTE". Con "/sql", corré cada ejemplo por partes: primero la consulta de adentro sola, después la completa. Después, las preguntas 1 a 3.',
+    hacer: 'Leé el apunte hasta "CTE". En Estudiar → SQL, corré cada ejemplo por partes: primero la consulta de adentro sola, después la completa. Después, las preguntas 1 a 3.',
     pista: 'Dame una pregunta que necesite dos pasos y ayudame a encontrar cuál es la consulta de adentro.',
   },
   'sistemas-2': {
@@ -538,7 +538,7 @@ const PLAN_TEMAS = {
   'simulacro-1': {
     fecha: '2027-02-04', area: 'Ingreso',
     tema: 'Simulacro 1 de la LAyGD',
-    hacer: 'Pedile a Claude "/simulacro" con todo el cuadernillo. Hacelo de corrido, con el tiempo que te marque, y sin mirar apuntes.',
+    hacer: 'En Estudiar → Simulacro, hacé el Simulacro 1. Hacelo de corrido, con el reloj y sin mirar apuntes.',
     pista: 'Armame un simulacro con el estilo del ingreso de la LAyGD: opción múltiple, verdadero o falso, completar, y un problema a desarrollar.',
   },
   'correccion-1': {
@@ -557,13 +557,13 @@ const PLAN_TEMAS = {
   'sql-15': {
     fecha: '2027-02-05', area: 'SQL', apunte: APUNTES.sql5,
     tema: 'Repaso de SQL: del SELECT a la CTE',
-    hacer: 'Con "/sql", hacé 5 ejercicios de niveles distintos (uno de cada nivel, del 1 al 5) sin mirar los apuntes. Anotá qué cláusula te costó recordar.',
+    hacer: 'En Estudiar → SQL, hacé 5 ejercicios de niveles distintos (uno de cada nivel, del 1 al 5) sin mirar los apuntes. Anotá qué cláusula te costó recordar.',
     pista: 'Dame 5 preguntas en castellano sobre mi base de práctica, de más fácil a más difícil, y dejame escribir la consulta.',
   },
   'simulacro-2': {
     fecha: '2027-02-06', area: 'Ingreso',
     tema: 'Simulacro 2 de la LAyGD',
-    hacer: 'Otro "/simulacro" completo, esta vez con cámara prendida y pantalla compartida, a solas (una reunión de Zoom sin invitados), para probar todo como en el examen.',
+    hacer: 'En Estudiar → Simulacro, hacé el Simulacro 2, esta vez con cámara prendida y pantalla compartida, a solas (una reunión de Zoom sin invitados), para probar todo como en el examen.',
     pista: 'Armame un simulacro distinto del anterior, con más peso en los temas donde fallé.',
   },
   'correccion-2': {
@@ -804,14 +804,14 @@ const PLAN_TEMAS = {
   'simulacro-4': {
     fecha: '2027-03-11', area: 'Ingreso',
     tema: 'Simulacro final del ingreso',
-    hacer: 'Un "/simulacro" con todo lo que se dio en el curso. Hacelo en el mismo horario que el examen, si ya lo sabés.',
+    hacer: 'En Estudiar → Simulacro, hacé el Simulacro final. Hacelo en el mismo horario que el examen, si ya lo sabés.',
     extra: 'El curso termina el lunes 15. Esta semana el ingreso ocupa todo lo que haga falta.',
     pista: 'Armame un simulacro final con lo que más se tomó en los cuestionarios del curso, que te voy a contar.',
   },
   'sql-16': {
     fecha: '2027-03-12', area: 'SQL', apunte: APUNTES.sql6,
     tema: 'SQL VI: funciones de ventana',
-    hacer: 'Leé el apunte y, con "/sql", corré los tres ejemplos. Compará cuántas filas salen con GROUP BY y cuántas con OVER. Después, las 5 preguntas.',
+    hacer: 'Leé el apunte y, en Estudiar → SQL, corré los tres ejemplos. Compará cuántas filas salen con GROUP BY y cuántas con OVER. Después, las 5 preguntas.',
     extra: 'Primero va el curso de ingreso, que es eliminatorio. Esto lo hacés después, en 45 minutos, y si un día no llegás no pasa nada.',
     pista: 'Preguntame, para cada pregunta de negocio, si la resolvería con GROUP BY o con una función de ventana.',
   },

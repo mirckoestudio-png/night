@@ -7,7 +7,7 @@
 
 ## Cómo practicar
 
-1. Pedile a Claude: "/sql" o "quiero practicar SQL". Claude corre tus consultas en una base de verdad y te muestra el resultado.
+1. En Night → Estudiar → SQL los hacés en el celular y se corrigen solos. O pedile a Claude: "/sql" o "quiero practicar SQL". Claude corre tus consultas en una base de verdad y te muestra el resultado.
 2. Si querés probar solo, desde la raíz del repositorio:
 
    ```bash

@@ -53,7 +53,7 @@ function ocultarAviso() { $('aviso').hidden = true; }
 
 /* ---------- 2. El estado: lo que Night sabe ahora ---------- */
 
-const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], temas: [], repasos: [], estado: {} };
+const E = { capturas: [], estudio: [], prioridades: [], cierres: [], carreras: [], temas: [], repasos: [], simulacros: [], sql: [], estado: {} };
 const TEMAS = ['Lógica', 'Conjuntos', 'Excel', 'SQL', 'Modelado', 'Estadística', 'Matemática', 'Ingreso', 'Python', 'Otro'];
 
 // Equivale a: SELECT * FROM tabla WHERE fecha = ...
@@ -196,6 +196,7 @@ function renderFoco() {
   b.hidden = !tema || antes;
   b.textContent = hecho ? 'Desmarcar' : 'Ya lo hice';
   b.dataset.tema = id || '';
+  $('foco-estudiar').dataset.tema = !antes && !hecho && id || '';
   const ap = $('foco-apunte'), ruta = tema && tema.apunte && MAZO.apuntes.some(a => a.ruta === tema.apunte) ? tema.apunte : '';
   ap.hidden = !ruta;
   ap.dataset.ruta = ruta;
@@ -632,6 +633,11 @@ function rutaDocumento(desde, link) {
   return MAZO.apuntes.some(a => a.ruta === ruta) ? ruta : null;
 }
 
+function irAlApunte(ruta) {
+  if (location.hash === '#cerebro') return abrirDocumento(ruta);
+  addEventListener('hashchange', () => abrirDocumento(ruta), { once: true });
+  location.hash = '#cerebro';
+}
 function abrirDocumento(ruta) {
   const buscar = $('docs-buscar');
   if (buscar.value) { buscar.value = ''; buscar.oninput({ target: buscar }); }
@@ -1135,6 +1141,8 @@ function suscribir() {
   Datos.escucharTodo('carreras', (filas, meta) => { E.carreras = filas; listo(meta); renderCarreras(); }, error);
   Datos.escucharTodo('temas', (filas, meta) => { E.temas = filas; listo(meta); renderTodo(); }, error);
   Datos.escucharTodo('repasos', (filas, meta) => { E.repasos = filas; listo(meta); renderCerebro(); }, error);
+  Datos.escucharTodo('simulacros', (filas, meta) => { E.simulacros = filas; listo(meta); if (!Sim.leer()) renderSimulacro(); }, error);
+  Datos.escucharTodo('sql', (filas, meta) => { E.sql = filas; listo(meta); listarEjercicios(); }, error);
   Datos.escucharEstado((datos, meta) => { E.estado = datos; listo(meta); renderCrono(); dibujarLuna(progresoDelDia()); }, error);
 }
 
@@ -1151,14 +1159,11 @@ async function iniciar() {
   const [primero] = temasDe(hoy());
   if (primero) elegir('sesion-tema', PLAN_TEMAS[primero].area);
   armarDocumentos();
+  prepararPractica();
+  $('foco-estudiar').addEventListener('click', ev => mostrarModo(modoDelTema(ev.currentTarget.dataset.tema || '')));
   $('foco-hecho').addEventListener('click', ev => { const id = ev.currentTarget.dataset.tema; marcarTema(id, !temaHecho(id)); });
   // "Leer el apunte": va a Cerebro y abre el apunte del tema (después de que la pestaña vuelve arriba).
-  $('foco-apunte').addEventListener('click', ev => {
-    const ruta = ev.currentTarget.dataset.ruta;
-    if (location.hash === '#cerebro') return abrirDocumento(ruta);
-    addEventListener('hashchange', () => abrirDocumento(ruta), { once: true });
-    location.hash = '#cerebro';
-  });
+  $('foco-apunte').addEventListener('click', ev => irAlApunte(ev.currentTarget.dataset.ruta));
 
   // Qué hace cada botón.
   $('form-prioridad').addEventListener('submit', async ev => {

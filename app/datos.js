@@ -22,6 +22,10 @@
 //   repasos      lo que contestás en Cerebro: tarjeta, fecha, resultado (bien | duda | mal),
 //                creado, sync (false hasta que Claude lo pasa al mazo del repositorio)
 //
+//   simulacros   cada simulacro entregado: fecha, simulacro (sim-1…), puntos, total, minutos,
+//                respuestas, causas y criterios (listas guardadas como texto JSON), desarrollo, comentarios, creado
+//   sql          ejercicios de SQL resueltos: consulta, intentos, fecha, creado (el id es ej-1, ej-2…)
+//
 // "creado", "cambiado" y "guardado" son la hora exacta en milisegundos desde 1970
 // (así guardan el tiempo casi todas las computadoras).
 // ============================================================
