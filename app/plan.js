@@ -51,9 +51,13 @@ const APUNTES = {
   lineales: 'estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md',
   sql3: 'estudios/comun/apuntes/2027-01-10_sql-join-y-null.md',
   estadistica1: 'estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md',
+  exponenciales: 'estudios/LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md',
+  normalizacion: 'estudios/comun/apuntes/2027-01-16_normalizacion.md',
+  cuadraticos: 'estudios/LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md',
+  estadistica2: 'estudios/comun/apuntes/2027-01-20_estadistica-descriptiva-2.md',
 };
 
-// Las semanas 1 a 5, día por día (hasta el 14 de enero). "area" es el tema que se elige solo en Estudiar;
+// Las semanas 1 a 6, día por día (hasta el 21 de enero). "area" es el tema que se elige solo en Estudiar;
 // "apunte" es el que se abre con el botón "Leer el apunte" de Hoy.
 const PLAN_DIAS = {
   '2026-12-11': {
@@ -317,6 +321,60 @@ const PLAN_DIAS = {
     hacer: 'Leé los ejemplos 2 y 3. Calculá en papel la media, la mediana y la moda de los 13 tiempos, y comprobalas en Excel con PROMEDIO, MEDIANA y MODA.UNO. Después, las preguntas 2 a 4.',
     extra: 'Mañana arranca la semana 6, con los modelos exponenciales.',
     pista: 'Pedime que te explique yo cuándo conviene la media y cuándo la mediana, con un ejemplo de sueldos, y marcame los huecos.',
+  },
+  '2027-01-15': {
+    area: 'Matemática',
+    apunte: APUNTES.exponenciales,
+    tema: 'Ingreso LAyGD: modelos exponenciales (1.3)',
+    hacer: 'Leé el apunte hasta "Un ejemplo" y rehacé en papel el plazo fijo y el medicamento. Después, las preguntas 1 a 4. Excel y GeoGebra quedan para el lunes.',
+    extra: 'Arranca la semana 6. La idea clave: el lineal suma siempre lo mismo y el exponencial multiplica siempre por lo mismo.',
+    pista: 'Dame una situación por vez (un sueldo que sube, un auto que pierde valor, bacterias) y preguntame si es lineal o exponencial y cuál es el factor. No me des la fórmula.',
+  },
+  '2027-01-16': {
+    area: 'Modelado',
+    apunte: APUNTES.normalizacion,
+    tema: 'Normalización I: dependencias y 1.ª forma normal',
+    hacer: 'Leé el apunte hasta el "Paso 1" del ejemplo. Antes de mirarlo, armá en papel la tabla de 5 filas a partir de la planilla. Después, la pregunta 3.',
+    pista: 'Mostrame una planilla mal diseñada y preguntame qué se rompe si cambio, borro o agrego un dato. Guiame con preguntas, sin darme la solución.',
+  },
+  '2027-01-17': {
+    area: 'Matemática',
+    apunte: APUNTES.cuadraticos,
+    tema: 'Ingreso LAyGD: modelos cuadráticos y el vértice (1.4, día liviano)',
+    hacer: 'Leé el apunte hasta "Un ejemplo" y rehacé en papel el vértice de la ganancia: tiene que darte (15, 200). Si te queda energía, la pregunta 1.',
+    extra: 'Es domingo: con entender qué es el vértice, alcanza.',
+    pista: 'Dame problemas cortos de ganancia o de área y preguntame hacia dónde abre la parábola y qué significa su vértice en ese problema.',
+  },
+  '2027-01-18': {
+    area: 'Matemática',
+    apunte: APUNTES.cuadraticos,
+    tema: 'Ingreso LAyGD: elegir el modelo con Excel y GeoGebra (1.3 y 1.4)',
+    hacer: 'Hacé en Excel y en GeoGebra los ejemplos de los dos apuntes: el medicamento (exponencial) y la ganancia (cuadrático). Después, las preguntas 2 a 4 de cuadráticos y la 5 de exponenciales.',
+    extra: 'El apunte de exponenciales está en Cerebro. En GeoGebra, los decimales van con punto.',
+    pista: 'Dame tablas de valores, de a una, y preguntame si son lineales, exponenciales o cuadráticas y cómo lo descubrí.',
+  },
+  '2027-01-19': {
+    area: 'Modelado',
+    apunte: APUNTES.normalizacion,
+    tema: 'Normalización II: 2.ª y 3.ª forma normal',
+    hacer: 'Leé los pasos 2 y 3 y "Dos trampas". Rehacé en papel las cuatro tablas finales sin mirar. Después, las preguntas 1, 2, 4 y 5.',
+    extra: 'La pregunta 5 revisa tu propia base de práctica.',
+    pista: 'Dame una tabla con su clave y preguntame, columna por columna, de qué depende cada una. Después pedime que la lleve a 3FN.',
+  },
+  '2027-01-20': {
+    area: 'Estadística',
+    apunte: APUNTES.estadistica2,
+    tema: 'Estadística II: rango, varianza y desvío estándar',
+    hacer: 'Leé el apunte hasta el ejemplo 1 y rehacé en papel la tabla de los dos colectivos. Comprobá los desvíos en Excel con DESVEST.P. Después, las preguntas 1 a 3.',
+    pista: 'Pedime que te explique yo qué mide el desvío con dos grupos que tengan la misma media, y marcame los huecos.',
+  },
+  '2027-01-21': {
+    area: 'Estadística',
+    apunte: APUNTES.estadistica2,
+    tema: 'Estadística II: cuartiles, diagrama de caja y valores atípicos',
+    hacer: 'Leé los ejemplos 2 y 3. Calculá en papel Q1, Q3 y el RIC de los 13 tiempos, y comprobalos en Excel con CUARTIL.INC. Después, la pregunta 4 y, con "/sql", la 5.',
+    extra: 'Mañana arranca la semana 7, con oferta y demanda.',
+    pista: 'Dame una lista corta de datos y guiame con preguntas para encontrar los cuartiles y decidir si hay un valor atípico.',
   },
 };
 

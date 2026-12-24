@@ -3,7 +3,7 @@
 - **Carreras:** las tres. LAyGD: Introducción al Análisis y Gestión de Datos (2.º cuatrimestre de 1.er año). UNdeC: Probabilidad y Estadística (Ciencia de Datos, 1.er cuatrimestre).
 - **Fuente:** elaboración propia para Night. Los ejemplos salen de la tabla `sesiones` de la base de práctica (son datos inventados) y las cuentas se comprobaron con un programa el 2026-12-24. Para practicar más: la unidad 1 de la [Guía de Estudio de Probabilidad y Estadística 2026](http://hdl.handle.net/11086/560226) de la UNC (ejercicios, casi sin teoría; no se volvió a consultar para este apunte).
 - **Fecha:** 2026-12-24
-- **Días del plan:** semana 5 (13 y 14 de enero de 2027). Antes: [SQL II](2027-01-01_sql-group-by-having.md) y [tablas dinámicas y gráficos](2027-01-04_excel-tablas-dinamicas-y-graficos.md). La parte II (qué tan dispersos están los datos) es de la semana 6.
+- **Días del plan:** semana 5 (13 y 14 de enero de 2027). Antes: [SQL II](2027-01-01_sql-group-by-having.md) y [tablas dinámicas y gráficos](2027-01-04_excel-tablas-dinamicas-y-graficos.md). Después: [Estadística descriptiva II](2027-01-20_estadistica-descriptiva-2.md), sobre qué tan dispersos están los datos.
 
 ## En palabras simples
 

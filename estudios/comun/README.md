@@ -17,7 +17,7 @@ Lo que se repite se estudia una vez. Cuando un tema aparece en más de un ingres
 | Excel y GeoGebra | Herramientas del ingreso LAyGD (confirmado). Excel está en el plan, semanas 1, 2 y 4 | Apuntes hechos | Hecho: está en el índice de abajo |
 | Resolución de problemas: sucesiones, razonamiento abstracto y acertijos | Cuadernillo de Lógica de la UNdeC (confirmado) | Temario listo | Pendiente |
 | Lógica proposicional y conjuntos | Base de SQL: sirve para todas las carreras (semana 1 del plan). LAyGD: Unidad 1 de Introducción al Álgebra (confirmado) | En curso | Hecho: está en el índice de abajo |
-| Probabilidad y estadística | Ciencia de Datos UNdeC, 1.er cuatrimestre (confirmado). LAyGD: es el centro de la carrera (13 de 30 materias), desde Introducción al AyGD en el 2.º cuatrimestre de 1.er año (confirmado) | Plan, semanas 5 a 7 | En curso: Estadística I, en el índice de abajo |
+| Probabilidad y estadística | Ciencia de Datos UNdeC, 1.er cuatrimestre (confirmado). LAyGD: es el centro de la carrera (13 de 30 materias), desde Introducción al AyGD en el 2.º cuatrimestre de 1.er año (confirmado) | Plan, semanas 5 a 7 | En curso: Estadística I y II, en el índice de abajo |
 | Bases de datos relacionales y SQL | Las dos tecnicaturas UNdeC, en el 1.er año (confirmado). LAyGD: Laboratorio de Datos, 1.er cuatrimestre de 2.º año (confirmado por el programa 2025) | Plan, semanas 2 a 7 | En curso: los que ya están, en el índice de abajo |
 | Algoritmos y estructuras de datos | Las dos tecnicaturas UNdeC (confirmado) | Después del ingreso | Pendiente |
 | Vida universitaria y estudio a distancia | Ingreso UNdeC: Introducción a la Vida Universitaria. Ingreso LAyGD: Herramientas del entorno virtual (los dos confirmados) | Sin leer | Pendiente |
@@ -42,8 +42,10 @@ Es **el único índice**: las fichas de cada carrera traen solo un link acá. Cu
 | [Modelos lineales (1.2)](../LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md) | LAyGD | 9 y 11/1 | Modelos lineales I (4) y II (3) |
 | [SQL III: unir tablas con JOIN y entender NULL](apuntes/2027-01-10_sql-join-y-null.md) | comun | 10 y 12/1 | SQL III (8) |
 | [Estadística descriptiva I: variables, frecuencias, media, mediana y moda](apuntes/2027-01-13_estadistica-descriptiva-1.md) | comun | 13 y 14/1 | Estadística I (8) |
-| [Modelos exponenciales (1.3)](../LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md) | LAyGD | Semana 6 | Todavía no |
-| [Modelos cuadráticos (1.4)](../LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md) | LAyGD | Semana 6 | Todavía no |
+| [Modelos exponenciales (1.3)](../LAyGD/ingreso/apuntes/2027-01-15_modelos-exponenciales.md) | LAyGD | 15 y 18/1 | Modelos exponenciales (4) y Elegir el modelo (4) |
+| [Normalización: 1.ª, 2.ª y 3.ª forma normal](apuntes/2027-01-16_normalizacion.md) | comun | 16 y 19/1 | Normalización I (4) y II (4) |
+| [Modelos cuadráticos (1.4)](../LAyGD/ingreso/apuntes/2027-01-17_modelos-cuadraticos.md) | LAyGD | 17 y 18/1 | Modelos cuadráticos (4) y Elegir el modelo (4) |
+| [Estadística descriptiva II: rango, desvío, cuartiles y valores atípicos](apuntes/2027-01-20_estadistica-descriptiva-2.md) | comun | 20 y 21/1 | Estadística II (8) |
 | [Oferta, demanda y utilidad (1.5)](../LAyGD/ingreso/apuntes/2027-01-22_oferta-y-demanda.md) | LAyGD | Semana 7 | Todavía no |
 | [Del enunciado a la ecuación: pasar del castellano a la matemática (2.1 y 2.2)](apuntes/2027-01-24_del-enunciado-a-la-ecuacion.md) | comun | Semana 7 | Todavía no |
 | [Ecuaciones: despejar sin romper nada (2.3)](apuntes/2027-01-26_ecuaciones.md) | comun | Semana 7 | Todavía no |

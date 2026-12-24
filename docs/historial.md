@@ -160,3 +160,4 @@ Las entradas nuevas van al final, con la fecha en negrita.
 
 - **2026-12-24:** se cargó la semana 5 (días del 8 al 14/1, apuntes de SQL III con JOIN y NULL y de Estadística I, 27 tarjetas y 7 eventos en el calendario). Las consultas y las cuentas se comprobaron con la base de práctica. Night republicada: versión 1798095966-4dec.
 - **2026-12-24:** `app/portada.js` avisa también si ya se estudió, si está hecho el cierre y cuántas prioridades faltan, para la agenda del día de la app 2027. Night republicada: versión 1798096506-73a9.
+- **2026-12-24:** se cargó la semana 6 (días del 15 al 21/1, apuntes de Normalización y de Estadística descriptiva II, 28 tarjetas y 7 eventos en el calendario). Las cuentas y las consultas se comprobaron con un programa. Night republicada: versión 1798096789-8652.
