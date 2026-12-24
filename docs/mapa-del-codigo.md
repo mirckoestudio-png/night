@@ -28,7 +28,7 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 
 - **(inicio)** (desde L1): L11 REPO, L14 FAMILIAS, L26 CARRERAS, L286 COMPARAR, L337 archivo, L338 carpeta, L339 OFICIAL_LAYGD, L340 ESTUDIANTES, L341 sitio, L343 FUENTES, L347 TIPOS, L352 DOCUMENTOS
 
-## app/cerebro.js (123 líneas)
+## app/cerebro.js (152 líneas)
 
 - **(inicio)** (desde L1): L3 CEREBRO
 
@@ -77,9 +77,9 @@ Los números son líneas. "L82 agregarFila" quiere decir que la función `agrega
 - L256 <section> #v-plan
 - L283 <section> #v-carreras
 
-## app/plan.js (277 líneas)
+## app/plan.js (336 líneas)
 
-- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 APUNTES, L54 PLAN_DIAS, L265 semanaDe, L271 promptEstudio
+- **(inicio)** (desde L1): L9 PLAN_SEMANAS, L31 PLAN_ETAPAS, L40 APUNTES, L58 PLAN_DIAS, L324 semanaDe, L330 promptEstudio
 
 ## app/portada.js (65 líneas)
 

@@ -47,9 +47,13 @@ const APUNTES = {
   sql2: 'estudios/comun/apuntes/2027-01-01_sql-group-by-having.md',
   excel3: 'estudios/comun/apuntes/2027-01-04_excel-tablas-dinamicas-y-graficos.md',
   geogebra: 'estudios/comun/apuntes/2027-01-07_geogebra-primeros-pasos.md',
+  funciones: 'estudios/LAyGD/ingreso/apuntes/2027-01-08_funciones-y-modelos.md',
+  lineales: 'estudios/LAyGD/ingreso/apuntes/2027-01-09_modelos-lineales.md',
+  sql3: 'estudios/comun/apuntes/2027-01-10_sql-join-y-null.md',
+  estadistica1: 'estudios/comun/apuntes/2027-01-13_estadistica-descriptiva-1.md',
 };
 
-// Las semanas 1 a 4, día por día (hasta el 7 de enero). "area" es el tema que se elige solo en Estudiar;
+// Las semanas 1 a 5, día por día (hasta el 14 de enero). "area" es el tema que se elige solo en Estudiar;
 // "apunte" es el que se abre con el botón "Leer el apunte" de Hoy.
 const PLAN_DIAS = {
   '2026-12-11': {
@@ -258,6 +262,61 @@ const PLAN_DIAS = {
     hacer: 'Instalá GeoGebra Clásico 5 (geogebra.org/download) o usalo en el navegador. Hacé el ejemplo de los remises del apunte y las 5 preguntas. Mañana empieza el cuadernillo del ingreso y lo vas a usar todos los días.',
     extra: 'Mañana arranca la semana 5: el cuadernillo de Matemática del ingreso a la LAyGD.',
     pista: 'Guiame para graficar dos rectas en GeoGebra y encontrar dónde se cortan con Interseca. Dame un paso por vez y esperá a que te diga qué veo.',
+  },
+  // Semana 5: cuadernillo del ingreso (1.1 y 1.2), JOIN y Estadística I.
+  '2027-01-08': {
+    area: 'Matemática',
+    apunte: APUNTES.funciones,
+    tema: 'Ingreso LAyGD: funciones y modelos (1.1)',
+    hacer: 'Leé el apunte y hacé el ejemplo de la panadería sin mirar la solución. Después, las 5 preguntas de práctica. En cada una, escribí el nombre completo de las dos variables con su unidad: el cuadernillo insiste en eso.',
+    extra: 'Hoy arranca el cuadernillo del ingreso, que es eliminatorio. Si te trabás, usá "/tutor".',
+    pista: 'Mostrame situaciones de la vida diaria y preguntame cuál es la entrada, cuál la salida, en qué unidad van y si es una función o no.',
+  },
+  '2027-01-09': {
+    area: 'Matemática',
+    apunte: APUNTES.lineales,
+    tema: 'Ingreso LAyGD: modelos lineales, la pendiente y la ordenada (1.2)',
+    hacer: 'Leé el apunte hasta "Un ejemplo" y rehacé en papel los dos casos: el de los alfajores y el de la batería. Después, las preguntas 1 a 3.',
+    pista: 'Dame una tabla de valores por vez y preguntame si es lineal, cuánto vale la pendiente y qué quiere decir en palabras. No me des la fórmula.',
+  },
+  '2027-01-10': {
+    area: 'SQL',
+    apunte: APUNTES.sql3,
+    tema: 'SQL III: JOIN, unir dos tablas (día liviano)',
+    hacer: 'Leé "En palabras simples", "Conceptos clave" y el ejemplo 1 del apunte de JOIN. Después, con "/sql", hacé los ejercicios 16 y 17 (nivel 4).',
+    extra: 'Es domingo: si solo hacés el 16, ya entendiste lo más importante.',
+    pista: 'Explicame JOIN con una lista de alumnos y una lista de cursos. Después dame un ejercicio con mis tablas de carreras y materias, con pistas de a una.',
+  },
+  '2027-01-11': {
+    area: 'Matemática',
+    apunte: APUNTES.lineales,
+    tema: 'Ingreso LAyGD: modelos lineales con Excel y GeoGebra (1.2)',
+    hacer: 'Hacé el ejemplo del envío en Excel (gráfico de dispersión con línea de tendencia) y en GeoGebra (Recta). Las dos veces tiene que darte y = 200x + 2000. Después, las preguntas 4 y 5.',
+    extra: 'En Excel, primero va la columna de las salidas (y) y después la de las entradas (x).',
+    pista: 'Preguntame qué haría en Excel y en GeoGebra para encontrar la recta de una tabla de datos, paso a paso, y corregime.',
+  },
+  '2027-01-12': {
+    area: 'SQL',
+    apunte: APUNTES.sql3,
+    tema: 'SQL III: LEFT JOIN y los datos que faltan (NULL)',
+    hacer: 'Leé los ejemplos 2 y 3 del apunte de JOIN. Con "/sql", hacé los ejercicios 18 a 20 (nivel 5) y la pregunta 5 del apunte: qué carrera no tiene ninguna materia de Inglés.',
+    pista: 'Mostrame consultas cortas con LEFT JOIN y NULL, y antes de correrlas preguntame cuántas filas van a salir y por qué.',
+  },
+  '2027-01-13': {
+    area: 'Estadística',
+    apunte: APUNTES.estadistica1,
+    tema: 'Estadística I: tipos de variables y tablas de frecuencias',
+    hacer: 'Leé el apunte hasta el ejemplo 1. Tapá la tabla de comprensión y armala en papel con estos datos: 4, 3, 3, 2, 4, 4, 5, 4, 3, 4 y 2. Después, las preguntas 1 y 5.',
+    extra: 'Es tu primer día de estadística, el centro de la LAyGD.',
+    pista: 'Decime una variable por vez (altura, código postal, cantidad de hermanos, nivel de estudios) y preguntame de qué tipo es y por qué.',
+  },
+  '2027-01-14': {
+    area: 'Estadística',
+    apunte: APUNTES.estadistica1,
+    tema: 'Estadística I: media, mediana y moda, y cuál conviene',
+    hacer: 'Leé los ejemplos 2 y 3. Calculá en papel la media, la mediana y la moda de los 13 tiempos, y comprobalas en Excel con PROMEDIO, MEDIANA y MODA.UNO. Después, las preguntas 2 a 4.',
+    extra: 'Mañana arranca la semana 6, con los modelos exponenciales.',
+    pista: 'Pedime que te explique yo cuándo conviene la media y cuándo la mediana, con un ejemplo de sueldos, y marcame los huecos.',
   },
 };
 

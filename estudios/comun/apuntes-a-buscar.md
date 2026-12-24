@@ -30,15 +30,15 @@ Dónde buscar: los sitios de las cátedras de universidades nacionales (UNSL, UB
 - Ojo: es una guía de **preguntas y ejercicios**, casi sin teoría ni respuestas. La teoría la pone el apunte de Night, y los ejercicios de la guía sirven para practicar después. Las unidades 3 a 6 (modelos, estimación, pruebas de hipótesis y regresión) son de las materias de estadística de 1.º y 2.º año.
 - Para la probabilidad de la semana 7, también sirve el capítulo 1 de [Probabilidades y estadística: análisis de datos](https://sedici.unlp.edu.ar/handle/10915/74877) (UNLP, 2019, Libros de Cátedra de SEDICI), que trae las resoluciones de los ejercicios al final. No tiene estadística descriptiva. El resto (variables aleatorias, inferencia y regresión) es para 1.º y 2.º año.
 
-Van en el orden en que se estudian. Lo más urgente es la semana 4, que empieza el 1/1.
+Van en el orden en que se estudian. Lo más urgente es la semana 6, que empieza el 15/1.
 
 | Semana | Tema | Qué buscar | Para qué |
 |---|---|---|---|
 | 4 | [x] **SQL II: contar y agrupar** (ya tiene [apunte](apuntes/2027-01-01_sql-group-by-having.md), con The SQL Booklet) | COUNT, SUM, AVG, MIN, MAX, GROUP BY y HAVING (la diferencia entre WHERE y HAVING) | Laboratorio de Datos (LAyGD) y Bases de Datos I (UNdeC) |
 | 4 | [x] **Excel: tablas dinámicas y gráficos** | Armar una tabla dinámica, filtros, gráficos de barras, de líneas y circulares, y cuándo usar cada uno | Ingreso LAyGD y estadística |
 | 4 | [x] **GeoGebra: primeros pasos** | Graficar funciones, puntos de intersección, resolver ecuaciones y sistemas con GeoGebra | Ingreso LAyGD (se usa en todo el cuadernillo) |
-| 5 | [ ] **SQL III: JOIN y NULL** | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
-| 5 | [ ] **Estadística descriptiva I** | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
+| 5 | [x] **SQL III: JOIN y NULL** (ya tiene [apunte](apuntes/2027-01-10_sql-join-y-null.md)) | INNER JOIN y LEFT JOIN, alias de tablas, el JOIN que duplica filas, y qué es NULL (IS NULL, COUNT con NULL) | Lo mismo que SQL II |
+| 5 | [x] **Estadística descriptiva I** (ya tiene [apunte](apuntes/2027-01-13_estadistica-descriptiva-1.md)) | Tipos de variables (cualitativas y cuantitativas), tablas de frecuencias (absoluta, relativa, acumulada), gráficos (barras, histograma), media, mediana y moda | Introducción al AyGD (LAyGD) y Probabilidad y Estadística (UNdeC) |
 | 6 | [ ] **Normalización** | Dependencias funcionales, 1.ª, 2.ª y 3.ª forma normal, con ejemplos de tablas mal diseñadas y cómo se arreglan | Bases de datos (las tres carreras) |
 | 6 | [ ] **Estadística descriptiva II** | Rango, varianza y desvío estándar, cuartiles y percentiles, diagrama de caja (boxplot), valores atípicos | Lo mismo que Estadística I |
 | 7 | [ ] **SQL: crear tablas y modificar datos** | `CREATE TABLE` con tipos y restricciones (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`, `FOREIGN KEY`), `INSERT`, `UPDATE` y `DELETE` (y por qué siempre van con `WHERE`), `DROP TABLE`. The SQL Booklet tiene una ficha para cada uno | Bases de Datos I (UNdeC) y Laboratorio de Datos (LAyGD) |
